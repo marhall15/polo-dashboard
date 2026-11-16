@@ -73,6 +73,53 @@ All content lives in `js/data.js` as a single `window.POLO_DATA` object:
 
 Every story and result takes a `sources: [{ name, url }]` array, which renders as the linked attributions in the card footer.
 
+## Custom domain
+
+The site is served by GitHub Pages, so a custom domain is two independent pieces that must be done **in this order**:
+
+1. **DNS at the registrar** — point the domain at GitHub's servers.
+2. **GitHub Pages** — tell Pages which domain to answer to.
+
+> **Order matters.** Do step 2 first and Pages immediately starts 301-redirecting the working `marhall15.github.io/polo-dashboard/` address to a domain that doesn't resolve yet — the site is effectively offline until DNS catches up.
+
+### 1. DNS records
+
+For an apex domain (`example.com`) you need four `A` records, because apex domains can't use `CNAME`:
+
+| Type  | Name  | Value                   |
+|-------|-------|-------------------------|
+| A     | `@`   | `185.199.108.153`       |
+| A     | `@`   | `185.199.109.153`       |
+| A     | `@`   | `185.199.110.153`       |
+| A     | `@`   | `185.199.111.153`       |
+| CNAME | `www` | `marhall15.github.io`   |
+
+Notes that catch people out:
+
+- The `www` CNAME target is **`marhall15.github.io`** — the account domain, with **no `/polo-dashboard` path**. GitHub works out the repo from the Pages config.
+- Registrars ship a **parked A record** and often a `www` CNAME pointing at their own holding page. Both must be **deleted or edited**, not just added alongside — leftover records make the domain resolve to the wrong place intermittently.
+- Any **domain forwarding / redirect** feature must be off. It silently overrides the DNS records.
+- `AAAA` records for IPv6 are optional: `2606:50c0:8000::153` through `...8003::153`.
+
+### 2. Attach it to Pages
+
+Once DNS is saved, use the helper — it re-checks DNS and **refuses to act** until the records are correct, which is the safety property that matters:
+
+```bash
+./scripts/attach-domain.sh            # check DNS only, changes nothing
+./scripts/attach-domain.sh --apply    # attach, once DNS is correct
+```
+
+It sets the Pages custom domain, waits for the build, enables HTTPS (retrying while GitHub provisions the certificate), and verifies every asset over the new domain.
+
+Equivalent manual route: repo **Settings → Pages → Custom domain**, then tick **Enforce HTTPS** once the certificate finishes provisioning.
+
+### Afterwards
+
+- The old `marhall15.github.io/polo-dashboard/` URL **301-redirects** to the new domain. That's expected, and the daily automation treats a redirect that resolves to 200 as healthy.
+- All asset paths in `index.html` are relative, so nothing needs changing when the site moves from a `/polo-dashboard/` subpath to the domain root.
+- HTTPS can take up to an hour to go green while the certificate is issued.
+
 ## Running locally
 
 ```bash
