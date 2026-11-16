@@ -7,11 +7,11 @@
 window.POLO_DATA = {
 
   meta: {
-    updated: "6 November 2026",
-    edition: "No. 17",
+    updated: "8 November 2026",
+    edition: "No. 18",
     stats: [
-      { n: "17",  l: "Tortugas matches played in 20 days" },
-      { n: "47",  l: "Finals in the 2026 ledger" },
+      { n: "20",  l: "Straight wins for La Natividad La Dolfina" },
+      { n: "45",  l: "Finals in the 2026 ledger" },
       { n: "40",  l: "Goals — highest-rated team on earth" },
       { n: "Feb 2027", l: "FIP World Cup — Uruguay, confirmed" },
       { n: "7",   l: "Regions tracked" }
@@ -48,16 +48,16 @@ window.POLO_DATA = {
       {
         name: "86th Tortugas Open",
         dates: "6 Oct – 8 Nov 2026 · Tortugas Country Club",
-        state: "active",
-        statusLabel: "Live — final is set",
-        champion: null,
+        state: "done",
+        statusLabel: "Complete",
+        champion: "La Natividad La Dolfina",
         scoreline: [
-          { team: "La Natividad La Dolfina",         goals: "18", win: true },
-          { team: "Ellerstina Indios Chapaleufú",    goals: "10" }
+          { team: "La Natividad La Dolfina",         goals: "16", win: true },
+          { team: "La Hache",    goals: "10" }
         ],
         note:
-          "Ten teams for the first time, after the AAP gave both Qualification Tournament winners a Tortugas berth. Both zone deciders are now played and the final is confirmed. In the Zone A decider on 31 October, La Natividad La Dolfina — the reigning Triple Crown holder and the AAP's sole surviving 2026 Crown contender — beat Ellerstina Indios Chapaleufú 18-10 (progression 1-2, 4-2, 6-4, 8-4, 10-4, 13-6, 16-6, 18-10) behind eight goals from Camilo \"Jeta\" Castagnola, extending their unbeaten run to 19 straight matches since the Castagnola/Cambiaso organisations merged. Zone B's decider on 1 November produced a twist: Las Monjitas beat La Hache 16-13, but a same-day 16-15 win for La Irenita over La Aguada left La Hache, Las Monjitas and La Irenita tied on 6 points apiece, forcing a mini-league tiebreak on goal difference among the three. La Hache topped it at +3 (31 for, 28 against) ahead of Las Monjitas at +1 and La Irenita at -4, sending La Hache through to the final despite its defeat. Rufino Bensadón top-scored the decider with 11 (and 39 for the tournament) and was named MVP. On 4 November the AAP pushed the final back a day, from Saturday 7 to Sunday 8 November at 4:30pm, still on Cancha 6 at Tortugas: La Natividad La Dolfina, chasing a 5th Triple Crown title and a 20th straight win, against La Hache, seeking revenge for their Hurlingham final defeat and a 2nd Triple Crown title of their own. On 2 November, La Hache announced Yellowrose Polo Ranch as an alliance sponsor for the final and the run into Palermo.",
-        source: { name: "Pololine — new final date announced", url: "https://www.pololine.com/news/new-date-set-for-the-86th-tortugas-open/" }
+          "La Natividad La Dolfina completed the title on Sunday 8 November, beating La Hache 16-10 in a final settled in the last chukka: a Barto Castagnola Jr. neck-shot goal broke a tense last few minutes after the sides had traded the lead through a tight middle stretch (progression 1-1, 3-3, 4-3, 6-7, 8-8, 11-9, 13-10, 16-10). Camilo Castagnola and Poroto Cambiaso scored 5 apiece (Cambiaso's tally including penalties for 6 total), and Bartolomé Castagnola Jr. scored 6, including the winner; it was La Natividad's 20th straight win and a fifth consecutive Tortugas title. Adolfo Cambiaso Sr. took an 11th Tortugas crown, one short of Pablo Mac Donough's record; the side now goes to Palermo as the only team still alive for the 2026 Triple Crown. Poroto Cambiaso won the Francisco E. Dorignac MVP award. Umpires were Gastón Lucero and Guillermo Villanueva, with Matías Baibiene as third man. Latia Kavaska, ridden by Hilario Ulloa, took Best Playing Pony; Dolfina Copas, ridden by Poroto Cambiaso, won the Best Polo Argentino Cría award.",
+        source: { name: "Pololine — 86th Tortugas Open final recap", url: "https://www.pololine.com/news/86th-tortugas-open-la-natividad-la-dolfina-are-champions/" }
       },
       {
         name: "133rd Argentine Open — Palermo",
@@ -834,6 +834,11 @@ window.POLO_DATA = {
 
   /* ---------------- RESULTS LEDGER ---------------- */
   results: [
+    { date: "8 Nov 2026",  event: "86th Tortugas Open", region: "Argentina", winner: "La Natividad La Dolfina", score: "16–10", runnerUp: "La Hache",
+      sources: [
+        { name: "Pololine — final recap", url: "https://www.pololine.com/news/86th-tortugas-open-la-natividad-la-dolfina-are-champions/" },
+        { name: "ESPN — match video and report", url: "https://www.espn.com.ar/otros-deportes/polo/nota/_/id/17496107/la-natividad-la-dolfina-vs-la-hache-final-campeon-abierto-tortugas-2026-video" }
+      ] },
     { date: "1 Nov 2026",  event: "86th Tortugas Open (Zone B decider)", region: "Argentina", winner: "Las Monjitas", score: "16–13", runnerUp: "La Hache",
       sources: [
         { name: "AAP — official recap and tiebreak", url: "https://www.aapolo.com/noticias/detalle/9318" },
