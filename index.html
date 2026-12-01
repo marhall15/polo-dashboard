@@ -25,6 +25,7 @@
       <a href="#results-sec">Results</a>
       <a href="#calendar-sec">Calendar</a>
       <a href="#drills-sec">Drills</a>
+      <a href="#strategy-sec">Strategy</a>
       <a href="#forum-sec">Forum</a>
       <a href="#watch-sec">Watch</a>
       <a href="#sources-sec">Sources</a>
@@ -158,12 +159,71 @@
   </div>
 </section>
 
+<!-- ================= STRATEGY ================= -->
+<section id="strategy-sec">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="sec-title"><span class="n">06</span>The Tactics Board</div>
+        <p class="sec-desc">Plan the next chukka. Position your riders, sketch their runs and move the ball, then replay the whole play.</p>
+      </div>
+    </div>
+    <div class="simulator" id="simulator">
+      <div class="sim-toolbar">
+        <label>Format
+          <select id="sim-format">
+            <option value="grass">Grass polo · 4 v 4</option>
+            <option value="arena">Arena polo · 3 v 3</option>
+          </select>
+        </label>
+        <div class="sim-tools" role="group" aria-label="Board tools">
+          <button type="button" data-tool="move" aria-pressed="true">Move</button>
+          <button type="button" data-tool="route" aria-pressed="false">Draw route</button>
+          <button type="button" data-tool="arrow" aria-pressed="false">Draw arrow</button>
+        </div>
+        <label>Selected rider / ball
+          <select id="sim-entity"></select>
+        </label>
+      </div>
+      <p class="sim-help" id="sim-help"></p>
+      <div class="sim-pitch-wrap">
+        <svg id="sim-pitch" viewBox="0 0 1000 560" role="group" aria-label="Interactive polo tactics board" aria-describedby="sim-help">
+          <defs>
+            <marker id="sim-route-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="context-stroke"/></marker>
+          </defs>
+          <g id="sim-field"></g>
+          <g id="sim-routes" pointer-events="none"></g>
+          <g id="sim-markers"></g>
+        </svg>
+      </div>
+      <div class="sim-legend"><span class="sim-blue">Blue attacks right →</span><span class="sim-red">← Coral attacks left</span><span>White marker: ball</span></div>
+      <div class="sim-playback">
+        <button type="button" id="sim-play">Play</button>
+        <button type="button" id="sim-rewind">Rewind</button>
+        <label class="sim-timeline">Play progress <input id="sim-progress" type="range" min="0" max="1000" value="0"></label>
+        <label>Duration
+          <select id="sim-duration"><option value="4">4 seconds</option><option value="8" selected>8 seconds</option><option value="12">12 seconds</option></select>
+        </label>
+      </div>
+      <div class="sim-edit-controls">
+        <button type="button" id="sim-undo">Undo edit</button>
+        <button type="button" id="sim-clear-route">Clear selected route</button>
+        <button type="button" id="sim-clear">Clear all drawings</button>
+        <button type="button" id="sim-reset">Reset formation</button>
+      </div>
+      <p class="sim-status" id="sim-status" role="status" aria-live="polite"></p>
+      <p class="sim-disclaimer">Illustrative tactics only: no AI, collision detection or rule enforcement. Grass: 300 × 160 yd reference field, open ends and goal posts. Arena: 300 × 150 ft reference arena, enclosed boards and end-wall goals. Not to scale across formats. Boards are kept separately while this page is open; reloading clears them.</p>
+      <noscript><p class="note">Enable JavaScript to use the interactive tactics board.</p></noscript>
+    </div>
+  </div>
+</section>
+
 <!-- ================= FORUM ================= -->
 <section id="forum-sec">
   <div class="wrap">
     <div class="sec-head">
       <div>
-        <div class="sec-title"><span class="n">06</span>The Forum</div>
+        <div class="sec-title"><span class="n">07</span>The Forum</div>
         <p class="sec-desc">
           Open discussion for players, patrons, grooms and followers of the game —
           results, drills, horses, tack, travel and the season ahead.
@@ -193,7 +253,7 @@
   <div class="wrap">
     <div class="sec-head">
       <div>
-        <div class="sec-title"><span class="n">07</span>Where To Watch</div>
+        <div class="sec-title"><span class="n">08</span>Where To Watch</div>
         <p class="sec-desc">Broadcasters and streaming platforms by region.</p>
       </div>
     </div>
@@ -206,7 +266,7 @@
   <div class="wrap">
     <div class="sec-head">
       <div>
-        <div class="sec-title"><span class="n">08</span>The Source Desk</div>
+        <div class="sec-title"><span class="n">09</span>The Source Desk</div>
         <p class="sec-desc">
           Every outlet, federation, club and social feed this dashboard aggregates.
           Click through to go straight to the primary source.
@@ -247,6 +307,7 @@
 
 <script src="js/data.js"></script>
 <script src="js/app.js"></script>
+<script src="js/simulator.js"></script>
 <script>
   document.addEventListener("DOMContentLoaded", function () {
     var e = document.getElementById("edition2");

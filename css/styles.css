@@ -33,6 +33,53 @@
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
 
+/* ---------- Tactics board ---------- */
+.simulator {
+  background: var(--panel); border: 1px solid var(--line);
+  border-radius: var(--radius); padding: 22px;
+}
+.sim-toolbar, .sim-playback, .sim-edit-controls, .sim-legend {
+  display: flex; flex-wrap: wrap; align-items: flex-end; gap: 12px;
+}
+.simulator label { display: grid; gap: 5px; font-size: 12px; color: var(--txt-2); }
+.simulator button, .simulator select {
+  font: inherit; font-size: 13px; color: var(--txt);
+  background: var(--bg-2); border: 1px solid var(--line);
+  border-radius: 7px; padding: 9px 12px; min-height: 42px;
+}
+.simulator button { cursor: pointer; }
+.simulator button:hover:not(:disabled) { border-color: var(--brass); }
+.simulator button[aria-pressed="true"], #sim-play:not(:disabled) {
+  background: var(--brass); color: var(--bg); border-color: var(--brass); font-weight: 600;
+}
+.simulator button:disabled { opacity: .4; cursor: not-allowed; }
+.simulator :focus-visible { outline: 3px solid var(--brass-soft); outline-offset: 3px; }
+.sim-tools { display: flex; flex-wrap: wrap; gap: 5px; }
+.sim-help { color: var(--txt-2); font-size: 13px; margin: 16px 0 8px; }
+.sim-pitch-wrap { background: var(--bg-2); border-radius: var(--radius-sm); overflow: hidden; }
+#sim-pitch { display: block; width: 100%; max-height: 650px; touch-action: none; user-select: none; }
+.sim-marker { cursor: grab; }
+.sim-marker:active { cursor: grabbing; }
+.sim-marker[aria-pressed="true"] circle { stroke: var(--brass-soft); stroke-width: 5; }
+.sim-marker:focus-visible { outline: none; }
+.sim-marker:focus-visible circle { stroke: white; stroke-width: 6; stroke-dasharray: 4 3; }
+.sim-marker text { pointer-events: none; }
+.sim-legend { font-size: 12px; color: var(--txt-2); margin: 12px 0 20px; justify-content: space-between; }
+.sim-blue { color: #75c5ff; }
+.sim-red { color: #ff998c; }
+.sim-timeline { flex: 1; min-width: 150px; }
+.sim-timeline input { width: 100%; min-height: 42px; accent-color: var(--brass); }
+.sim-edit-controls { margin-top: 16px; }
+.sim-status { color: var(--brass-soft); font-size: 13px; margin-top: 16px; min-height: 1.6em; }
+.sim-disclaimer { color: var(--txt-2); font-size: 12px; margin-top: 8px; max-width: 900px; }
+@media (max-width: 600px) {
+  .simulator { padding: 12px; }
+  .sim-toolbar > label, .sim-tools { width: 100%; }
+  .sim-tools button { flex: 1; }
+  .simulator select { max-width: 100%; }
+  .sim-playback .sim-timeline { order: 1; flex-basis: 100%; }
+}
+
 html { scroll-behavior: smooth; }
 
 body {

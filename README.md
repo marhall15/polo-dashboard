@@ -15,6 +15,7 @@ A single-page dashboard blog tracking the latest polo from every global region, 
 | **Results ledger** | 32 finals from the 2026 global high-goal calendar, each linked to its source |
 | **What's Next** | Forward calendar through to May 2027 |
 | **Drills & Stick-and-Ball** | 12 sourced drills plus a four-shots reference, filterable by type |
+| **The Tactics Board** | Interactive 4v4 grass and 3v3 arena strategy boards with movable riders, ball routes, tactical arrows and animated playback |
 | **The Forum** | Community discussion, powered by GitHub Discussions via giscus |
 | **Where to Watch** | Broadcasters and streaming platforms by region |
 | **The Source Desk** | 28 outlets, federations and clubs |
@@ -31,6 +32,33 @@ Two deliberate omissions, both common online but unverifiable against a primary 
 - **No "polo pit."** The apparatus is a **wooden horse**, housed in a hitting cage.
 
 **Equipment rules differ by jurisdiction** and the page shows both: the HPA mandates eye protection for all players (since March 2026) and knee pads; the USPA mandates eye protection only for under-18s and does not require knee pads in its rule text. Helmet standards differ as well — NOCSAE ND050 for the USPA, a wider list of equestrian standards for the HPA.
+
+## The tactics board
+
+Open **Strategy** in the top navigation. Choose **Grass polo (4 v 4)** or
+**Arena polo (3 v 3)**; each format keeps its own board while the page is open.
+
+- **Move:** drag any numbered rider or the white ball to set its starting position.
+- **Draw route:** choose a rider or ball, then drag or tap on the pitch to add
+  waypoints. Repeat to extend the route. Moving a starting marker leaves its
+  existing route waypoints in place.
+- **Draw arrow:** drag to add gold tactical annotations. These do not animate.
+- **Play / Pause / Replay:** all routes animate together over the selected
+  duration. Scrub **Play progress** to inspect a moment, or **Rewind** to return
+  to the starting formation. Editing rewinds playback without changing starts.
+- **Clear selected route**, **Clear all drawings**, **Reset formation** and
+  **Undo edit** support revising plays. Undo retains up to 50 edits per format.
+
+Keyboard users can select riders or the ball from the dropdown, or tab to a
+pitch marker. Arrow keys move a focused marker in Move mode or append waypoints
+in Draw route mode; hold Shift for larger steps. Enter or Space selects a marker.
+
+The grass board uses a 300 × 160 yard reference layout with goal posts and
+30/60-yard guides. The enclosed arena uses a 300 × 150 foot reference layout
+with end-wall goals. The formats are not rendered at the same physical scale.
+This is an illustrative coaching tool, not a match engine: it does not enforce
+rules, detect collisions or simulate AI opponents. Routes and positions are
+page-local and are cleared on reload.
 
 ## The forum
 
@@ -53,9 +81,10 @@ index.html        # page shell and section markup
 css/styles.css    # dark "turf & brass" theme
 js/data.js        # all content — edit this to update the dashboard
 js/app.js         # render layer, reads window.POLO_DATA
+js/simulator.js   # self-contained SVG tactics board and playback
 ```
 
-No build step, no dependencies, no backend. It is four static files.
+No build step, no dependencies, no backend.
 
 ## Updating content
 
@@ -126,6 +155,22 @@ Equivalent manual route: repo **Settings → Pages → Custom domain**, then tic
 python3 -m http.server 8787
 # then open http://127.0.0.1:8787
 ```
+
+## Browser regression checks
+
+The optional simulator tests use Python and Playwright; the site itself still
+has no runtime dependencies. The tests start their own local HTTP server.
+
+```bash
+python3 -m venv .venv
+.venv/bin/pip install playwright
+.venv/bin/playwright install chromium
+.venv/bin/python scripts/test-simulator.py
+```
+
+To use an existing Chrome installation instead of downloading Chromium, skip
+the install command and set `POLO_BROWSER_PATH` to its executable path when
+running the tests.
 
 ## Licence
 
