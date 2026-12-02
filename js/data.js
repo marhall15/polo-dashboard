@@ -7,11 +7,11 @@
 window.POLO_DATA = {
 
   meta: {
-    updated: "8 November 2026",
-    edition: "No. 18",
+    updated: "2 December 2026",
+    edition: "No. 19",
     stats: [
-      { n: "20",  l: "Straight wins for La Natividad La Dolfina" },
-      { n: "45",  l: "Finals in the 2026 ledger" },
+      { n: "2",   l: "2026 Crown legs won by La Natividad La Dolfina" },
+      { n: "70",  l: "Results in the 2026 ledger — not all finals" },
       { n: "40",  l: "Goals — highest-rated team on earth" },
       { n: "Feb 2027", l: "FIP World Cup — Uruguay, confirmed" },
       { n: "7",   l: "Regions tracked" }
@@ -56,25 +56,37 @@ window.POLO_DATA = {
           { team: "La Hache",    goals: "10" }
         ],
         note:
-          "La Natividad La Dolfina completed the title on Sunday 8 November, beating La Hache 16-10 in a final settled in the last chukka: a Barto Castagnola Jr. neck-shot goal broke a tense last few minutes after the sides had traded the lead through a tight middle stretch (progression 1-1, 3-3, 4-3, 6-7, 8-8, 11-9, 13-10, 16-10). Camilo Castagnola and Poroto Cambiaso scored 5 apiece (Cambiaso's tally including penalties for 6 total), and Bartolomé Castagnola Jr. scored 6, including the winner; it was La Natividad's 20th straight win and a fifth consecutive Tortugas title. Adolfo Cambiaso Sr. took an 11th Tortugas crown, one short of Pablo Mac Donough's record; the side now goes to Palermo as the only team still alive for the 2026 Triple Crown. Poroto Cambiaso won the Francisco E. Dorignac MVP award. Umpires were Gastón Lucero and Guillermo Villanueva, with Matías Baibiene as third man. Latia Kavaska, ridden by Hilario Ulloa, took Best Playing Pony; Dolfina Copas, ridden by Poroto Cambiaso, won the Best Polo Argentino Cría award.",
-        source: { name: "Pololine — 86th Tortugas Open final recap", url: "https://www.pololine.com/news/86th-tortugas-open-la-natividad-la-dolfina-are-champions/" }
+          "La Natividad La Dolfina beat La Hache 16-10 on 8 November to retain Tortugas and win the second leg of the 2026 Triple Crown. Camilo Castagnola and Poroto Cambiaso scored five each; Bartolomé Castagnola Jr. added six. Poroto received the Francisco E. Dorignac MVP award. This was the combined team's fifth consecutive Triple Crown tournament title since its formation in 2025, not a fifth consecutive Tortugas title. Palermo remains a separate, unfinished championship.",
+        source: { name: "Pololine — 8 November final report", url: "https://www.pololine.com/news/86th-tortugas-open-no-matter-how-hard-it-is-la-natividad-la-dolfina-did-it-again/" }
       },
       {
         name: "133rd Argentine Open — Palermo",
         dates: "14 Nov – 12 Dec 2026 · Campo Argentino de Polo",
-        state: "next",
-        statusLabel: "Upcoming — rescheduled",
+        state: "active",
+        statusLabel: "In progress — first finalist confirmed",
         champion: null,
         scoreline: null,
         note:
-          "The Cathedral, now opening four days later than planned. The AAP announced on 29 October that the 133rd Argentine Open will kick off Saturday 14 November rather than the originally billed 10th — Zone A at 2pm and 4:30pm that day, Zone B following on Sunday 15th, with matchdays 3 and 4 on Tuesday 17 and Wednesday 18 November. Pololine attributes the change to Pope Leo XIV's 8–11 November Argentina visit; Prensa Polo reports a more layered story, that an initial Pope-driven shift to a 4 November start was then pushed further back by the same rain that disrupted the Tortugas Open and by forecasts of more to come. Both outlets agree on the headline fact: the final date is unchanged at Saturday 12 December, 4:30pm on Court 1. Tennium, which runs the Argentina Open tennis event, joins as the AAP's commercial partner.",
-        source: { name: "Pololine — reschedule announced", url: "https://www.pololine.com/news/the-aap-announced-the-rescheduled-of-the-133rd-argentine-polo-open-championship/" }
+          "Last verified round: 29 November. La Zeta Kazak became the first finalist after beating La Aguada 18-11 and seeing Ellerstina Indios Chapaleufú beat Híper 13-12. La Natividad La Dolfina and La Hache are scheduled to decide the other final place on 5 December at 4:30pm Buenos Aires time; that match has not yet been played. The final remains scheduled for 12 December. No Palermo champion or 2026 Triple Crown winner has been decided.",
+        source: { name: "AAP — La Zeta Kazak reach the final", url: "https://www.aapolo.com/noticias/detalle/9348" }
       }
     ]
   },
 
   /* ---------------- THE WIRE ---------------- */
   stories: [
+    {
+      region: "usa", regionLabel: "Coverage desk", kind: "Access gaps", kindClass: "hot",
+      date: "2 Dec 2026",
+      title: "Backlog reviewed from 9 November to 2 December; some outcomes remain unverified",
+      body:
+        "This edition updates directly read reporting across the seven regions, not every global feed. USPA news and tournament pages and the National Polo Center site returned HTTP 403, so November American arena results remain unverified here; search snippets are not treated as match reports. The Al Habtoor November Tournament, La Dolfina's previously advertised 11 November auction, and the Australian Open and Ellerston finals also lack independently verified outcomes in this review. Their old fixture dates are not evidence that they remain upcoming. Login-only social posts and stream listings have not been treated as results.",
+      sources: [
+        { name: "USPA — arena report (access blocked)", url: "https://www.uspolo.org/news-social/news/12-clubs-and-six-circuits-represented-at-2026-national-arena-amateur-cup" },
+        { name: "VPA — directly read November results", url: "https://www.vicpolo.com.au/News/Articles/9-Nov-2026/Melbourne-Polo-Cup-Results" },
+        { name: "AAP — latest verified women's round", url: "https://www.aapolo.com/noticias/detalle/9349" }
+      ]
+    },
     /* ---- ARGENTINA ---- */
     {
       region: "arg", regionLabel: "Argentina", kind: "Calendar shake-up", kindClass: "hot",
@@ -100,12 +112,14 @@ window.POLO_DATA = {
       sources: [{ name: "Pololine", url: "https://www.pololine.com/news/133rd-hurlingham-open-la-natividad-la-dolfina-did-it-again/" }]
     },
     {
-      region: "arg", regionLabel: "Argentina", kind: "Live", kindClass: "live",
-      date: "15 Oct – 4 Nov 2026", accent: "var(--clay)",
-      title: "Tortugas final is set — now Sunday 8 Nov, after La Hache advanced on a goal-difference tiebreak to meet La Natividad La Dolfina",
+      region: "arg", regionLabel: "Argentina", kind: "Result", kindClass: "result",
+      date: "8 Nov 2026", accent: "var(--clay)",
+      title: "Tortugas complete: La Natividad La Dolfina beat La Hache 16-10",
       body:
-        "After more than a week lost to rain, the 86th Tortugas Open resumed on 15 October — relocated from Tortugas Country Club to the AAP's own Alfredo Lalor headquarters in Pilar, where the pitches had held up. Results there: Híper 21-10 La Aguada (Torito Ruiz Jorba scored 10) and La Irenita 14-12 Las Monjitas on the 15th; Ellerstina Indios Chapaleufú's extraordinary 16-15 comeback over La Ensenada, having trailed 7-12 at the break, plus La Natividad La Dolfina's tight 15-14 debut win over La Zeta Kazak on the 16th; Las Monjitas' 16-15 edge over Híper and La Hache's 19-12 debut win over La Irenita on the 18th; and La Natividad La Dolfina's 27-7 rout of Don Ercole plus La Zeta Kazak's first win, 14-11 over La Ensenada, on the 19th. Play then returned to Tortugas Country Club itself on 21 October: La Hache beat La Aguada 30-11 — one of the highest-scoring matches in the tournament's history, 41 goals between them, with Benjamin Panelo scoring 12 — and La Irenita beat Híper 21-14 behind five goals from Vizcacha MacDonough. Zone A was decided on 24 October: Ellerstina Indios Chapaleufú beat Don Ercole 16-11 — Facundo Pieres top-scoring with 11, seven from the penalty spot — and La Natividad La Dolfina, the reigning champion and the AAP's only surviving Triple Crown contender, beat La Ensenada 17-7 in heavy rain, both finishing Zone A 3-0 and unbeaten. That forced a Zone A decider on Saturday 31 October: La Natividad La Dolfina beat Ellerstina Indios Chapaleufú 18-10 (progression 1-2, 4-2, 6-4, 8-4, 10-4, 13-6, 16-6, 18-10), Camilo \"Jeta\" Castagnola scoring 8, to extend their unbeaten run to 19 straight matches and book the first final place. Zone B's run-in followed on 25 October: Las Monjitas routed La Aguada 22-8 — Rufino Bensadón scoring nine — while La Hache beat Híper 14-10 to stay unbeaten, setting up a Zone B decider between them on Sunday 1 November. Las Monjitas won that match 16-13, Bensadón scoring 11 and taking MVP, but La Irenita beating La Aguada 16-15 the same afternoon left La Hache, Las Monjitas and La Irenita tied on 6 points apiece. The three-way tiebreak, run strictly on results between the tied teams, went La Hache's way at +3 goal difference (31 for, 28 against), ahead of Las Monjitas (+1) and La Irenita (-4) — so La Hache reach the final despite losing their last group match. The AAP then moved the final back a day: announced on Wednesday 4 November, La Natividad La Dolfina and La Hache now meet on Sunday 8 November at 4:30pm, still on Cancha 6 at Tortugas — La Natividad chasing a 5th Triple Crown title and a 20th consecutive win, La Hache seeking revenge for their Hurlingham final defeat and their own 2nd Triple Crown.",
+        "The rain-delayed championship ended on Sunday 8 November with a 16-10 win for La Natividad La Dolfina. The teams were level at 8-8 after five chukkas before the champions pulled away. Bartolomé Castagnola Jr. scored six, Camilo Castagnola and Poroto Cambiaso five each; Poroto was the Francisco E. Dorignac MVP. This was the combined team's fifth straight Triple Crown tournament title, not five Tortugas titles or five complete Triple Crowns. The zone games and deciders remain in the historical ledger; the final is no longer an upcoming fixture.",
       sources: [
+        { name: "Pololine — full final report", url: "https://www.pololine.com/news/86th-tortugas-open-no-matter-how-hard-it-is-la-natividad-la-dolfina-did-it-again/" },
+        { name: "Olé — final and title sequence", url: "https://www.ole.com.ar/polo/abierto-tortugas-natividad-dolfina-vencio-hache-sigue-afilada_0_49ko82qOZC.html" },
         { name: "Pololine — La Hache and Las Monjitas to decide League B", url: "https://www.pololine.com/news/86th-tortugas-open-la-hache-and-las-monjitas-to-decide-league-b/" },
         { name: "AAP — official Zone A result and 31 Oct fixture", url: "https://aapolo.com/noticias/detalle/9310" },
         { name: "Pololine — La Hache and La Irenita victorious", url: "https://www.pololine.com/news/86th-tortugas-open-la-hache-and-la-irenita-claimed-impressive-wins/" },
@@ -127,8 +141,9 @@ window.POLO_DATA = {
       date: "2 Nov 2026",
       title: "La Hache brings in Yellowrose Polo Ranch as alliance sponsor for Tortugas and Palermo",
       body:
-        "A day after reaching the Tortugas final on the goal-difference tiebreak, La Hache Polo Team announced an alliance with Yellowrose Polo Ranch, the Punta del Este outfit founded in 1996 by Jorge \"Corcho\" Rodríguez. Yellowrose will back La Hache's 34-goal lineup — brothers Hilario (9) and Carlos María Ulloa (8), and brothers Benjamín (8) and Tomás Panelo (9) — through Saturday's final against La Natividad La Dolfina and into the 133rd Argentine Open at Palermo.",
+        "La Hache Polo Team announced an alliance with Yellowrose Polo Ranch, the Punta del Este outfit founded in 1996 by Jorge \"Corcho\" Rodríguez, for Tortugas and Palermo. The announcement concerned the 34-goal lineup of Hilario and Carlos María Ulloa with Benjamín and Tomás Panelo. The subsequent Tortugas final was played on 8 November, ending in a 16-10 defeat; the sponsorship announcement is archived here, not a new final fixture.",
       sources: [
+        { name: "Pololine — subsequent final result", url: "https://www.pololine.com/news/86th-tortugas-open-no-matter-how-hard-it-is-la-natividad-la-dolfina-did-it-again/" },
         { name: "Infobae", url: "https://www.infobae.com/deportes/2026/11/02/la-hache-y-yellowrose-se-unen-para-jugar-tortugas-y-palermo/" },
         { name: "Cadena 3", url: "https://www.cadena3.com/noticia/deportes/la-hache-y-yellowrose-polo-se-unen-para-brillar-en-tortugas-y-palermo_609433" }
       ]
@@ -149,14 +164,16 @@ window.POLO_DATA = {
       ]
     },
     {
-      region: "arg", regionLabel: "Argentina", kind: "Scheduling", kindClass: "hot",
-      date: "29 Oct 2026",
-      title: "Palermo's opening pushed back four days, after all — to 14 November",
+      region: "arg", regionLabel: "Argentina", kind: "Live", kindClass: "live",
+      date: "29 Nov 2026",
+      title: "La Zeta Kazak reach Palermo's final; La Natividad La Dolfina and La Hache decide the other place on 5 December",
       body:
-        "An update to our earlier read that the papal visit and Palermo's calendar wouldn't clash: on 29 October the AAP announced the 133rd Argentine Open will now open Saturday 14 November, not the originally billed 10th. Zone A plays at 2pm and 4:30pm that day, Zone B follows Sunday 15 November, and matchdays 3 and 4 move to Tuesday 17 and Wednesday 18 November. Pololine ties the change to Pope Leo XIV's 8–11 November Argentina visit; Prensa Polo's account is more layered, describing an initial Pope-driven shift to a 4 November start that was then pushed back further by the rain that had already disrupted the Tortugas Open, plus forecasts of more. Both agree the final is unaffected: Saturday 12 December, 4:30pm on Court 1, Campo Argentino de Polo.",
+        "La Zeta Kazak became the first team from the Qualification Tournament to reach an Argentine Open final, beating La Aguada 18-11 before Ellerstina Indios Chapaleufú's 13-12 win over Híper secured their place. Lorenzo Chavanne scored nine against La Aguada; Antonio Heguy scored Ellerstina's decisive goal. The AAP's La Aguada report body says 28 November, while its listing and Pololine place the round on 29 November; the ledger preserves that date discrepancy. In Zone A, La Hache beat La Ensenada 20-13 and La Natividad La Dolfina beat La Irenita 21-8 on 28 November. Those winners are scheduled to meet on 5 December at 4:30pm Buenos Aires time for the other final place. The championship match is scheduled for 12 December, not yet decided.",
       sources: [
-        { name: "Pololine — reschedule announced", url: "https://www.pololine.com/news/the-aap-announced-the-rescheduled-of-the-133rd-argentine-polo-open-championship/" },
-        { name: "Prensa Polo — full revised fixture list", url: "https://prensapolo.com/en/2026/10/29/fechas-palermo/" }
+        { name: "AAP — first finalist confirmed", url: "https://www.aapolo.com/noticias/detalle/9348" },
+        { name: "AAP — La Zeta Kazak 18-11 La Aguada (date discrepancy)", url: "https://www.aapolo.com/noticias/detalle/9347" },
+        { name: "Pololine — 29 November round and next fixtures", url: "https://www.pololine.com/news/133rd-argentine-polo-open-la-zeta-kazak-are-through-the-final-and-made-history/" },
+        { name: "Pololine — 28 November Zone A results", url: "https://www.pololine.com/news/la-hache-and-la-natividad-la-dolfina-will-search-for-a-spot-in-the-final-of-the-argentine-open/" }
       ]
     },
     {
@@ -169,32 +186,65 @@ window.POLO_DATA = {
     },
     {
       region: "arg", regionLabel: "Argentina", kind: "Breeding", kindClass: "",
-      date: "11 Nov 2026",
-      title: "La Dolfina's annual breeding auction returns mid-season",
+      date: "Status checked 2 Dec 2026",
+      title: "La Dolfina breeding: the previously listed auction date remains unverified",
       body:
-        "La Dolfina has run a Polo Argentino breeding programme for 25 years — a Criollo and Thoroughbred cross — and Cambiaso's string now exceeds 1,500 horses, headed by the mare Cuartetera. The annual Remate Anual de Cría is advertised for 11 November at La Dolfina Polo Club. Los Machitos, meanwhile, runs a permanent year-round online sales platform for the same breed. Auction date is advertised rather than independently confirmed.",
+        "La Dolfina's breeding page describes its Polo Argentino programme and more than 1,500 polo horses. It does not substantiate the 11 November auction date carried in our 8 November edition, and no independently verified auction outcome was located in this review. That elapsed entry has been removed from the upcoming calendar; it is not evidence that an auction took place or is still to come.",
       sources: [
         { name: "La Dolfina — Cría", url: "https://ladolfina.com/en/pages/cria" },
         { name: "Los Machitos", url: "https://losmachitos.com/en/home" }
       ]
     },
     {
-      region: "arg", regionLabel: "Argentina", kind: "Women", kindClass: "",
-      date: "26 Nov – 11 Dec 2026",
-      title: "X Argentine Women's Open: La Dolfina field a 38-goal side",
+      region: "arg", regionLabel: "Argentina", kind: "Women", kindClass: "live",
+      date: "30 Nov 2026",
+      title: "Women's Open: La Dolfina Thai Polo beat UAE 9-3 in the second round",
       body:
-        "Mía Cambiaso (10) leads the highest-rated lineup of the tournament alongside Catalina Lavinia (9), Millie Hine (9) and Hope Arellano (10). Cambiaso is one of only four women rated at 10 goals, following a fifth Argentine Women's Open title in 2025.",
-      sources: [{ name: "Pololine", url: "https://www.pololine.com/news/teams-dates-for-the-x-argentine-womens-open-have-been-unveiled/" }]
+        "The defending champions' 38-goal side beat UAE Polo 9-3 in Pilar on 30 November, with Mía Cambiaso and Millie Hine scoring three each. La Dolfina II beat La Ensenada 10-6, while Cuatro Vientos Kielder Agro beat Capilla del Señor La Herencia NBP 10-5. The AAP schedules round three for 3 December; the final is advertised for 11 December at Palermo. These are qualification results, not a title award.",
+      sources: [
+        { name: "AAP — second-round scores and next fixtures", url: "https://www.aapolo.com/noticias/detalle/9349" },
+        { name: "Pololine — format and final date", url: "https://www.pololine.com/news/all-set-and-ready-for-the-10th-womens-argentine-open-was-conducted/" }
+      ]
     },
     {
-      region: "arg", regionLabel: "Argentina", kind: "New event", kindClass: "hot",
-      date: "26 Oct 2026",
-      title: "Copa La Hache opens at the club's own ground — ten teams, 18-20 goal",
+      region: "arg", regionLabel: "Argentina", kind: "Result", kindClass: "result",
+      date: "11 Nov 2026",
+      title: "Balanz Capital win the fourth Copa La Hache, 15-10",
       body:
-        "The fourth edition of the Copa La Hache began on 26 October at the namesake club in General Rodríguez, Buenos Aires Province, and runs through to 11 November. Ten teams — La Esperanza, La Ensenada, Colorado, La Fe, Balanz Capital, La Dolfina Marqués de Riscal, Hípica Polo, Lavinia, Cría Marmén and Cría Libélula — are split into two five-team leagues playing four qualification games each, with Camilo Castagnola, Hilario Ulloa, Lorenzo Chavanne and Jerónimo del Carril among the players involved. Matches run six chukkas with no draws permitted; the two league winners meet in the Copa La Hache final on 11 November, with the second-placed sides contesting the Copa Clonargen earlier that day. Opening day, 26 October, produced four results: La Esperanza 13-5 La Fe, Cría Libélula 8-5 Lavinia, La Dolfina Marqués de Riscal 12-10 Cría Marmén and Balanz Capital 12-6 Colorado.",
+        "Balanz Capital beat La Dolfina Marqués de Riscal 15-10 in the final at La Hache Polo Club, General Rodríguez, on 11 November. Camilo 'Jeta' Castagnola was final MVP. Lac Erika, ridden by Lucas Criado Jr., received the Argentine-bred award; Rolinga Monaguilla, ridden by Lorenzo Chavanne, was Best Playing Pony. The tournament is complete, superseding our opening-day preview.",
       sources: [
-        { name: "Pololine — tournament preview", url: "https://www.pololine.com/news/the-copa-la-hache-is-coming-up/" },
-        { name: "Pololine — opening-day results", url: "https://www.pololine.com/news/the-fourth-edition-of-the-copa-la-hache-kicked-off/" }
+        { name: "Pololine — final, published 12 November", url: "https://www.pololine.com/news/balanz-capital-won-the-copa-la-hache/" }
+      ]
+    },
+    {
+      region: "arg", regionLabel: "Argentina", kind: "Result", kindClass: "result",
+      date: "15–27 Nov 2026",
+      title: "Epona, Savoir and Bajaj win November titles at Los Machitos and Minuto Siete",
+      body:
+        "Epona came from behind to beat Roxbury Riders 8-6 in the Copa RUS Los Machitos final on 15 November, with Fermín MacDonough named MVP. Two separate finals followed at Minuto Siete on 27 November: Savoir beat UAE El Overo 6-5 for the Pink Polo Cup, Mora Castagnola scoring five and taking MVP; Bajaj beat Global Port 11-9 for the Copa La Martina, with Patricio Gaynor named MVP. These are distinct tournaments, separate from the Argentine Women's Open.",
+      sources: [
+        { name: "Pololine — Copa RUS Los Machitos final", url: "https://www.pololine.com/news/epone-the-champions-of-the-copa-rus-los-machitos/" },
+        { name: "Pololine — Pink Polo Cup final", url: "https://www.pololine.com/news/savoir-polo-the-winners-of-the-pink-polo-cup/" },
+        { name: "Pololine — Copa La Martina final", url: "https://www.pololine.com/news/bajaj-polo-claimed-the-copa-la-martina/" }
+      ]
+    },
+    {
+      region: "arg", regionLabel: "Argentina", kind: "Fixture", kindClass: "",
+      date: "2 Dec 2026",
+      title: "Cámara de Diputados semifinals scheduled today in Pilar",
+      body:
+        "The AAP lists La Fija La Saga against La Dolfina at 2pm and Velay against La Ensenada II at 4:30pm on 2 December, Buenos Aires time. All four won their groups in the 16-team competition. The tournament is scheduled to finish on 7 December. These are announced fixtures at the time of this morning's review, not played semifinal results.",
+      sources: [{ name: "AAP — group results and semifinal schedule", url: "https://www.aapolo.com/noticias/detalle/9325" }]
+    },
+    {
+      region: "europe", regionLabel: "Spain", kind: "Result", kindClass: "result",
+      date: "15 Nov 2026",
+      title: "PX win the Copa Sotoestates to close Sotogrande's autumn tour",
+      body:
+        "PX beat Quinto Elemento Adrenalina 9-5.5 in the 15 November final, closing the Iberian Polo Tour de Otoño. Pelayo Berazadi scored five and was MVP; JNA Floresta was Best Playing Pony. Earlier in the series, Pololine's 10 November report records Los Schatzies beating PX in the Open de Andalucía; its malformed headline score is not copied into the ledger as a new verified score.",
+      sources: [
+        { name: "Pololine — Copa Sotoestates final", url: "https://www.pololine.com/news/px-won-the-copa-sotoestates-the-last-tournament-of-the-iberian-polo-tour-de-otono/" },
+        { name: "Pololine — Open de Andalucía report", url: "https://www.pololine.com/news/los-schatzies-won-the-open-de-andalucia/" }
       ]
     },
     {
@@ -310,11 +360,14 @@ window.POLO_DATA = {
     },
     {
       region: "usa", regionLabel: "United States", kind: "Looking ahead", kindClass: "",
-      date: "27 Dec 2026 – 2 May 2027",
-      title: "Wellington's next season lands a world championship",
+      date: "3 Dec 2026 – 2 May 2027",
+      title: "Palm Beach circuit starts at Port Mayaca on 3 December, ahead of NPC's Sunday season",
       body:
-        "The National Polo Center season opens 27 December. The 2027 Gauntlet runs C.V. Whitney (27 Jan–21 Feb), Gold Cup (24 Feb–21 Mar) and U.S. Open (24 Mar–18 Apr). Closing it out, and a first for the United States: the II FIP Women's World Polo Championship, 24 April – 2 May 2027.",
-      sources: [{ name: "Town-Crier", url: "https://gotowncrier.com/2026/08/national-polo-center-announces-2027-schedule-in-wellington/" }]
+        "Distinguish the regional circuit from NPC's own Sunday opening: Pololine lists the 12-16 goal Heritage Cup at Port Mayaca from 3 December to 3 January, before NPC's 27 December opening. The U.S. Open Women's Championship runs 25 January–14 February: the Town-Crier specifies Port Mayaca for preliminary play and NPC for the semifinals and final. The NPC Gauntlet remains C.V. Whitney (27 January–21 February), Gold Cup (24 February–21 March) and U.S. Open (24 March–18 April), followed by the FIP Women's World Championship on 24 April–2 May. Both press calendars were directly read; NPC's own site returned HTTP 403.",
+      sources: [
+        { name: "Pololine — circuit calendar and venues", url: "https://www.pololine.com/news/palm-beach-is-getting-ready-for-the-2027-season/" },
+        { name: "Town-Crier — previously announced NPC season", url: "https://gotowncrier.com/2026/08/national-polo-center-announces-2027-schedule-in-wellington/" }
+      ]
     },
     {
       region: "usa", regionLabel: "United States", kind: "Broadcast", kindClass: "",
@@ -337,11 +390,12 @@ window.POLO_DATA = {
     },
     {
       region: "usa", regionLabel: "United States", kind: "Milestone", kindClass: "",
-      date: "2 Nov 2026",
-      title: "Dale Smicklas, Robert Gerry Jr. and three others named to the 2027 Polo Hall of Fame",
+      date: "26 Nov 2026 report",
+      title: "Polo Hall of Fame: Smicklas and Gerry lead the 2027 honours; Biddle and Scherer receive Iglehart awards",
       body:
-        "The Museum of Polo and Hall of Fame in Lake Worth announced its 2027 inductees: two-time World Cup champion Dale Smicklas, 1930s-40s 8-goaler Robert Gerry Jr., longtime USPA executive Tom Biddle Sr., and Allan Scherer — polo director of Palm Beach Polo during its 1970s-80s prime and the USPA's first executive director — alongside two legendary horses, Disney (Jesse Bray) and Yarara (Michael Phipps). Smicklas won the 30-goal World Cup in 1991 and 1993, the C.V. Whitney Cup, two Pacific Coast Opens, two East Coast Opens and the Coronation Cup. The 38th Hall of Fame Induction Ceremony and Awards Dinner is set for Friday 12 February 2027 at the Museum of Polo.",
+        "The Town-Crier's November report distinguishes the honours: Dale Smicklas and Robert Gerry Jr. enter the Hall of Fame; Tom Biddle Sr. receives the Iglehart Award, with Allan Scherer honoured posthumously in that category. Disney, owned and played by Jesse Bray, and Yarara, owned and played by Michael Phipps, are the Horses to Remember honorees. The 38th induction ceremony and awards dinner is scheduled for 12 February 2027. This corrects our earlier headline's inaccurate count rather than announcing a second set of inductees.",
       sources: [
+        { name: "Town-Crier — honorees, categories and ceremony", url: "https://gotowncrier.com/2026/11/museum-of-polo-announces-its-2027-hall-of-fame-inductees/" },
         { name: "Museum of Polo — press release", url: "https://polomuseum.org/museum-of-polo-announces-upcoming-2027-hall-of-fame-inductees/" },
         { name: "USPA — 2027 inductees announced", url: "https://www.uspolo.org/news-social/news/2027-museum-of-polo-and-hall-of-fame-inductees-announced" }
       ]
@@ -499,11 +553,13 @@ window.POLO_DATA = {
     },
     {
       region: "europe", regionLabel: "FIP", kind: "Confirmed", kindClass: "hot",
-      date: "4–14 Feb 2027",
-      title: "The FIP World Championship has a home at last: Uruguay",
+      date: "Qualification checked 2 Dec 2026",
+      title: "Uruguay World Championship: Pakistan qualify from Abuja; Argentina's earlier Zone B question remains unresolved here",
       body:
-        "After the UAE withdrew in May from hosting the XIII World Polo Championship, FIP has confirmed the event for Uruguay in 2027 — Punta del Este and José Ignacio, 4–14 February, in the 10–14 goal bracket. Switzerland became the latest qualifier, winning the Zone C playoff at Chantilly unbeaten ahead of France, with England third and out. They join Spain (defending champions), Uruguay (hosts) and the USA, who beat Mexico 6-4 in Wellington. Argentina's South American Zone B series against Peru, played as two four-chukka test matches at Lima Polo Club on 15 and 17 October, went right to the wire: Argentina won the first leg 7-6, then lost the second 6½-6 (Peru took a half-goal handicap credit), leaving Argentina Polo Team ahead by half a goal on aggregate. The AAP says it is now awaiting FIP's ruling on whether that margin is enough for direct qualification, or whether Argentina must instead play off against the winner of the parallel Chile-Brazil series.",
+        "Pakistan secured a place at the February 2027 championship in Uruguay by beating Nigeria 9-5 in Abuja, having also beaten Iran and India. Radio Pakistan's 16 November bulletin and The Nation's 17 November report agree on qualification and the Nigeria score. The previously announced Uruguay window is 4–14 February, in the 10–14 goal bracket. Our earlier Zone B report was last substantiated by the AAP's account of Argentina's 15 and 17 October matches against Peru; no accessible ruling resolving that qualification question was verified on 2 December. The uncertainty belongs to that October report, not a claim that FIP is still deliberating today.",
       sources: [
+        { name: "Radio Pakistan — qualification confirmed", url: "https://www.radio.gov.pk/16-11-2026/pakistan-qualify-for-13th-polo-world-cup" },
+        { name: "The Nation — unbeaten Abuja campaign", url: "https://www.nation.com.pk/17-Nov-2026/pakistan-qualify-13th-polo-world-cup-beating-nigeria" },
         { name: "FIP (official)", url: "https://www.fippolo.com/post/switzerland-qualifies-for-the-xiii-fip-world-polo-championship" },
         { name: "Asociación Uruguaya de Polo calendar", url: "https://polohub.net/es/noticias/la-asociacion-uruguaya-de-polo-publica-el-calendario-completo-de-su-te" },
         { name: "AAP — Lima result", url: "https://www.aapolo.com/index.php/noticias/detalle/9291" }
@@ -537,14 +593,30 @@ window.POLO_DATA = {
     /* ---- MIDDLE EAST ---- */
     {
       region: "gulf", regionLabel: "UAE", kind: "Season opens", kindClass: "hot",
-      date: "24 Oct 2026", accent: "var(--clay)",
-      title: "Dubai's season opens on Saturday — Al Habtoor confirms a 15-event calendar through April",
+      date: "Calendar checked 2 Dec 2026", accent: "var(--clay)",
+      title: "Dubai season: National Day Cup complete; Silver and Gold Cup dates remain on the official calendar",
       body:
-        "Al Habtoor Polo Resort & Club's 2026-27 season formally opened 24 October with the Ladies Charity Cup, following a 19 September exhibition match. The club's published calendar runs 15 events to 24 April 2027: a Halloween Cup (2-4 goal) followed 26–31 October, an Al Habtoor November Tournament (4-6 goal) runs 9–14 November, the UAE National Day Tournament (8-10 goal) runs 24–28 November, the Sir Winston Churchill Cup (8-10 goal) runs 2–5 December, and an Al Habtoor Polo Festival (2-4 goal) closes out the calendar year 14–19 December. The headline Dubai Gold Cup Series — Gold Cup, Silver Cup, Challenge Cup, Dubai Cup and Masters Cup, up to 20 goals — runs across five tournaments in 2027, with the Silver Cup confirmed for 23 January – 6 February and the Gold Cup for 3–20 March. The Halloween Cup itself wrapped 31 October: hosts Habtoor Polo beat Belgravia Bayt 6-4.5 in the final (Mehran Polo won the Subsidiary Final 7-5 over TVC-PBS), with Hakoon Boyd named MVP.",
+        "The Dubai Polo Gold Cup calendar still lists the 20-goal Silver Cup for 23 January–6 February 2027 and Gold Cup for 3–20 March. The UAE National Day Cup has finished: Habtoor beat Mehran 11-4.5 on 28 November. No independently verified outcome was located for the previously listed 9–14 November Al Habtoor tournament. The current readable series calendar does not list the previously advertised 2–5 December Churchill Cup or 14–19 December festival; those dates remain explicitly unverified rather than being presented as current confirmed fixtures.",
       sources: [
+        { name: "Ten Furlongs — National Day Cup final", url: "https://tenfurlongsmagazine.com/index.php/news/habtoor-polo-beat-mehran-polo-to-win-uae-national-day-cup" },
         { name: "Dubai Polo Gold Cup (official calendar)", url: "https://www.dubaipologoldcup.com/" },
         { name: "UAE Human Journey — 2026-27 season, 15 events confirmed", url: "https://blog.uaehumanjourney.com/en/2026/10/23/al-habtoor-polo-season-2026-2027-features-15-exciting-events-led-by-the-dubai-gold-cup-series/" },
         { name: "Al Habtoor Polo Club — Halloween Cup 2026 final recap", url: "https://www.alhabtoorpoloclub.com/news/550/habtoor-polo-claim-the-halloween-cup-2026-title!" }
+      ]
+    },
+    {
+      region: "gulf", regionLabel: "UAE", kind: "Result", kindClass: "result",
+      date: "28 Nov 2026",
+      title: "Habtoor beat Mehran 11-4.5 to win the UAE National Day Cup",
+      body:
+        "Habtoor led throughout the final at Al Habtoor Polo Club, opening a 9-2.5 advantage by the second chukka before winning 11-4.5. Khalaf Al Habtoor was MVP; Canaria, ridden by Juan Cruz Guevara, was Best Playing Pony. Team VC beat PBS 11-6.5 in the separate subsidiary final. The National Day Cup is complete and has been removed from the upcoming calendar.",
+      score: [
+        { team: "Habtoor Polo", goals: "11", win: true },
+        { team: "Mehran Polo", goals: "4.5" }
+      ],
+      sources: [
+        { name: "Ten Furlongs — 1 December final report", url: "https://tenfurlongsmagazine.com/index.php/news/habtoor-polo-beat-mehran-polo-to-win-uae-national-day-cup" },
+        { name: "Al Habtoor — official final report", url: "https://www.alhabtoorpoloclub.com/news/552/habtoor-polo-crowned-winners-of-the-uae-national-day-cup-2026" }
       ]
     },
     {
@@ -594,7 +666,7 @@ window.POLO_DATA = {
       date: "2026 edition",
       title: "Qatar builds a waterfront tournament — and its first women's team",
       body:
-        "Polo AlMarsa, staged at Old Doha Port, is Qatar's first waterfront polo event; Team Lusail won the inaugural Championship Cup with players from Qatar, Argentina and Chile, and the event took four golds at the Qatar Event Show Awards. The 2026 edition is now confirmed for 10–12 December at Old Doha Port, and will introduce Qatar's first women's polo team — the roster has not yet been named.",
+        "Polo AlMarsa's official site confirms a return to Old Doha Port in 2026 following the December 2025 inaugural event. Our earlier edition listed 10–12 December and a first Qatari women's team from secondary announcements. The date listing returned HTTP 403 during the 2 December review, and the readable official page did not expose those dates or a women's roster. Both details therefore remain previously announced, not newly reconfirmed here.",
       sources: [
         { name: "Polo AlMarsa", url: "https://poloalmarsa.com/" },
         { name: "Qatar Tribune — women's team confirmed", url: "https://www.qatar-tribune.com/article/252004/nation/four-golds-among-seven-event-show-prizes-for-polo-almarsa" },
@@ -603,6 +675,17 @@ window.POLO_DATA = {
     },
 
     /* ---- ASIA ---- */
+    {
+      region: "asia", regionLabel: "Pakistan / Nigeria", kind: "Qualification", kindClass: "result",
+      date: "Confirmed 16 Nov 2026",
+      title: "Pakistan take Abuja's World Cup berth after a 9-5 win over Nigeria",
+      body:
+        "Pakistan qualified unbeaten from the four-team Zone E tournament in Abuja, beating Nigeria 9-5 after victories against Iran and India. Radio Pakistan confirmed qualification on 16 November; The Nation followed on 17 November. The berth is for the February 2027 World Championship in Uruguay, not a world title. Search reports disagree over handicap half-goals in the earlier Iran and India games, so those scores are not added as verified results.",
+      sources: [
+        { name: "Radio Pakistan — 16 November bulletin", url: "https://www.radio.gov.pk/16-11-2026/pakistan-qualify-for-13th-polo-world-cup" },
+        { name: "The Nation — 17 November report", url: "https://www.nation.com.pk/17-Nov-2026/pakistan-qualify-13th-polo-world-cup-beating-nigeria" }
+      ]
+    },
     {
       region: "asia", regionLabel: "India", kind: "Heritage", kindClass: "",
       date: "2026 season",
@@ -729,12 +812,15 @@ window.POLO_DATA = {
       sources: [{ name: "Sandton Times", url: "https://sandtontimes.co.za/2026-nedbank-international-polo/" }]
     },
     {
-      region: "africa", regionLabel: "South Africa", kind: "Fixture", kindClass: "",
+      region: "africa", regionLabel: "South Africa", kind: "Result", kindClass: "result",
       date: "14 Nov 2026",
-      title: "England to defend a defeat against South Africa at the Standard Bank Test Match",
+      title: "South Africa and England draw the Standard Bank Test 6-6",
       body:
-        "South Africa won last year's Standard Bank Polo Test Match 8-6 at Val de Vie Estate in Paarl and will defend the title on home ground on 14 November, led by Jannie Steenkamp alongside Dirk van Reenen, Jack Spilsbury and James Gilson. England's side is captained by Matt Perry, with Marcus Cork, Ollie Cork and Harry Muddle.",
-      sources: [{ name: "Val de Vie Estate", url: "https://www.valdevie.co.za/event/standard-bank-polo-test-match/" }]
+        "The 14 November international at Val de Vie Estate ended 6-6, with no outright winner. England captain Matt Perry received MVP. Polo Times' 16 November report records the draw, independently echoed by a 19 November South African report. This supersedes our fixture preview; no champion has been invented for the results ledger.",
+      sources: [
+        { name: "Polo Times — 16 November match report", url: "https://www.polotimes.co.uk/index.php?pg=35&story=3707" },
+        { name: "Mzansi Urban Report — 19 November recap", url: "https://mzansiurbanreport.com/2026/11/19/val-de-vie-polo-test-ends-level-at-6-6/" }
+      ]
     },
     {
       region: "africa", regionLabel: "Morocco", kind: "International", kindClass: "",
@@ -779,8 +865,10 @@ window.POLO_DATA = {
       date: "25 Oct 2026",
       title: "Correction: El-Amin's 2026 Georgian Cup was a 10-10 draw and a 17th title, not a 12-4 win and a 16th",
       body:
-        "An earlier edition of this page misdated the Georgian Cup result, citing a Daily Trust/Blueprint report of El-Amin's 12-4 win over Kaduna Makarfi — a 16th title — as 2026 news. That match was in fact the 2025 final (the 104th edition); Blueprint's own follow-up confirms it explicitly. The actual 2026 final, which Guardian Nigeria and Sporting Tribune labelled the 106th Kaduna International Polo Tournament (a later Guardian follow-up instead calls it the tournament's \"107th anniversary\" — the two accounts are not reconciled), ended on Sunday 25 October at Murtala Mohammed Square: defending champions El-Amin played out a 10-10 draw with Malcomais (also rendered Malcomines) in the Georgian Cup final — their 17th title, extending their own record. The sources also disagree on how the trophy was awarded: Guardian and Sporting Tribune's original reports said El-Amin were awarded it on the outcome of the two sides' previous meeting earlier in the tournament, while Guardian's own 4 November follow-up instead says the final was for the tournament's \"Argentine Ambassador's Cup\" and that El-Amin \"won the laurel on a toss.\" That same follow-up adds that Kaduna Sublime won the separately contested Emir of Katsina Cup, Kaduna Musaco took the Imani Cup, and Duku Rocks won the El-Amin Cup — none of which appeared in the earlier reports. Separately, the Nigerian Polo Association confirmed it will host the Zone E Playoffs of the XIII FIP World Polo Championship at Guards Polo Club, Abuja, from 9 to 16 November — six matches over the week (decisive rounds 11, 13 and 15 November) between Nigeria, India, Iran and Pakistan for a single berth at the February 2027 World Championship in Punta del Este, Uruguay. It follows the USA's Zone A qualification in Wellington in May.",
+        "Historical correction retained: the 12-4 Georgian Cup win and 16th title previously reported here belonged to 2025. The 25 October 2026 final was reported as El-Amin 10-10 Malcomais (also rendered Malcomines), with El-Amin awarded a 17th title. The earlier Guardian and Sporting Tribune accounts cite the teams' previous meeting; Guardian's 4 November follow-up instead describes an award on a toss and also calls the match the Argentine Ambassador's Cup. The conflicting tournament numbering and method of award remain unresolved; the historical ledger preserves that uncertainty. Separately, the 9–16 November Abuja Zone E qualifying window has elapsed: Pakistan qualified for Uruguay after beating Nigeria 9-5, confirmed by Radio Pakistan on 16 November and The Nation on 17 November. It is no longer an upcoming Nigerian fixture.",
       sources: [
+        { name: "Radio Pakistan — Abuja qualification result", url: "https://www.radio.gov.pk/16-11-2026/pakistan-qualify-for-13th-polo-world-cup" },
+        { name: "The Nation — Pakistan unbeaten in Abuja", url: "https://www.nation.com.pk/17-Nov-2026/pakistan-qualify-13th-polo-world-cup-beating-nigeria" },
         { name: "Guardian Nigeria — El-Amin wins 17th Georgian Cup, 106th edition, 10-10 draw", url: "https://guardian.ng/news/kaduna-international-polo-el-amin-wins-georgian-cup/" },
         { name: "Sporting Tribune — El-Amin win Georgian Cup on a draw", url: "https://sportingtribune.com/kaduna-international-polo-defending-champions-el-amin-win-georgian-cup/" },
         { name: "Blueprint — El-Amin win record 17th title, clarifies 2025 vs. 2026 finals", url: "https://blueprint.ng/polo-kadunas-el-amin-win-record-17th-title-in-firstbank-sponsored-georgian-cup/" },
@@ -790,7 +878,27 @@ window.POLO_DATA = {
       ]
     },
 
+    {
+      region: "africa", regionLabel: "Kenya / Nigeria", kind: "Result", kindClass: "result",
+      date: "8 Nov 2026",
+      title: "Lagos retain the Simon Kuseyo Memorial Cup on penalties",
+      body:
+        "Lagos Polo Club and Nairobi Polo Club finished 3-3 before Lagos won the penalty count 3-0 to retain the memorial trophy in Nairobi. Citizen Digital's 9 November report identifies Lagos captain Sayyu Dantata and records both the drawn match and separate shoot-out. The elapsed 7–8 November fixture has been removed from the upcoming calendar; 3-0 is not presented as the match score.",
+      sources: [{ name: "Citizen Digital — match and penalty result", url: "https://citizen.digital/article/lagos-polo-club-edge-nairobi-polo-to-win-simon-kuseyo-cup-n393602" }]
+    },
     /* ---- OCEANIA ---- */
+    {
+      region: "oceania", regionLabel: "Australia", kind: "Results / fixtures", kindClass: "",
+      date: "9 Nov – 1 Dec 2026 reports",
+      title: "Victoria: RGR/Vallex Blue win Melbourne's 8-goal trophy; Eynesbury returns after a rain cancellation",
+      body:
+        "The Victorian Polo Association's 9 November results bulletin names RGR/Vallex Blue as Melbourne Cup Trophy winners and EPC as the 2–4 goal league's 2 Goal Trophy winners. It gives no final scores or runners-up, so none are supplied here. Eynesbury's 21–22 November tournament was cancelled because of rain; a separate 1 December announcement schedules a new tournament for 5–6 December, with 6, 2–4, 0 and sub-zero goal grades. The new fixture is not a result or proof that the cancelled tournament was played.",
+      sources: [
+        { name: "VPA — Melbourne Polo Cup results, 9 November", url: "https://www.vicpolo.com.au/News/Articles/9-Nov-2026/Melbourne-Polo-Cup-Results" },
+        { name: "VPA — 21 November cancellation", url: "https://www.vicpolo.com.au/News/Articles/21-Nov-2026/Eynesbury-Tournament-cancelled" },
+        { name: "VPA — 5–6 December announcement", url: "https://www.vicpolo.com.au/News/Articles/1-Dec-2026/EPC-Tournament-5th-and-6th-December-2026" }
+      ]
+    },
     {
       region: "oceania", regionLabel: "New Zealand", kind: "Result", kindClass: "result",
       date: "15 Feb 2026",
@@ -808,13 +916,14 @@ window.POLO_DATA = {
     },
     {
       region: "oceania", regionLabel: "Australia", kind: "Gap", kindClass: "",
-      date: "20 Sept 2026",
-      title: "The Australian Open was played — but no result has been published",
+      date: "Status checked 2 Dec 2026",
+      title: "Australian Open and Ellerston outcomes remain unverified in this review",
       body:
-        "Finals day was scheduled at Elysian Fields, Boyland, Queensland, run by the South East Queensland Polo Club. No winner or score could be found in any accessible source. Ellerston, the Packer family estate in the Hunter Valley that anchors Australian high-goal polo, held its Kerry Packer Challenge Cup finals on 29 March; that result is likewise unpublished. The pattern continued at Ellerston's spring series: the 12-goal Ellerston Spring Trophy final, Gardenvale v. Wright Pastoral, was played 25 October per NSW Polo's own published schedule, with a live stream link issued in advance — but, as of this update, no winner or score has appeared on NSW Polo, Ellerston TV or any other accessible source. Ellerston TV and PoloCam TV carry the matches.",
+        "The Australian Open's previously listed 20 September finals day and Ellerston's 29 March Kerry Packer Challenge Cup and 25 October Spring Trophy finals are elapsed fixtures, not proof of play or an outcome. This review did not independently verify their winners and scores. NSW Polo's prior Spring Trophy listing named Gardenvale and Wright Pastoral, but a fixture or stream link is not a result. An accessible LA POLO article offers an outcome; its page also displays an AI-generated notice, and no independent federation confirmation was established here, so that score is not promoted into the verified ledger. This is a coverage gap, not a claim that no result has been published anywhere.",
       sources: [
         { name: "Australian Polo Federation", url: "https://www.australianpolo.com.au/" },
         { name: "Ellerston TV", url: "https://tv.ellerston.com/" },
+        { name: "NSW Polo — current news reviewed", url: "https://www.nswpolo.com.au/" },
         { name: "NSW Polo — Ellerston Spring Trophy final schedule", url: "https://www.nswpolo.com.au/News/Articles/24-Oct-2026/Ellerston-Spring-Trophy-and-Archibald-Cudmore-Trophy-Finals-Sunday-25-October" }
       ]
     },
@@ -834,9 +943,51 @@ window.POLO_DATA = {
 
   /* ---------------- RESULTS LEDGER ---------------- */
   results: [
+    { date: "30 Nov 2026", event: "X Argentine Women's Open (qualification)", region: "Argentina", winner: "La Dolfina Thai Polo", score: "9–3", runnerUp: "UAE Polo",
+      sources: [{ name: "AAP — round two", url: "https://www.aapolo.com/noticias/detalle/9349" }] },
+    { date: "30 Nov 2026", event: "X Argentine Women's Open (qualification)", region: "Argentina", winner: "La Dolfina II", score: "10–6", runnerUp: "La Ensenada",
+      sources: [{ name: "AAP — round two", url: "https://www.aapolo.com/noticias/detalle/9349" }] },
+    { date: "30 Nov 2026", event: "X Argentine Women's Open (qualification)", region: "Argentina", winner: "Cuatro Vientos Kielder Agro", score: "10–5", runnerUp: "Capilla del Señor La Herencia NBP",
+      sources: [{ name: "AAP — round two", url: "https://www.aapolo.com/noticias/detalle/9349" }] },
+    { date: "29 Nov 2026", event: "133rd Argentine Open (Zone B)", region: "Argentina", winner: "Ellerstina Indios Chapaleufú Vista", score: "13–12", runnerUp: "Híper",
+      sources: [{ name: "AAP — result and first finalist", url: "https://www.aapolo.com/noticias/detalle/9348" }] },
+    { date: "28/29 Nov 2026 (sources differ)", event: "133rd Argentine Open (Zone B)", region: "Argentina", winner: "La Zeta Kazak", score: "18–11", runnerUp: "La Aguada Daily Mail",
+      sources: [
+        { name: "AAP — body says 28 November", url: "https://www.aapolo.com/noticias/detalle/9347" },
+        { name: "Pololine — round dated 29 November", url: "https://www.pololine.com/news/133rd-argentine-polo-open-la-zeta-kazak-are-through-the-final-and-made-history/" }
+      ] },
+    { date: "28 Nov 2026", event: "133rd Argentine Open (Zone A)", region: "Argentina", winner: "La Hache", score: "20–13", runnerUp: "La Ensenada",
+      sources: [{ name: "Pololine — Zone A round", url: "https://www.pololine.com/news/la-hache-and-la-natividad-la-dolfina-will-search-for-a-spot-in-the-final-of-the-argentine-open/" }] },
+    { date: "28 Nov 2026", event: "133rd Argentine Open (Zone A)", region: "Argentina", winner: "La Natividad La Dolfina", score: "21–8", runnerUp: "La Irenita",
+      sources: [{ name: "Pololine — Zone A round", url: "https://www.pololine.com/news/la-hache-and-la-natividad-la-dolfina-will-search-for-a-spot-in-the-final-of-the-argentine-open/" }] },
+    { date: "28 Nov 2026", event: "UAE National Day Cup", region: "UAE · Al Habtoor", winner: "Habtoor Polo", score: "11–4.5", runnerUp: "Mehran Polo",
+      sources: [{ name: "Ten Furlongs — final report", url: "https://tenfurlongsmagazine.com/index.php/news/habtoor-polo-beat-mehran-polo-to-win-uae-national-day-cup" }] },
+    { date: "27 Nov 2026", event: "Pink Polo Cup", region: "Argentina · Minuto Siete", winner: "Savoir Polo", score: "6–5", runnerUp: "UAE El Overo",
+      sources: [{ name: "Pololine — final report", url: "https://www.pololine.com/news/savoir-polo-the-winners-of-the-pink-polo-cup/" }] },
+    { date: "27 Nov 2026", event: "Copa La Martina", region: "Argentina · Minuto Siete", winner: "Bajaj Polo", score: "11–9", runnerUp: "Global Port",
+      sources: [{ name: "Pololine — final report", url: "https://www.pololine.com/news/bajaj-polo-claimed-the-copa-la-martina/" }] },
+    { date: "Confirmed 16 Nov 2026", event: "FIP World Championship Zone E qualifier", region: "Nigeria · Abuja", winner: "Pakistan", score: "9–5", runnerUp: "Nigeria",
+      sources: [
+        { name: "Radio Pakistan — publication date; match date not specified", url: "https://www.radio.gov.pk/16-11-2026/pakistan-qualify-for-13th-polo-world-cup" },
+        { name: "The Nation — qualification confirmed", url: "https://www.nation.com.pk/17-Nov-2026/pakistan-qualify-13th-polo-world-cup-beating-nigeria" }
+      ] },
+    { date: "15 Nov 2026", event: "Copa Sotoestates (Iberian Polo Tour)", region: "Spain · Sotogrande", winner: "PX", score: "9–5.5", runnerUp: "Quinto Elemento Adrenalina",
+      sources: [{ name: "Pololine — final report", url: "https://www.pololine.com/news/px-won-the-copa-sotoestates-the-last-tournament-of-the-iberian-polo-tour-de-otono/" }] },
+    { date: "15 Nov 2026", event: "Copa RUS Los Machitos", region: "Argentina", winner: "Epona", score: "8–6", runnerUp: "Roxbury Riders",
+      sources: [{ name: "Pololine — final report", url: "https://www.pololine.com/news/epone-the-champions-of-the-copa-rus-los-machitos/" }] },
+    { date: "14 Nov 2026", event: "Standard Bank Polo Test Match (draw)", region: "South Africa · Val de Vie", winner: "Draw — South Africa", score: "6–6", runnerUp: "England (shared honours)",
+      sources: [{ name: "Polo Times — match report", url: "https://www.polotimes.co.uk/index.php?pg=35&story=3707" }] },
+    { date: "11 Nov 2026", event: "Copa La Hache", region: "Argentina", winner: "Balanz Capital", score: "15–10", runnerUp: "La Dolfina Marqués de Riscal",
+      sources: [{ name: "Pololine — final report", url: "https://www.pololine.com/news/balanz-capital-won-the-copa-la-hache/" }] },
+    { date: "Reported 9 Nov 2026", event: "Melbourne Polo Cup (8-goal Melbourne Cup Trophy)", region: "Australia · Victoria", winner: "RGR / Vallex Blue", score: "—", runnerUp: "Not specified in report",
+      sources: [{ name: "VPA — winners only; match date and score not specified", url: "https://www.vicpolo.com.au/News/Articles/9-Nov-2026/Melbourne-Polo-Cup-Results" }] },
+    { date: "Reported 9 Nov 2026", event: "Melbourne Polo Cup (2–4 goal league, 2 Goal Trophy)", region: "Australia · Victoria", winner: "EPC", score: "—", runnerUp: "Not specified in report",
+      sources: [{ name: "VPA — winners only; match date and score not specified", url: "https://www.vicpolo.com.au/News/Articles/9-Nov-2026/Melbourne-Polo-Cup-Results" }] },
+    { date: "8 Nov 2026", event: "Simon Kuseyo Memorial Cup", region: "Kenya · Nairobi", winner: "Lagos Polo Club (on penalties)", score: "3–3; penalties 3–0", runnerUp: "Nairobi Polo Club",
+      sources: [{ name: "Citizen Digital — drawn match and penalty count", url: "https://citizen.digital/article/lagos-polo-club-edge-nairobi-polo-to-win-simon-kuseyo-cup-n393602" }] },
     { date: "8 Nov 2026",  event: "86th Tortugas Open", region: "Argentina", winner: "La Natividad La Dolfina", score: "16–10", runnerUp: "La Hache",
       sources: [
-        { name: "Pololine — final recap", url: "https://www.pololine.com/news/86th-tortugas-open-la-natividad-la-dolfina-are-champions/" },
+        { name: "Pololine — final recap", url: "https://www.pololine.com/news/86th-tortugas-open-no-matter-how-hard-it-is-la-natividad-la-dolfina-did-it-again/" },
         { name: "ESPN — match video and report", url: "https://www.espn.com.ar/otros-deportes/polo/nota/_/id/17496107/la-natividad-la-dolfina-vs-la-hache-final-campeon-abierto-tortugas-2026-video" }
       ] },
     { date: "1 Nov 2026",  event: "86th Tortugas Open (Zone B decider)", region: "Argentina", winner: "Las Monjitas", score: "16–13", runnerUp: "La Hache",
@@ -951,19 +1102,15 @@ window.POLO_DATA = {
 
   /* ---------------- FORWARD CALENDAR ---------------- */
   calendar: [
-    { when: "26 Oct – 11 Nov",   title: "Copa La Hache",                  detail: "Fourth edition, 18-20 goal, ten teams across two leagues. Final and the Copa Clonargen both on 11 Nov.", where: "La Hache, General Rodríguez, Argentina" },
-    { when: "7–8 Nov",           title: "Simon Kuseyo Polo Tournament",   detail: "Nairobi's annual memorial fixture, Kenya vs. a visiting Nigerian side, sponsored by Tusker Malt.", where: "Jamhuri Park / Nairobi Polo Club, Kenya" },
-    { when: "9–14 Nov",          title: "Al Habtoor November Tournament", detail: "4-6 goal.",                                                                                             where: "Al Habtoor, UAE" },
-    { when: "9–16 Nov",          title: "FIP Zone E World Cup Play-Offs", detail: "Nigeria, India, Iran and Pakistan contest a single berth at the 2027 Uruguay World Championship.",     where: "Guards Polo Club, Abuja, Nigeria" },
-    { when: "8 Nov",             title: "86th Tortugas Open final",       detail: "Pushed back a day by the AAP on 4 Nov, from Saturday 7 to Sunday 8 Nov, 4:30pm: La Natividad La Dolfina vs. La Hache, Cancha 6, after both zone deciders were played 31 Oct/1 Nov — La Hache reaching the final on a goal-difference tiebreak despite losing their decider.", where: "Tortugas CC, Argentina" },
-    { when: "14 Nov – 12 Dec",   title: "133rd Argentine Open",           detail: "Palermo. Opening rescheduled from 10 to 14 November by the AAP on 29 Oct — the Pope's visit and lingering Tortugas rain both cited; final unchanged at 12 December.", where: "Campo Argentino de Polo" },
-    { when: "11 Nov",            title: "La Dolfina annual breeding auction", detail: "Remate Anual de Cría. Advertised date, not independently confirmed.",                            where: "La Dolfina Polo Club" },
-    { when: "14 Nov",            title: "Standard Bank Polo Test Match",  detail: "South Africa defends last year's 8-6 win over England.",                                               where: "Val de Vie Estate, Paarl, South Africa" },
-    { when: "24–28 Nov",         title: "UAE National Day Tournament",    detail: "8-10 goal. Part of Al Habtoor's confirmed 2026-27 calendar.",                                        where: "Al Habtoor, UAE" },
-    { when: "26 Nov – 11 Dec",   title: "X Argentine Women's Open",       detail: "La Dolfina field a 38-goal side led by Mía Cambiaso and Hope Arellano.",                             where: "Argentina" },
-    { when: "2–5 Dec",           title: "Sir Winston Churchill Cup",      detail: "8-10 goal.",                                                                                            where: "Al Habtoor, UAE" },
-    { when: "10–12 Dec",         title: "Polo AlMarsa Qatar",             detail: "Confirmed dates for the waterfront tournament's second edition, debuting Qatar's first women's polo team.", where: "Old Doha Port, Qatar" },
-    { when: "14–19 Dec",         title: "Al Habtoor Polo Festival",       detail: "2-4 goal. Closes the Gulf club's 2026 calendar.",                                                      where: "Al Habtoor, UAE" },
+    { when: "2 Dec",            title: "Cámara de Diputados semifinals", detail: "AAP fixtures, not results: La Fija La Saga vs. La Dolfina, 2pm; Velay vs. La Ensenada II, 4:30pm Buenos Aires time. Tournament scheduled through 7 Dec.", where: "AAP Pilar, Argentina" },
+    { when: "3 Dec",            title: "X Argentine Women's Open — round three", detail: "AAP fixtures: UAE vs. La Dolfina II; La Ensenada vs. Capilla del Señor; La Dolfina Thai Polo vs. Cuatro Vientos. Final advertised for 11 Dec at Palermo.", where: "AAP Pilar, Argentina" },
+    { when: "3 Dec – 3 Jan 2027", title: "Heritage Cup — Palm Beach circuit", detail: "12-16 goal. Regional circuit starts at Port Mayaca before NPC's Sunday season opens on 27 Dec.", where: "Port Mayaca, Florida" },
+    { when: "5–6 Dec",          title: "133rd Argentine Open — last group weekend", detail: "5 Dec: La Ensenada vs. Don Ercole, 2pm; La Natividad La Dolfina vs. La Hache, 4:30pm, to decide La Zeta Kazak's final opponent. 6 Dec: La Zeta Kazak vs. Híper and Ellerstina vs. Las Monjitas. Buenos Aires times.", where: "Campo Argentino de Polo" },
+    { when: "5–6 Dec",          title: "Eynesbury tournament", detail: "VPA announcement dated 1 Dec: 6, 2–4, 0 and sub-zero goal grades. Separate from the rain-cancelled 21–22 Nov tournament.", where: "Eynesbury, Victoria, Australia" },
+    { when: "12 Dec",           title: "133rd Argentine Open final", detail: "Scheduled, not played: La Zeta Kazak vs. the winner of the 5 Dec Zone A decider.", where: "Campo Argentino de Polo" },
+    { when: "2–5 Dec (unverified)", title: "Sir Winston Churchill Cup — prior listing", detail: "Dates appeared in the 8 Nov edition but were not reverified on 2 Dec. Not present on the current readable series calendar; play and status unconfirmed.", where: "Al Habtoor, UAE" },
+    { when: "10–12 Dec (not reconfirmed)", title: "Polo AlMarsa Qatar", detail: "Official site confirms a 2026 return to Old Doha Port, but the prior secondary date listing was blocked on 2 Dec. Dates and previously announced women's roster remain unverified in this review.", where: "Old Doha Port, Qatar" },
+    { when: "14–19 Dec (unverified)", title: "Al Habtoor Polo Festival — prior listing", detail: "Dates appeared in the 8 Nov edition but were not reverified on 2 Dec. Not present on the current readable series calendar; do not treat as a confirmed fixture.", where: "Al Habtoor, UAE" },
     { when: "27 Dec",            title: "Wellington season opens",        detail: "National Polo Center's 2026-27 season runs through to 2 May 2027.",                                 where: "Wellington, Florida" },
     { when: "22–24 Jan 2027",    title: "42nd Snow Polo World Cup",       detail: "Confirmed dates on the frozen lake.",                                                               where: "St. Moritz, Switzerland" },
     { when: "23 Jan – 6 Feb 2027", title: "Dubai Silver Cup",             detail: "20 goal. The Gold Cup follows 3–20 March 2027.",                                                    where: "Al Habtoor, UAE" },

@@ -11,8 +11,8 @@ A single-page dashboard blog tracking the latest polo from every global region, 
 | Section | Contents |
 |---|---|
 | **Triple Crown tracker** | Live status of the three Argentine legs — Hurlingham, Tortugas, Palermo |
-| **The Wire** | 50 filterable stories across 7 regions |
-| **Results ledger** | 32 finals from the 2026 global high-goal calendar, each linked to its source |
+| **The Wire** | Filterable, dated stories across 7 regions |
+| **Results ledger** | Sourced 2026 results, including finals, group games, deciders, qualifiers and draws |
 | **What's Next** | Forward calendar through to May 2027 |
 | **Drills & Stick-and-Ball** | 12 sourced drills plus a four-shots reference, filterable by type |
 | **The Forum** | Community discussion, powered by GitHub Discussions via giscus |
@@ -72,6 +72,16 @@ All content lives in `js/data.js` as a single `window.POLO_DATA` object:
 - `watch` / `sources` — the broadcaster and source directories
 
 Every story and result takes a `sources: [{ name, url }]` array, which renders as the linked attributions in the card footer.
+
+The ledger headline counts `results.length`, **not finals**. The Crown headline counts completed 2026 legs won by La Natividad La Dolfina, not its current winning streak. Unknown scores and runners-up stay explicitly unknown; publication dates are labelled as such when a report does not specify the match date. Draws are identified in both the event and team fields because the existing table has winner/runner-up columns.
+
+### Editorial coverage — 2 December 2026, edition No. 19
+
+Reviewed the backlog after the published 8 November edition through the morning of 2 December. Directly read AAP match reports, Pololine's November archive and individual reports, Polo Times, Radio Pakistan, The Nation, Citizen Digital, Ten Furlongs, the Victorian Polo Association, NSW Polo, the Australian Polo Federation, FIP, the Dubai Polo Gold Cup calendar, Polo AlMarsa, Town-Crier, POLO+10, La Dolfina, Los Machitos and the available PoloCam/Ellerston landing pages. Prensa Polo's readable listing exposed no article text.
+
+This is a publication of verified updates, **not a claim of complete global freshness**. USPA news/tournament pages and NPC returned HTTP 403; American arena results remain unverified. No independently verified outcome was established for the Al Habtoor November Tournament, the previously listed La Dolfina auction, the Australian Open or Ellerston finals. The accessible LA POLO Ellerston article displayed an AI-generated notice and was not sufficient independent confirmation. The earlier Argentina/Peru qualification question remains unresolved in this review, last substantiated by the October AAP report.
+
+Elapsed fixtures were removed from the forward calendar without removing historical results. Previously listed Churchill Cup, Al Habtoor festival and Qatar dates are explicitly qualified where current readable official pages did not reconfirm them. The AAP/Pololine discrepancy over the date of La Zeta Kazak–La Aguada is retained rather than silently resolved. Search-only scores, inaccessible social content and scheduled livestreams were not promoted to confirmed results.
 
 ## Custom domain
 
