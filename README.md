@@ -75,7 +75,15 @@ Every story and result takes a `sources: [{ name, url }]` array, which renders a
 
 The ledger headline counts `results.length`, **not finals**. The Crown headline counts completed 2026 legs won by La Natividad La Dolfina, not its current winning streak. Unknown scores and runners-up stay explicitly unknown; publication dates are labelled as such when a report does not specify the match date. Draws are identified in both the event and team fields because the existing table has winner/runner-up columns.
 
-### Editorial coverage — 2 December 2026, edition No. 19
+### Editorial coverage — 3 December 2026, edition No. 20
+
+Local `main`, fetched `origin/main` and cache-busted deployed data matched edition No. 19 (2 December) before this refresh. Reviewed the gap through the morning of 3 December, prioritizing Palermo, the Women's Open and the elapsed Cámara semifinals before the regional sweep. Added Pololine's 2 December La Hache substitution report, the AAP's 10-8 Cámara semifinal result, two Legislative Shield openers from Independent/NAN's 2 December Abuja report, and SQ/FG Din's 7-2 Lahore win from The Nation's 3 December report. VPA's new 3 December bulletin confirms Saturday's Eynesbury draw and 10:30am local start. The results headline is recounted at 75 ledger entries, not 75 finals.
+
+Revisited the unresolved November Al Habtoor event: directly read Al Bayan (15 November), Al Badia (16 November) and Gulf Today (18 November), establishing Habtoor's 7-5 win over Mehran. The ledger labels the report date because Al Badia's final-day heading contradicts its November opening rounds. This is separate from the National Day Cup. The Nation's FG/Din score conflicts with its handicap/scorer arithmetic, so only the unambiguous SQ/FG Din result is added. AAP currently gives only one Cámara semifinal score; the other finalist remains unverified, not upcoming. The announced 7 December final replaces the elapsed semifinal calendar entry.
+
+Also read the current AAP Women's Open report, Polo Times news (including its 3 December article), Pololine's Palm Beach calendar, USPA brand press landing page, FIP, POLO+10, IPA, Dubai Polo Gold Cup, Al Habtoor's homepage, NSW Polo, VPA, La Dolfina news, Los Machitos, Prensa Polo and PoloCam TV. Several readable landing pages expose little article text or stale listings; they are not proof of no news. USPA's November arena report and NPC still return HTTP 403, and search-only scores were not adopted. The Australian Open/Ellerston and La Dolfina auction gaps below remain unresolved. No comprehensive social-feed coverage is claimed.
+
+### Previous backlog review — 2 December 2026, edition No. 19
 
 Reviewed the backlog after the published 8 November edition through the morning of 2 December. Directly read AAP match reports, Pololine's November archive and individual reports, Polo Times, Radio Pakistan, The Nation, Citizen Digital, Ten Furlongs, the Victorian Polo Association, NSW Polo, the Australian Polo Federation, FIP, the Dubai Polo Gold Cup calendar, Polo AlMarsa, Town-Crier, POLO+10, La Dolfina, Los Machitos and the available PoloCam/Ellerston landing pages. Prensa Polo's readable listing exposed no article text.
 
