@@ -7,11 +7,11 @@
 window.POLO_DATA = {
 
   meta: {
-    updated: "3 December 2026",
-    edition: "No. 20",
+    updated: "4 December 2026",
+    edition: "No. 21",
     stats: [
       { n: "2",   l: "2026 Crown legs won by La Natividad La Dolfina" },
-      { n: "75",  l: "Results in the 2026 ledger — not all finals" },
+      { n: "81",  l: "Results in the 2026 ledger — not all finals" },
       { n: "40",  l: "Goals — highest-rated team on earth" },
       { n: "Feb 2027", l: "FIP World Cup — Uruguay, confirmed" },
       { n: "7",   l: "Regions tracked" }
@@ -77,14 +77,15 @@ window.POLO_DATA = {
   stories: [
     {
       region: "usa", regionLabel: "Coverage desk", kind: "Access gaps", kindClass: "hot",
-      date: "3 Dec 2026",
-      title: "December follow-up: new match reports verified, with coverage gaps still explicit",
+      date: "4 Dec 2026",
+      title: "December follow-up: Women's Open finalists and Cámara pairing verified; access gaps remain",
       body:
-        "Following edition No. 19's backlog review through 2 December, this update checks the gap through the morning of 3 December and revisits unresolved events. Direct reports now establish Habtoor's November League title and new results in Pilar, Abuja and Lahore. The AAP currently lists only one Cámara semifinal score; the other outcome remains unverified. USPA's arena report and NPC still return HTTP 403, with no readable alternative match report established. La Dolfina's previously advertised auction and the Australian Open and Ellerston finals remain coverage gaps, not upcoming fixtures. Login-only posts, search snippets and stream listings are not treated as results. This is not a claim that every global feed is current.",
+        "This review covers the gap after the 3 December morning edition through 4 December, revisiting tracked tournaments before the seven-region source sweep. AAP and Pololine now confirm both Women's Open finalists and Velay's missing Cámara semifinal result; The News reports two Lahore semifinal results. Voice of Nigeria corroborates the already-recorded Abuja openers, not a new final. USPA news returned HTTP 403; NPC and the USPA brand press page could not be retrieved. Australian Open/Ellerston outcomes, the La Dolfina auction outcome and previously unverified Gulf dates remain gaps. Prensa Polo exposed new club-title headlines, but their full reports were not retrieved; those titles are not adopted here. Several later source requests failed or timed out, so this is a publication of verified changes, not complete global freshness or a quiet-news claim.",
       sources: [
-        { name: "USPA — arena report (access blocked)", url: "https://www.uspolo.org/news-social/news/12-clubs-and-six-circuits-represented-at-2026-national-arena-amateur-cup" },
-        { name: "AAP — partial semifinal results", url: "https://www.aapolo.com/noticias/detalle/9325" },
-        { name: "Gulf Today — November League final", url: "https://www.gulftoday.ae/sport/2026/11/18/habtoor-polo-overcome-mehran-in-thriller-at-ahpc-league" }
+        { name: "AAP — Women's Open round three", url: "https://www.aapolo.com/noticias/detalle/9350" },
+        { name: "AAP — both Cámara semifinal results", url: "https://www.aapolo.com/noticias/detalle/9325" },
+        { name: "The News — Lahore semifinal report", url: "https://www.thenews.pk/print/1452211-honda-sheikhoo-in-main-final-of-corps-commander-polo" },
+        { name: "Prensa Polo — listing only for unadopted headlines", url: "https://prensapolo.com/en/" }
       ]
     },
     /* ---- ARGENTINA ---- */
@@ -198,13 +199,13 @@ window.POLO_DATA = {
     },
     {
       region: "arg", regionLabel: "Argentina", kind: "Women", kindClass: "live",
-      date: "30 Nov 2026",
-      title: "Women's Open: La Dolfina Thai Polo beat UAE 9-3 in the second round",
+      date: "3 Dec 2026",
+      title: "Women's Open: La Dolfina Thai Polo and La Dolfina II qualify for the final",
       body:
-        "The defending champions' 38-goal side beat UAE Polo 9-3 in Pilar on 30 November, with Mía Cambiaso and Millie Hine scoring three each. La Dolfina II beat La Ensenada 10-6, while Cuatro Vientos Kielder Agro beat Capilla del Señor La Herencia NBP 10-5. The AAP schedules round three for 3 December; the final is advertised for 11 December at Palermo. These are qualification results, not a title award.",
+        "Both La Dolfina sides secured final places with a third consecutive win at Pilar on 3 December. La Dolfina Thai Polo beat Cuatro Vientos Kielder Agro 12-8; La Dolfina II edged UAE Polo 9-8 in extra time. Capilla del Señor La Herencia NBP earned their first win, 12-6 over La Ensenada. AAP and Pololine describe a 60-yard golden-goal penalty by Nina Clarkin, but AAP's player list credits Carina Clarkin; the scorer's naming discrepancy is retained rather than resolved by assumption. The last qualification round is scheduled for 7 December, before the 11 December final at Palermo. Neither team has yet won the title; the earlier round-two results remain in the ledger.",
       sources: [
-        { name: "AAP — second-round scores and next fixtures", url: "https://www.aapolo.com/noticias/detalle/9349" },
-        { name: "Pololine — format and final date", url: "https://www.pololine.com/news/all-set-and-ready-for-the-10th-womens-argentine-open-was-conducted/" }
+        { name: "AAP — third-round scores, finalists and next fixtures", url: "https://www.aapolo.com/noticias/detalle/9350" },
+        { name: "Pololine — finalists and 11 December final", url: "https://www.pololine.com/news/two-la-dolfina-teams-will-play-the-final-of-the-x-argeentine-womens-open/" }
       ]
     },
     {
@@ -230,14 +231,24 @@ window.POLO_DATA = {
       ]
     },
     {
-      region: "arg", regionLabel: "Argentina", kind: "Result / gap", kindClass: "result",
-      date: "2 Dec 2026; checked 3 Dec",
-      title: "Cámara de Diputados: La Dolfina win 10-8; second semifinal outcome still unverified",
+      region: "arg", regionLabel: "Argentina", kind: "Result", kindClass: "result",
+      date: "2 Dec 2026; verified 4 Dec",
+      title: "Cámara de Diputados: Velay join La Dolfina in the 7 December final",
       body:
-        "The AAP's updated tournament page records La Dolfina beating La Fija La Saga 10-8 in the semifinals scheduled for 2 December at Pilar. As read on 3 December, the results section stops after that score and does not give the outcome of Velay against La Ensenada II. That elapsed fixture is no longer presented as upcoming, and no second finalist or score is inferred from a stream listing. Pololine's 26 November announcement schedules the final for 7 December; no title has been awarded in this review.",
+        "The AAP's updated results and Pololine's 3 December report now agree: Velay beat La Ensenada II 13-10 in the 2 December semifinals at Pilar. La Dolfina won the other semifinal 10-8 against La Fija La Saga. This resolves the missing second result in our previous edition. La Dolfina and Velay are scheduled to play the final on Monday 7 December; neither semifinal win is a championship title.",
       sources: [
-        { name: "AAP — La Dolfina 10-8 and incomplete semifinal results", url: "https://www.aapolo.com/noticias/detalle/9325" },
-        { name: "Pololine — announced 7 December final", url: "https://www.pololine.com/news/copa-camara-de-diputados-semifinals-set/" }
+        { name: "AAP — both semifinal results", url: "https://www.aapolo.com/noticias/detalle/9325" },
+        { name: "Pololine — semifinal results and final pairing", url: "https://www.pololine.com/news/la-dolfina-and-velay-to-decide-copa-camara-de-diputados/" }
+      ]
+    },
+    {
+      region: "arg", regionLabel: "Argentina", kind: "Fixtures", kindClass: "",
+      date: "3 Dec 2026 report",
+      title: "Copa Don Ercole: Cría Marmen and Casa Mendizábal to contest the main final",
+      body:
+        "Pololine names Cría Marmen and Casa Mendizábal as finalists in the second Copa Don Ercole at General Rodríguez. The main final is scheduled for 7 December, with its start time still to be confirmed. Four separate subsidiary finals are scheduled for 4 December. This is a fixture announcement for the 10-12 goal tournament, not a played result or title award.",
+      sources: [
+        { name: "Pololine — finalists and final-day programme", url: "https://www.pololine.com/news/cria-marmen-and-casa-mendizabal-will-play-the-final-of-the-copa-don-ercole/" }
       ]
     },
     {
@@ -695,11 +706,14 @@ window.POLO_DATA = {
     /* ---- ASIA ---- */
     {
       region: "asia", regionLabel: "Pakistan", kind: "Result", kindClass: "result",
-      date: "2 Dec 2026",
-      title: "Corps Commander Cup: SQ/FG Din beat Breeo 7-2 in Lahore",
+      date: "4 Dec 2026 report",
+      title: "Corps Commander Cup: Honda/Sheikhoo reach the main final",
       body:
-        "The Nation's 3 December report records SQ/FG Din beating Breeo Polo 7-2 on Wednesday at Jinnah Polo Fields in the 14th Corps Commander Polo Cup. Raja Temur Nadeem scored three, with Saqib Khan Khakwani and Sheikh Muhammad Raffay adding two each. These are early tournament games, not a championship final. The same report calls FG/Din's other win 7-3 but says the opponents received 1.5 goals and scored twice; that inconsistent score is withheld from the verified ledger.",
-      sources: [{ name: "The Nation — second-day report and score discrepancy", url: "https://www.nation.com.pk/03-Dec-2026/fg-din-sq-fg-din-score-wins-corps-commander-polo-cup" }]
+        "The News' 4 December report records Honda/Sheikhoo beating Honda/ASEAN 8-4 in the main semifinal at Jinnah Polo Fields; Guy Gibrat scored six. Master Paints/Newage Cables beat Master Paints/Biocos 10-3 to reach the separate subsidiary final, with Raja Mikayial Sami scoring eight. Both finals are scheduled for Sunday 6 December; opponents are not identified in that report. The ledger labels the report date because no explicit match date is given. SQ/FG Din's earlier 7-2 win remains recorded; The Nation's inconsistent FG/Din score is still withheld.",
+      sources: [
+        { name: "The News — semifinal results and 6 December finals", url: "https://www.thenews.pk/print/1452211-honda-sheikhoo-in-main-final-of-corps-commander-polo" },
+        { name: "The Nation — earlier round and score discrepancy", url: "https://www.nation.com.pk/03-Dec-2026/fg-din-sq-fg-din-score-wins-corps-commander-polo-cup" }
+      ]
     },
     {
       region: "asia", regionLabel: "Pakistan / Nigeria", kind: "Qualification", kindClass: "result",
@@ -978,6 +992,21 @@ window.POLO_DATA = {
 
   /* ---------------- RESULTS LEDGER ---------------- */
   results: [
+    { date: "Reported 4 Dec 2026", event: "14th Corps Commander Polo Cup (main semifinal)", region: "Pakistan · Lahore", winner: "Honda/Sheikhoo", score: "8–4", runnerUp: "Honda/ASEAN",
+      sources: [{ name: "The News — report date; match date not explicit", url: "https://www.thenews.pk/print/1452211-honda-sheikhoo-in-main-final-of-corps-commander-polo" }] },
+    { date: "Reported 4 Dec 2026", event: "14th Corps Commander Polo Cup (subsidiary semifinal)", region: "Pakistan · Lahore", winner: "Master Paints/Newage Cables", score: "10–3", runnerUp: "Master Paints/Biocos",
+      sources: [{ name: "The News — report date; match date not explicit", url: "https://www.thenews.pk/print/1452211-honda-sheikhoo-in-main-final-of-corps-commander-polo" }] },
+    { date: "3 Dec 2026", event: "X Argentine Women's Open (qualification)", region: "Argentina · Pilar", winner: "La Dolfina Thai Polo", score: "12–8", runnerUp: "Cuatro Vientos Kielder Agro",
+      sources: [{ name: "AAP — round three", url: "https://www.aapolo.com/noticias/detalle/9350" }] },
+    { date: "3 Dec 2026", event: "X Argentine Women's Open (qualification)", region: "Argentina · Pilar", winner: "Capilla del Señor La Herencia NBP", score: "12–6", runnerUp: "La Ensenada",
+      sources: [{ name: "AAP — round three", url: "https://www.aapolo.com/noticias/detalle/9350" }] },
+    { date: "3 Dec 2026", event: "X Argentine Women's Open (qualification, extra time)", region: "Argentina · Pilar", winner: "La Dolfina II", score: "9–8", runnerUp: "UAE Polo",
+      sources: [{ name: "AAP — round three", url: "https://www.aapolo.com/noticias/detalle/9350" }] },
+    { date: "2 Dec 2026", event: "Copa Cámara de Diputados (semifinal)", region: "Argentina · Pilar", winner: "Velay", score: "13–10", runnerUp: "La Ensenada II",
+      sources: [
+        { name: "AAP — semifinal results", url: "https://www.aapolo.com/noticias/detalle/9325" },
+        { name: "Pololine — 3 December report", url: "https://www.pololine.com/news/la-dolfina-and-velay-to-decide-copa-camara-de-diputados/" }
+      ] },
     { date: "2 Dec 2026", event: "Copa Cámara de Diputados (semifinal)", region: "Argentina · Pilar", winner: "La Dolfina", score: "10–8", runnerUp: "La Fija La Saga",
       sources: [{ name: "AAP — partial semifinal results", url: "https://www.aapolo.com/noticias/detalle/9325" }] },
     { date: "2 Dec 2026", event: "Abuja Carnival (Legislative Shield opener)", region: "Nigeria · Abuja", winner: "STL", score: "8.5–6", runnerUp: "Rubicon",
@@ -1150,11 +1179,14 @@ window.POLO_DATA = {
 
   /* ---------------- FORWARD CALENDAR ---------------- */
   calendar: [
-    { when: "3 Dec",            title: "X Argentine Women's Open — round three", detail: "AAP fixtures: UAE vs. La Dolfina II; La Ensenada vs. Capilla del Señor; La Dolfina Thai Polo vs. Cuatro Vientos. Final advertised for 11 Dec at Palermo.", where: "AAP Pilar, Argentina" },
+    { when: "4 & 7 Dec",        title: "Copa Don Ercole — final days", detail: "Four subsidiary finals scheduled for 4 Dec. Main final: Cría Marmen vs. Casa Mendizábal on 7 Dec, start time TBC. Fixtures, not results.", where: "Don Ercole, General Rodríguez, Argentina" },
     { when: "3 Dec – 3 Jan 2027", title: "Heritage Cup — Palm Beach circuit", detail: "12-16 goal. Regional circuit starts at Port Mayaca before NPC's Sunday season opens on 27 Dec.", where: "Port Mayaca, Florida" },
     { when: "5–6 Dec",          title: "133rd Argentine Open — last group weekend", detail: "5 Dec: La Ensenada vs. Don Ercole, 2pm; La Natividad La Dolfina vs. La Hache, 4:30pm, to decide La Zeta Kazak's final opponent. Lucas Criado Jr. replaces Benjamín Panelo for La Hache. 6 Dec: La Zeta Kazak vs. Híper and Ellerstina vs. Las Monjitas. Buenos Aires times.", where: "Campo Argentino de Polo" },
     { when: "5–6 Dec",          title: "Eynesbury tournament", detail: "VPA's 3 Dec bulletin publishes Saturday's draw: play begins 10:30am local time on 5 Dec. Separate from the rain-cancelled 21–22 Nov tournament; no results yet.", where: "Eynesbury, Victoria, Australia" },
-    { when: "7 Dec",            title: "Cámara de Diputados final — scheduled", detail: "Pololine's announced final date. AAP confirms La Dolfina's 10-8 semifinal win; the Velay–La Ensenada II outcome and second finalist remain unverified as of 3 Dec.", where: "AAP Pilar, Argentina" },
+    { when: "6 Dec",            title: "14th Corps Commander Polo Cup — finals", detail: "The News schedules both finals for Sunday. Honda/Sheikhoo qualified for the main final; Master Paints/Newage Cables for the subsidiary. Their opponents are not named in the report.", where: "Jinnah Polo Fields, Lahore, Pakistan" },
+    { when: "7 Dec",            title: "Cámara de Diputados final — scheduled", detail: "La Dolfina vs. Velay. AAP and Pololine confirm their respective 10-8 and 13-10 semifinal wins on 2 Dec. No champion yet.", where: "AAP Pilar, Argentina" },
+    { when: "7 Dec",            title: "X Argentine Women's Open — last qualification round", detail: "La Dolfina Thai Polo vs. La Ensenada; La Dolfina II vs. Capilla del Señor La Herencia NBP; UAE vs. Cuatro Vientos. Both La Dolfina sides have already qualified for the final.", where: "AAP Pilar, Argentina" },
+    { when: "11 Dec",           title: "X Argentine Women's Open final", detail: "La Dolfina Thai Polo vs. La Dolfina II. Scheduled, not played; both qualified with three wins from three.", where: "Palermo, Buenos Aires, Argentina" },
     { when: "Through 13 Dec",   title: "Abuja International Carnival Polo Tournament", detail: "30 Nov–13 Dec tournament window reported by NAN. STL and Max Air won 2 Dec Legislative Shield openers; no champion confirmed.", where: "Guards Polo Club, Abuja, Nigeria" },
     { when: "12 Dec",           title: "133rd Argentine Open final", detail: "Scheduled, not played: La Zeta Kazak vs. the winner of the 5 Dec Zone A decider.", where: "Campo Argentino de Polo" },
     { when: "2–5 Dec (unverified)", title: "Sir Winston Churchill Cup — prior listing", detail: "Dates appeared in the 8 Nov edition but were not reverified on 2 Dec. Not present on the current readable series calendar; play and status unconfirmed.", where: "Al Habtoor, UAE" },
