@@ -7,11 +7,11 @@
 window.POLO_DATA = {
 
   meta: {
-    updated: "4 December 2026",
-    edition: "No. 21",
+    updated: "7 December 2026",
+    edition: "No. 22",
     stats: [
       { n: "2",   l: "2026 Crown legs won by La Natividad La Dolfina" },
-      { n: "81",  l: "Results in the 2026 ledger — not all finals" },
+      { n: "85",  l: "Results in the 2026 ledger — not all finals" },
       { n: "40",  l: "Goals — highest-rated team on earth" },
       { n: "Feb 2027", l: "FIP World Cup — Uruguay, confirmed" },
       { n: "7",   l: "Regions tracked" }
@@ -63,12 +63,12 @@ window.POLO_DATA = {
         name: "133rd Argentine Open — Palermo",
         dates: "14 Nov – 12 Dec 2026 · Campo Argentino de Polo",
         state: "active",
-        statusLabel: "In progress — first finalist confirmed",
+        statusLabel: "Final set — 12 Dec",
         champion: null,
         scoreline: null,
         note:
-          "Last verified round: 29 November. La Zeta Kazak became the first finalist after beating La Aguada 18-11 and seeing Ellerstina Indios Chapaleufú beat Híper 13-12. La Natividad La Dolfina and La Hache are scheduled to decide the other final place on 5 December at 4:30pm Buenos Aires time. Pololine reported on 2 December that Lucas Criado Jr. will replace the injured Benjamín Panelo for La Hache. The final remains scheduled for 12 December. No Palermo champion or 2026 Triple Crown winner has been decided.",
-        source: { name: "Pololine — La Hache change for the decider", url: "https://www.pololine.com/news/la-haches-benjamin-panelo-is-injured-and-will-miss-the-league-decider-against-la-natividad-la-dolfina/" }
+          "League play is complete. La Zeta Kazak reached the final first, then lost its unbeaten record 13-15 to Híper on 6 December. La Natividad La Dolfina beat La Hache 18-16 on 5 December (AAP and the body of Pololine's report; Pololine's headline says 18-6, which conflicts with its own chukka account) to reach the championship match, scheduled for Saturday 12 December against La Zeta Kazak. No Palermo champion or 2026 Triple Crown winner exists yet; La Natividad La Dolfina can complete the Triple Crown only by winning the final.",
+        source: { name: "Pololine — La Natividad La Dolfina into the final", url: "https://www.pololine.com/news/133rd-argentine-polo-open-la-natividad-la-dolfina-will-go-for-their-second-consecutive-triple-crown/" }
       }
     ]
   },
@@ -166,11 +166,15 @@ window.POLO_DATA = {
     },
     {
       region: "arg", regionLabel: "Argentina", kind: "Live", kindClass: "live",
-      date: "2 Dec 2026 update",
-      title: "Palermo decider: Lucas Criado Jr. replaces Benjamín Panelo for La Hache",
+      date: "7 Dec 2026 update",
+      title: "Palermo final set: La Natividad La Dolfina v La Zeta Kazak on 12 December",
       body:
-        "Pololine reports that Lucas Criado Jr. will replace the injured Benjamín Panelo in La Hache's 5 December Zone A decider against La Natividad La Dolfina. The winner will face La Zeta Kazak, the first team from the Qualification Tournament to reach an Argentine Open final. Kazak beat La Aguada 18-11 before Ellerstina Indios Chapaleufú's 13-12 win over Híper secured their place. The AAP's La Aguada report body says 28 November, while its listing and Pololine place the round on 29 November; the ledger retains that discrepancy. La Hache and La Natividad La Dolfina won their 28 November matches 20-13 and 21-8 respectively. Their decider is scheduled for 5 December at 4:30pm Buenos Aires time; the championship match remains scheduled for 12 December. Neither result is yet decided.",
+        "La Natividad La Dolfina beat La Hache 18-16 in the 5 December Zone A decider, with Lucas Criado Jr. replacing the injured Benjamín Panelo; Hilario Ulloa scored 11 for La Hache and Adolfo Cambiaso scored the final goal. AAP gives 18-16; Pololine's headline text says 18-6 but its own account and the AAP report support 18-16. The same day La Ensenada beat Don Ercole 17-16 in an extra chukka (Juan Martín Zubía golden goal) to secure a 2027 Triple Crown place; Don Ercole and La Aguada go to the qualification tournament. On 6 December Híper beat the finalist La Zeta Kazak 15-13 and Ellerstina Indios Chapaleufú beat Las Monjitas 15-14, with Pelón Stirling returning. The final is on Saturday 12 December; it is not yet played.",
       sources: [
+        { name: "Pololine — 5 December decider report", url: "https://www.pololine.com/news/133rd-argentine-polo-open-la-natividad-la-dolfina-will-go-for-their-second-consecutive-triple-crown/" },
+        { name: "Pololine — La Ensenada 17-16 Don Ercole", url: "https://www.pololine.com/news/la-ensenada-beat-don-ercole-and-qualified-for-the-2027-triple-crown/" },
+        { name: "Pololine — 6 December league finale", url: "https://www.pololine.com/news/hiper-and-ellerstina-indios-chapaleufu-victorious-in-the-last-league-games-of-the-133rd-argentine-polo-open/" },
+        { name: "AAP — 5 Dec decider (F9 P2)", url: "https://www.aapolo.com/noticias/detalle/9353" },
         { name: "Pololine — 2 December replacement report", url: "https://www.pololine.com/news/la-haches-benjamin-panelo-is-injured-and-will-miss-the-league-decider-against-la-natividad-la-dolfina/" },
         { name: "AAP — first finalist confirmed", url: "https://www.aapolo.com/noticias/detalle/9348" },
         { name: "AAP — La Zeta Kazak 18-11 La Aguada (date discrepancy)", url: "https://www.aapolo.com/noticias/detalle/9347" },
@@ -992,6 +996,14 @@ window.POLO_DATA = {
 
   /* ---------------- RESULTS LEDGER ---------------- */
   results: [
+    { date: "6 Dec 2026", event: "133rd Argentine Open (Zone B)", region: "Argentina", winner: "Ellerstina Indios Chapaleufú Vista", score: "15–14", runnerUp: "Las Monjitas",
+      sources: [{ name: "AAP — F10 P2", url: "https://www.aapolo.com/noticias/detalle/9355" }, { name: "Pololine — league finale", url: "https://www.pololine.com/news/hiper-and-ellerstina-indios-chapaleufu-victorious-in-the-last-league-games-of-the-133rd-argentine-polo-open/" }] },
+    { date: "6 Dec 2026", event: "133rd Argentine Open (Zone B)", region: "Argentina", winner: "Híper", score: "15–13", runnerUp: "La Zeta Kazak",
+      sources: [{ name: "AAP — F10 P1", url: "https://www.aapolo.com/noticias/detalle/9354" }, { name: "Pololine — league finale", url: "https://www.pololine.com/news/hiper-and-ellerstina-indios-chapaleufu-victorious-in-the-last-league-games-of-the-133rd-argentine-polo-open/" }] },
+    { date: "5 Dec 2026", event: "133rd Argentine Open (Zone A decider)", region: "Argentina", winner: "La Natividad La Dolfina", score: "18–16", runnerUp: "La Hache",
+      sources: [{ name: "AAP — F9 P2", url: "https://www.aapolo.com/noticias/detalle/9353" }, { name: "Pololine — Pololine headline says 18-6; body says 18-16", url: "https://www.pololine.com/news/133rd-argentine-polo-open-la-natividad-la-dolfina-will-go-for-their-second-consecutive-triple-crown/" }] },
+    { date: "5 Dec 2026", event: "133rd Argentine Open (Zone A, extra chukka)", region: "Argentina", winner: "La Ensenada", score: "17–16", runnerUp: "Don Ercole",
+      sources: [{ name: "AAP — F9 P1", url: "https://www.aapolo.com/noticias/detalle/9352" }, { name: "Pololine", url: "https://www.pololine.com/news/la-ensenada-beat-don-ercole-and-qualified-for-the-2027-triple-crown/" }] },
     { date: "Reported 4 Dec 2026", event: "14th Corps Commander Polo Cup (main semifinal)", region: "Pakistan · Lahore", winner: "Honda/Sheikhoo", score: "8–4", runnerUp: "Honda/ASEAN",
       sources: [{ name: "The News — report date; match date not explicit", url: "https://www.thenews.pk/print/1452211-honda-sheikhoo-in-main-final-of-corps-commander-polo" }] },
     { date: "Reported 4 Dec 2026", event: "14th Corps Commander Polo Cup (subsidiary semifinal)", region: "Pakistan · Lahore", winner: "Master Paints/Newage Cables", score: "10–3", runnerUp: "Master Paints/Biocos",
@@ -1181,14 +1193,13 @@ window.POLO_DATA = {
   calendar: [
     { when: "4 & 7 Dec",        title: "Copa Don Ercole — final days", detail: "Four subsidiary finals scheduled for 4 Dec. Main final: Cría Marmen vs. Casa Mendizábal on 7 Dec, start time TBC. Fixtures, not results.", where: "Don Ercole, General Rodríguez, Argentina" },
     { when: "3 Dec – 3 Jan 2027", title: "Heritage Cup — Palm Beach circuit", detail: "12-16 goal. Regional circuit starts at Port Mayaca before NPC's Sunday season opens on 27 Dec.", where: "Port Mayaca, Florida" },
-    { when: "5–6 Dec",          title: "133rd Argentine Open — last group weekend", detail: "5 Dec: La Ensenada vs. Don Ercole, 2pm; La Natividad La Dolfina vs. La Hache, 4:30pm, to decide La Zeta Kazak's final opponent. Lucas Criado Jr. replaces Benjamín Panelo for La Hache. 6 Dec: La Zeta Kazak vs. Híper and Ellerstina vs. Las Monjitas. Buenos Aires times.", where: "Campo Argentino de Polo" },
     { when: "5–6 Dec",          title: "Eynesbury tournament", detail: "VPA's 3 Dec bulletin publishes Saturday's draw: play begins 10:30am local time on 5 Dec. Separate from the rain-cancelled 21–22 Nov tournament; no results yet.", where: "Eynesbury, Victoria, Australia" },
-    { when: "6 Dec",            title: "14th Corps Commander Polo Cup — finals", detail: "The News schedules both finals for Sunday. Honda/Sheikhoo qualified for the main final; Master Paints/Newage Cables for the subsidiary. Their opponents are not named in the report.", where: "Jinnah Polo Fields, Lahore, Pakistan" },
+    { when: "6 Dec",            title: "14th Corps Commander Polo Cup — finals (result unverified)", detail: "No final result was located as of 7 Dec. The News scheduled both finals for Sunday. Honda/Sheikhoo qualified for the main final; Master Paints/Newage Cables for the subsidiary. Their opponents are not named in the report.", where: "Jinnah Polo Fields, Lahore, Pakistan" },
     { when: "7 Dec",            title: "Cámara de Diputados final — scheduled", detail: "La Dolfina vs. Velay. AAP and Pololine confirm their respective 10-8 and 13-10 semifinal wins on 2 Dec. No champion yet.", where: "AAP Pilar, Argentina" },
     { when: "7 Dec",            title: "X Argentine Women's Open — last qualification round", detail: "La Dolfina Thai Polo vs. La Ensenada; La Dolfina II vs. Capilla del Señor La Herencia NBP; UAE vs. Cuatro Vientos. Both La Dolfina sides have already qualified for the final.", where: "AAP Pilar, Argentina" },
     { when: "11 Dec",           title: "X Argentine Women's Open final", detail: "La Dolfina Thai Polo vs. La Dolfina II. Scheduled, not played; both qualified with three wins from three.", where: "Palermo, Buenos Aires, Argentina" },
     { when: "Through 13 Dec",   title: "Abuja International Carnival Polo Tournament", detail: "30 Nov–13 Dec tournament window reported by NAN. STL and Max Air won 2 Dec Legislative Shield openers; no champion confirmed.", where: "Guards Polo Club, Abuja, Nigeria" },
-    { when: "12 Dec",           title: "133rd Argentine Open final", detail: "Scheduled, not played: La Zeta Kazak vs. the winner of the 5 Dec Zone A decider.", where: "Campo Argentino de Polo" },
+    { when: "12 Dec",           title: "133rd Argentine Open final", detail: "Scheduled, not played: La Zeta Kazak vs. La Natividad La Dolfina, who won the 5 Dec Zone A decider 18-16. A win would complete La Natividad La Dolfina's Triple Crown.", where: "Campo Argentino de Polo" },
     { when: "2–5 Dec (unverified)", title: "Sir Winston Churchill Cup — prior listing", detail: "Dates appeared in the 8 Nov edition but were not reverified on 2 Dec. Not present on the current readable series calendar; play and status unconfirmed.", where: "Al Habtoor, UAE" },
     { when: "10–12 Dec (not reconfirmed)", title: "Polo AlMarsa Qatar", detail: "Official site confirms a 2026 return to Old Doha Port, but the prior secondary date listing was blocked on 2 Dec. Dates and previously announced women's roster remain unverified in this review.", where: "Old Doha Port, Qatar" },
     { when: "14–19 Dec (unverified)", title: "Al Habtoor Polo Festival — prior listing", detail: "Dates appeared in the 8 Nov edition but were not reverified on 2 Dec. Not present on the current readable series calendar; do not treat as a confirmed fixture.", where: "Al Habtoor, UAE" },
