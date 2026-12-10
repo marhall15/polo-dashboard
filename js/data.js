@@ -7,11 +7,11 @@
 window.POLO_DATA = {
 
   meta: {
-    updated: "9 December 2026",
-    edition: "No. 23",
+    updated: "10 December 2026",
+    edition: "No. 24",
     stats: [
       { n: "2",   l: "2026 Crown legs won by La Natividad La Dolfina" },
-      { n: "106", l: "Results in the 2026 ledger — not all finals" },
+      { n: "117", l: "Results in the 2026 ledger — not all finals" },
       { n: "40",  l: "Goals — highest-rated team on earth" },
       { n: "Feb 2027", l: "FIP World Cup — Uruguay, confirmed" },
       { n: "7",   l: "Regions tracked" }
@@ -77,16 +77,17 @@ window.POLO_DATA = {
   stories: [
     {
       region: "usa", regionLabel: "Coverage desk", kind: "Access gaps", kindClass: "hot",
-      date: "9 Dec 2026",
-      title: "December follow-up: Pilar, Lahore and Abuja results; unresolved sources remain explicit",
+      date: "10 Dec 2026",
+      title: "Don Ercole finals resolved; Lahore Open and Abuja second-leg results added",
       body:
-        "Reviewed the gap from the 7 December edition through 9 December, starting with tracked and elapsed events before the seven-region sweep. AAP confirms the Women's Open last round, Pilar club finals and a new 12 December Cámara final slot. Lahore and Abuja finals are now sourced; Mingela's 12-13 December fixture is confirmed. Gulf Today reports a Churchill Cup result, but the club recap contains conflicting National Day copy; that conflict is flagged. USPA news, arena tournament/scoreboard and NPC returned HTTP 403; search-only arena scores are withheld. PoloCam, APF and NSW landing pages exposed little current reporting, and Los Machitos is under maintenance. Don Ercole and Eynesbury outcomes, Australian Open/Ellerston results and the La Dolfina auction outcome remain unverified. Qatar and the Al Habtoor festival dates remain gaps; World Championship reports conflict on dates and the eighth team. This is a partial, sourced editorial refresh, not a quiet-day or complete global freshness claim.",
+        "Reviewed the full gap after the 9 December edition through the morning of 10 December, revisiting tracked events and older unresolved outcomes before the seven-region sweep. Prensa Polo's final report closes the Don Ercole gap with five finals; its English translation misstates one half-goal score, so the Spanish original governs. The Nation supplies three Lahore Open results, while directly read Abuja reports add three FCT Minister's Cup matches. AAP still lists the Women's Open subsidiary final for this afternoon, the main final for 11 December and the Cámara final for 12 December; Palermo's final is also still scheduled for 12 December. USPA news and the arena tournament page, plus NPC, returned HTTP 403; search-only arena scores are withheld. Accessible PoloHUB reporting confirms only a December arena event at Brookshire, not current results. Polo Times, POLO+10, FIP, IPA, VPA, Dubai's series calendar and Al Habtoor were read; PoloCam, APF and NSW exposed limited current reporting. Los Machitos remains under maintenance. Eynesbury, Australian Open/Ellerston and the La Dolfina auction outcomes remain unverified. Qatar's date listing is still blocked and its official page gives no dates; the Al Habtoor festival and conflicting World Championship announcements remain gaps. This is a partial, sourced refresh, not a quiet-day or complete global freshness claim.",
       sources: [
-        { name: "AAP — Women's Open last round", url: "https://www.aapolo.com/noticias/detalle/9360" },
+        { name: "Prensa Polo — Don Ercole finals, Spanish original", url: "https://prensapolo.com/2026/12/08/don-ercole-cup-by-prensa-polo/" },
+        { name: "The Nation — Lahore Open, 9 December play", url: "https://www.nation.com.pk/10-Dec-2026/hamza-s-five-goal-blitz-steers-sq-fg-din-win-samsung-15th-lahore-open-polo" },
+        { name: "Okay News / NAN — Abuja second-leg results", url: "https://www.okaynews.com/qayatawa-7e-group-abuja-polo-fct-ministers-cup/" },
+        { name: "AAP — Women's Open finals notice", url: "https://www.aapolo.com/noticias/detalle/9363" },
         { name: "AAP — Cámara final now 12 December", url: "https://www.aapolo.com/noticias/detalle/9325" },
-        { name: "The Nation — Lahore finals", url: "https://www.nation.com.pk/07-Dec-2026/hamza-s-heroics-help-fg-din-win-14th-corps-commander-polo-cup" },
-        { name: "Daily Trust — Abuja first-leg finals", url: "https://dailytrust.com/stl-edge-max-air-to-win-legislative-cup-as-abuja-polo-first-leg-ends/" },
-        { name: "VPA — Mingela draw", url: "https://www.vicpolo.com.au/News/Articles/9-Dec-2026/Mingela-Saturday-12th-December-Draw-2026" }
+        { name: "PoloHUB — Brookshire December announcement, not results", url: "https://polohub.net/en/news/u-s-open-arena-polo-championship-set-for-brookshire-with-a-50-000" }
       ]
     },
     /* ---- ARGENTINA ---- */
@@ -249,13 +250,14 @@ window.POLO_DATA = {
       ]
     },
     {
-      region: "arg", regionLabel: "Argentina", kind: "Unverified outcome", kindClass: "",
-      date: "Last confirmed 3 Dec; checked 9 Dec",
-      title: "Copa Don Ercole: elapsed finals await a verified outcome here",
+      region: "arg", regionLabel: "Argentina", kind: "Result", kindClass: "result",
+      date: "4–7 Dec; reported 8 Dec 2026",
+      title: "Don Ercole Cup: Cría Marmen beat Casa Mendizábal 12-11 for gold",
       body:
-        "Pololine's 3 December report scheduled Cría Marmen v Casa Mendizábal for the main final on 7 December and four subsidiary finals on 4 December at General Rodríguez. Those dates have elapsed. No directly verified final report was located in the 9 December review, so the fixtures have been removed from the upcoming calendar without inventing a winner, score or postponement. The last confirmed information remains the 3 December pairing announcement.",
+        "Prensa Polo's 8 December recap confirms Cría Marmen won the Don Ercole Conte Gold Cup final 12-11 over Casa Mendizábal on 7 December at General Rodríguez; Oswaldo Mendonça was tournament MVP. Four subsidiary finals were played on 4 December: Kazak beat El Refugio 13-6, The Taquito beat Eastern 9-8 in an extra chukka, Kings Lane White beat Cría Huayco 11-10.5, and Roxbury Riders beat Kings Lane Black 8-5. The Spanish report and score list agree on 11-10.5; its English narrative drops the half-goal, although the English fixture list retains it. The original governs here. This resolves the previously unverified finals; the tournament is complete and stays out of the upcoming calendar.",
       sources: [
-        { name: "Pololine — finalists and final-day programme", url: "https://www.pololine.com/news/cria-marmen-and-casa-mendizabal-will-play-the-final-of-the-copa-don-ercole/" }
+        { name: "Prensa Polo — 8 December final report and scores, Spanish original", url: "https://prensapolo.com/2026/12/08/don-ercole-cup-by-prensa-polo/" },
+        { name: "Prensa Polo — English version, half-goal discrepancy in prose", url: "https://prensapolo.com/en/2026/12/08/don-ercole-cup-by-prensa-polo/" }
       ]
     },
     {
@@ -752,6 +754,18 @@ window.POLO_DATA = {
 
     /* ---- ASIA ---- */
     {
+      region: "asia", regionLabel: "Pakistan", kind: "Result / ongoing tournament", kindClass: "result",
+      date: "8–9 Dec; reports 9–10 Dec 2026",
+      title: "Lahore Open begins: Master Paints/Biocos, FG/Din and SQ/FG Din win",
+      body:
+        "The Samsung 15th Lahore Open is a separate tournament from the completed Corps Commander Cup. At Lahore Polo Club on 8 December, Master Paints/Biocos beat Diamond Paints/ASEAN 8-7 and FG/Din beat Breeo Polo 6-5. On 9 December, SQ/FG Din beat Master Paints/Newage Cables 6-4, Hamza Mawaz Khan scoring five and Shiraz Qureshi one. The Nation's 10 December opening sentence shortens the winner to FG Din, but its headline, scorers and chukka account identify SQ/FG Din; the two winning lineups are not conflated here. A 10 December partnership announcement advertises the championship for 8-20 December; no title has yet been awarded.",
+      sources: [
+        { name: "The Nation — 8 December opening matches", url: "https://www.nation.com.pk/09-Dec-2026/mp-biocos-fg-din-win-samsung-15th-lahore-open-polo-openers" },
+        { name: "The Nation — 9 December match and team-name discrepancy", url: "https://www.nation.com.pk/10-Dec-2026/hamza-s-five-goal-blitz-steers-sq-fg-din-win-samsung-15th-lahore-open-polo" },
+        { name: "HUM — partnership announcement and 8-20 December dates", url: "https://www.hmagpak.com/10-Dec-2026/samsung-partners-lahore-polo-club-15th-lahore-open-polo-championship" }
+      ]
+    },
+    {
       region: "asia", regionLabel: "Pakistan", kind: "Result", kindClass: "result",
       date: "6 Dec 2026; reported 7 Dec",
       title: "Corps Commander Cup: FG/Din beat Honda/Sheikhoo Steel 8-7 for the title",
@@ -977,11 +991,13 @@ window.POLO_DATA = {
     },
     {
       region: "africa", regionLabel: "Nigeria", kind: "Result / ongoing carnival", kindClass: "result",
-      date: "6 Dec finals; reported 8 Dec 2026",
-      title: "Abuja Carnival: STL beat Max Air 7-6; first-leg trophies decided",
+      date: "6 Dec finals; updates reported 10 Dec 2026",
+      title: "Abuja Carnival: Qayatawa win second-leg opener after STL's first-leg title",
       body:
-        "STL beat defending champions Max Air 7-6 in the 6 December Legislative Shield final at Guards Polo Club, Asokoro. Daily Trust calls it the Legislative Cup; Okay News names the Shield and gives the date. Ibrahim Dantala scored four and was MVP. Musaco II beat Erad Polo Boys Club 4.5-4 for the Low Cup, while Ecogrove (Ecogroove in Okay News) beat Zenith Carex 9-3 for the Guards Challenge. These first-leg titles do not conclude the whole carnival: the second leg was scheduled to begin 8 December, with the wider tournament ending 13 December. The opening games remain in the historical ledger.",
+        "The second leg is under way at Guards Polo Club, Asokoro: Okay News' 10 December article, citing a 9 December NAN dispatch, and The Guardian's 10 December report record Qayatawa beating 7e Group 8-4, SKK Avantgardian beating AA Primo 5-4 and Linksman Oil and Gas beating Haske and Williams 5-4 in the FCT Minister's Cup. Neither directly read report specifies the match date, so the ledger labels the report date. These are opening matches, not finals; the carnival remains scheduled through 13 December. Earlier first-leg titles remain separate: STL beat Max Air 7-6 on 6 December for the Legislative Shield (Daily Trust calls it the Cup), Musaco II won the Low Cup 4.5-4 and Ecogrove/Ecogroove won the Guards Challenge 9-3. Historical results are preserved.",
       sources: [
+        { name: "Okay News / NAN — three second-leg matches; published 10 December", url: "https://www.okaynews.com/qayatawa-7e-group-abuja-polo-fct-ministers-cup/" },
+        { name: "The Guardian — 10 December match report", url: "https://guardian.ng/sport/other/qayatawa-polo-team-win-on-fct-ministers-cup-debut/" },
         { name: "Daily Trust — 8 December first-leg finals report", url: "https://dailytrust.com/stl-edge-max-air-to-win-legislative-cup-as-abuja-polo-first-leg-ends/" },
         { name: "Okay News — 6 December date and finals", url: "https://www.okaynews.com/stl-max-air-legislative-shield-abuja-polo/" },
         { name: "Independent / NAN — opening results", url: "https://independent.ng/stl-edges-rubicon-8%c2%bd-6-as-max-air-darmana-others-feature-in-abuja-carnival-polo-matches/" }
@@ -1048,6 +1064,28 @@ window.POLO_DATA = {
 
   /* ---------------- RESULTS LEDGER ---------------- */
   results: [
+    { date: "Reported 10 Dec 2026", event: "Abuja Carnival (FCT Minister's Cup, Match 38)", region: "Nigeria · Abuja", winner: "Qayatawa", score: "8–4", runnerUp: "7e Group",
+      sources: [{ name: "Okay News / NAN — publication date; match date not specified", url: "https://www.okaynews.com/qayatawa-7e-group-abuja-polo-fct-ministers-cup/" }, { name: "The Guardian — 10 December report", url: "https://guardian.ng/sport/other/qayatawa-polo-team-win-on-fct-ministers-cup-debut/" }] },
+    { date: "Reported 10 Dec 2026", event: "Abuja Carnival (FCT Minister's Cup, Match 37)", region: "Nigeria · Abuja", winner: "SKK Avantgardian", score: "5–4", runnerUp: "AA Primo",
+      sources: [{ name: "Okay News / NAN — publication date; match date not specified", url: "https://www.okaynews.com/qayatawa-7e-group-abuja-polo-fct-ministers-cup/" }, { name: "The Guardian — same-day fixtures", url: "https://guardian.ng/sport/other/qayatawa-polo-team-win-on-fct-ministers-cup-debut/" }] },
+    { date: "Reported 10 Dec 2026", event: "Abuja Carnival (FCT Minister's Cup, Match 36)", region: "Nigeria · Abuja", winner: "Linksman Oil and Gas", score: "5–4", runnerUp: "Haske and Williams",
+      sources: [{ name: "Okay News / NAN — publication date; match date not specified", url: "https://www.okaynews.com/qayatawa-7e-group-abuja-polo-fct-ministers-cup/" }, { name: "The Guardian — same-day fixtures", url: "https://guardian.ng/sport/other/qayatawa-polo-team-win-on-fct-ministers-cup-debut/" }] },
+    { date: "9 Dec 2026", event: "Samsung 15th Lahore Open (early round)", region: "Pakistan · Lahore", winner: "SQ/FG Din", score: "6–4", runnerUp: "Master Paints/Newage Cables",
+      sources: [{ name: "The Nation — 10 December report of Wednesday's match; headline and body identify SQ/FG Din", url: "https://www.nation.com.pk/10-Dec-2026/hamza-s-five-goal-blitz-steers-sq-fg-din-win-samsung-15th-lahore-open-polo" }] },
+    { date: "8 Dec 2026", event: "Samsung 15th Lahore Open (opening round)", region: "Pakistan · Lahore", winner: "Master Paints/Biocos", score: "8–7", runnerUp: "Diamond Paints/ASEAN",
+      sources: [{ name: "The Nation — 9 December report of Tuesday's opening matches", url: "https://www.nation.com.pk/09-Dec-2026/mp-biocos-fg-din-win-samsung-15th-lahore-open-polo-openers" }] },
+    { date: "8 Dec 2026", event: "Samsung 15th Lahore Open (opening round)", region: "Pakistan · Lahore", winner: "FG/Din", score: "6–5", runnerUp: "Breeo Polo",
+      sources: [{ name: "The Nation — 9 December report of Tuesday's opening matches", url: "https://www.nation.com.pk/09-Dec-2026/mp-biocos-fg-din-win-samsung-15th-lahore-open-polo-openers" }] },
+    { date: "7 Dec 2026", event: "Don Ercole Cup (Don Ercole Conte gold final)", region: "Argentina · General Rodríguez", winner: "Cría Marmen", score: "12–11", runnerUp: "Casa Mendizábal",
+      sources: [{ name: "Prensa Polo — completed final report and score list, 8 December", url: "https://prensapolo.com/2026/12/08/don-ercole-cup-by-prensa-polo/" }] },
+    { date: "4 Dec 2026", event: "Don Ercole Cup (Escorihuela Gascón final)", region: "Argentina · General Rodríguez", winner: "Kazak", score: "13–6", runnerUp: "El Refugio",
+      sources: [{ name: "Prensa Polo — subsidiary finals", url: "https://prensapolo.com/2026/12/08/don-ercole-cup-by-prensa-polo/" }] },
+    { date: "4 Dec 2026", event: "Don Ercole Cup (Casablanca final, extra chukka)", region: "Argentina · General Rodríguez", winner: "The Taquito", score: "9–8", runnerUp: "Eastern",
+      sources: [{ name: "Prensa Polo — subsidiary finals", url: "https://prensapolo.com/2026/12/08/don-ercole-cup-by-prensa-polo/" }] },
+    { date: "4 Dec 2026", event: "Don Ercole Cup (The Pure final)", region: "Argentina · General Rodríguez", winner: "Kings Lane White", score: "11–10.5", runnerUp: "Cría Huayco",
+      sources: [{ name: "Prensa Polo — Spanish prose and score list agree; English prose drops half-goal", url: "https://prensapolo.com/2026/12/08/don-ercole-cup-by-prensa-polo/" }] },
+    { date: "4 Dec 2026", event: "Don Ercole Cup (Logi Polo silver final)", region: "Argentina · General Rodríguez", winner: "Roxbury Riders", score: "8–5", runnerUp: "Kings Lane Black",
+      sources: [{ name: "Prensa Polo — subsidiary finals", url: "https://prensapolo.com/2026/12/08/don-ercole-cup-by-prensa-polo/" }] },
     { date: "8 Dec 2026", event: "Copa Guillermo Sojo (final)", region: "Argentina · Pilar", winner: "Ellerstina", score: "15–13", runnerUp: "La Fija FC",
       sources: [{ name: "AAP — 8 December finals", url: "https://www.aapolo.com/noticias/detalle/9361" }] },
     { date: "8 Dec 2026", event: "Copa Alfredo Lalor (subsidiary final)", region: "Argentina · Pilar", winner: "La Irenita", score: "10–8", runnerUp: "Magual",
@@ -1288,7 +1326,8 @@ window.POLO_DATA = {
     { when: "3 Dec – 3 Jan 2027", title: "Heritage Cup — Palm Beach circuit", detail: "12-16 goal. Regional circuit starts at Port Mayaca before NPC's Sunday season opens on 27 Dec.", where: "Port Mayaca, Florida" },
     { when: "10 Dec",           title: "X Argentine Women's Open — handicap subsidiary final", detail: "16:00 local, ground 1: La Ensenada vs. Capilla del Señor La Herencia NBP. AAP's 9 Dec notice confirms the fixture; not a played result.", where: "AAP Pilar, Argentina" },
     { when: "11 Dec",           title: "X Argentine Women's Open final", detail: "17:00 local, ground 2: La Dolfina Thai Polo vs. La Dolfina II. Both finished qualification with four wins; no champion yet.", where: "Palermo, Buenos Aires, Argentina" },
-    { when: "Through 13 Dec",   title: "Abuja International Carnival Polo Tournament", detail: "First-leg titles decided 6 Dec: STL (Legislative), Musaco II (Low Cup) and Ecogrove/Ecogroove (Guards Challenge). Second leg scheduled from 8 Dec; wider carnival ends 13 Dec, not concluded by the first-leg finals.", where: "Guards Polo Club, Abuja, Nigeria" },
+    { when: "Through 13 Dec",   title: "Abuja International Carnival Polo Tournament", detail: "Second-leg FCT Minister's Cup results reported 10 Dec: Qayatawa 8-4 7e Group; SKK Avantgardian 5-4 AA Primo; Linksman Oil and Gas 5-4 Haske and Williams. Opening matches, not title deciders; carnival scheduled through 13 Dec.", where: "Guards Polo Club, Abuja, Nigeria" },
+    { when: "8–20 Dec",         title: "Samsung 15th Lahore Open Polo Championship", detail: "Ongoing at Lahore Polo Club, separate from the completed Corps Commander Cup. Master Paints/Biocos and FG/Din won 8 Dec openers; SQ/FG Din won 6-4 on 9 Dec. Dates advertised in the 10 Dec partnership announcement; no champion yet.", where: "Lahore Polo Club, Pakistan" },
     { when: "12 Dec",           title: "Cámara de Diputados final — revised date", detail: "13:30 local, ground 2: Velay vs. La Dolfina. Current AAP bulletin supersedes the earlier 7 Dec listing at Pilar. Scheduled, not played.", where: "Palermo, Buenos Aires, Argentina" },
     { when: "12 Dec",           title: "133rd Argentine Open final", detail: "Scheduled, not played: La Zeta Kazak vs. La Natividad La Dolfina, who won the 5 Dec Zone A decider 18-16. A win would complete La Natividad La Dolfina's Triple Crown.", where: "Campo Argentino de Polo" },
     { when: "12–13 Dec",        title: "Mingela Polo Tournament", detail: "VPA confirms 6-8 goal, 2-4 goal, 0 goal and Sub Zero grades; Saturday's draw notice published 9 Dec. Fixture only; no result or start time inferred from the spreadsheet.", where: "Mingela, Victoria, Australia" },
