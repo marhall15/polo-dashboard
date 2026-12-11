@@ -7,11 +7,11 @@
 window.POLO_DATA = {
 
   meta: {
-    updated: "10 December 2026",
-    edition: "No. 24",
+    updated: "11 December 2026",
+    edition: "No. 25",
     stats: [
       { n: "2",   l: "2026 Crown legs won by La Natividad La Dolfina" },
-      { n: "117", l: "Results in the 2026 ledger — not all finals" },
+      { n: "123", l: "Results in the 2026 ledger — not all finals" },
       { n: "40",  l: "Goals — highest-rated team on earth" },
       { n: "Feb 2027", l: "FIP World Cup — Uruguay, confirmed" },
       { n: "7",   l: "Regions tracked" }
@@ -67,8 +67,8 @@ window.POLO_DATA = {
         champion: null,
         scoreline: null,
         note:
-          "League play is complete. La Zeta Kazak reached the final first, then lost its unbeaten record 13-15 to Híper on 6 December. La Natividad La Dolfina beat La Hache 18-16 on 5 December (AAP and the body of Pololine's report; Pololine's headline says 18-6, which conflicts with its own chukka account) to reach the championship match, scheduled for Saturday 12 December against La Zeta Kazak. No Palermo champion or 2026 Triple Crown winner exists yet; La Natividad La Dolfina can complete the Triple Crown only by winning the final.",
-        source: { name: "Pololine — La Natividad La Dolfina into the final", url: "https://www.pololine.com/news/133rd-argentine-polo-open-la-natividad-la-dolfina-will-go-for-their-second-consecutive-triple-crown/" }
+          "League play is complete. La Zeta Kazak reached the final first, then lost its unbeaten record 13-15 to Híper on 6 December. La Natividad La Dolfina beat La Hache 18-16 on 5 December (AAP and the body of Pololine's report; Pololine's headline says 18-6, which conflicts with its own chukka account) to reach the championship match. AAP's 11 December preview schedules the final against La Zeta Kazak for Saturday 12 December at 16:30 on Palermo's ground 1. No Palermo champion or 2026 Triple Crown winner exists yet; La Natividad La Dolfina can complete the Triple Crown only by winning the final.",
+        source: { name: "AAP — 11 December final preview", url: "https://www.aapolo.com/noticias/detalle/9365" }
       }
     ]
   },
@@ -77,17 +77,19 @@ window.POLO_DATA = {
   stories: [
     {
       region: "usa", regionLabel: "Coverage desk", kind: "Access gaps", kindClass: "hot",
-      date: "10 Dec 2026",
-      title: "Don Ercole finals resolved; Lahore Open and Abuja second-leg results added",
+      date: "11 Dec 2026",
+      title: "La Ensenada win the Women's Open subsidiary; St. Moritz field announced",
       body:
-        "Reviewed the full gap after the 9 December edition through the morning of 10 December, revisiting tracked events and older unresolved outcomes before the seven-region sweep. Prensa Polo's final report closes the Don Ercole gap with five finals; its English translation misstates one half-goal score, so the Spanish original governs. The Nation supplies three Lahore Open results, while directly read Abuja reports add three FCT Minister's Cup matches. AAP still lists the Women's Open subsidiary final for this afternoon, the main final for 11 December and the Cámara final for 12 December; Palermo's final is also still scheduled for 12 December. USPA news and the arena tournament page, plus NPC, returned HTTP 403; search-only arena scores are withheld. Accessible PoloHUB reporting confirms only a December arena event at Brookshire, not current results. Polo Times, POLO+10, FIP, IPA, VPA, Dubai's series calendar and Al Habtoor were read; PoloCam, APF and NSW exposed limited current reporting. Los Machitos remains under maintenance. Eynesbury, Australian Open/Ellerston and the La Dolfina auction outcomes remain unverified. Qatar's date listing is still blocked and its official page gives no dates; the Al Habtoor festival and conflicting World Championship announcements remain gaps. This is a partial, sourced refresh, not a quiet-day or complete global freshness claim.",
+        "Reviewed the full gap after the 10 December edition through the morning of 11 December, starting with tracked finals and unresolved older events. AAP confirms La Ensenada's 12-11 subsidiary win on 10 December; the Women's Open main final remains scheduled for 17:00 today. Tomorrow's Palermo final is advertised for 16:30; AAP's Cámara bulletin conflicts internally between 13:00 and 13:30, so no single start time is asserted. Polo Times' new St. Moritz report names six teams for January. The now-readable Prensa Polo Calgary report resolves five title winners, but gives no final scores, opponents or match dates; those remain unknown in the ledger. Its La Fija announcement is a fixture, not a result. The Guardian's Abuja report was reread; no additional Lahore or Abuja result was independently established. USPA news and scoreboard, plus NPC, returned HTTP 403; accessible PoloHUB coverage is only an arena preview, so search-only scores are withheld. Pololine, POLO+10, FIP, IPA, VPA, Dubai's calendar, Al Habtoor, Polo AlMarsa and La Dolfina were also read; PoloCam, APF and NSW expose limited reporting, and Los Machitos remains under maintenance. Eynesbury, Australian Open/Ellerston and La Dolfina auction outcomes, Qatar dates, the Al Habtoor festival and conflicting World Championship announcements remain gaps. This is a partial, sourced refresh, not a quiet-day or complete global freshness claim.",
       sources: [
-        { name: "Prensa Polo — Don Ercole finals, Spanish original", url: "https://prensapolo.com/2026/12/08/don-ercole-cup-by-prensa-polo/" },
-        { name: "The Nation — Lahore Open, 9 December play", url: "https://www.nation.com.pk/10-Dec-2026/hamza-s-five-goal-blitz-steers-sq-fg-din-win-samsung-15th-lahore-open-polo" },
-        { name: "Okay News / NAN — Abuja second-leg results", url: "https://www.okaynews.com/qayatawa-7e-group-abuja-polo-fct-ministers-cup/" },
-        { name: "AAP — Women's Open finals notice", url: "https://www.aapolo.com/noticias/detalle/9363" },
-        { name: "AAP — Cámara final now 12 December", url: "https://www.aapolo.com/noticias/detalle/9325" },
-        { name: "PoloHUB — Brookshire December announcement, not results", url: "https://polohub.net/en/news/u-s-open-arena-polo-championship-set-for-brookshire-with-a-50-000" }
+        { name: "AAP — Women's Open subsidiary result and main-final notice", url: "https://www.aapolo.com/noticias/detalle/9363" },
+        { name: "AAP — Palermo final preview", url: "https://www.aapolo.com/noticias/detalle/9365" },
+        { name: "AAP — Cámara bulletin with conflicting start times", url: "https://www.aapolo.com/noticias/detalle/9325" },
+        { name: "Polo Times — St. Moritz teams, 11 December", url: "https://www.polotimes.co.uk/index.php?pg=35&story=3712" },
+        { name: "Prensa Polo — Calgary title winners, 4 December", url: "https://prensapolo.com/2026/12/04/copa-calgary-2026-alegria/" },
+        { name: "Prensa Polo — La Fija fixtures, not results", url: "https://prensapolo.com/2026/12/04/la-fija-cup-2026/" },
+        { name: "The Guardian — Abuja results already in ledger", url: "https://guardian.ng/sport/other/qayatawa-polo-team-win-on-fct-ministers-cup-debut/" },
+        { name: "PoloHUB — Brookshire announcement, not results", url: "https://polohub.net/en/news/u-s-open-arena-polo-championship-set-for-brookshire-with-a-50-000" }
       ]
     },
     /* ---- ARGENTINA ---- */
@@ -168,11 +170,12 @@ window.POLO_DATA = {
     },
     {
       region: "arg", regionLabel: "Argentina", kind: "Live", kindClass: "live",
-      date: "7 Dec 2026 update",
+      date: "11 Dec 2026 preview update",
       title: "Palermo final set: La Natividad La Dolfina v La Zeta Kazak on 12 December",
       body:
-        "La Natividad La Dolfina beat La Hache 18-16 in the 5 December Zone A decider, with Lucas Criado Jr. replacing the injured Benjamín Panelo; Hilario Ulloa scored 11 for La Hache and Adolfo Cambiaso scored the final goal. AAP gives 18-16; Pololine's headline text says 18-6 but its own account and the AAP report support 18-16. The same day La Ensenada beat Don Ercole 17-16 in an extra chukka (Juan Martín Zubía golden goal) to secure a 2027 Triple Crown place; Don Ercole and La Aguada go to the qualification tournament. On 6 December Híper beat the finalist La Zeta Kazak 15-13 and Ellerstina Indios Chapaleufú beat Las Monjitas 15-14, with Pelón Stirling returning. The final is on Saturday 12 December; it is not yet played.",
+        "AAP's 11 December preview confirms the final for Saturday 12 December at 16:30 on Palermo's ground 1: La Natividad La Dolfina v La Zeta Kazak. It remains a fixture, not a result or completed Triple Crown. La Natividad La Dolfina beat La Hache 18-16 in the 5 December Zone A decider, with Lucas Criado Jr. replacing the injured Benjamín Panelo; Hilario Ulloa scored 11 for La Hache and Adolfo Cambiaso scored the final goal. AAP gives 18-16; Pololine's headline text says 18-6 but its own account and the AAP report support 18-16. The same day La Ensenada beat Don Ercole 17-16 in an extra chukka (Juan Martín Zubía golden goal) to secure a 2027 Triple Crown place; Don Ercole and La Aguada go to the qualification tournament. On 6 December Híper beat the finalist La Zeta Kazak 15-13 and Ellerstina Indios Chapaleufú beat Las Monjitas 15-14, with Pelón Stirling returning.",
       sources: [
+        { name: "AAP — 11 December final preview and start time", url: "https://www.aapolo.com/noticias/detalle/9365" },
         { name: "Pololine — 5 December decider report", url: "https://www.pololine.com/news/133rd-argentine-polo-open-la-natividad-la-dolfina-will-go-for-their-second-consecutive-triple-crown/" },
         { name: "Pololine — La Ensenada 17-16 Don Ercole", url: "https://www.pololine.com/news/la-ensenada-beat-don-ercole-and-qualified-for-the-2027-triple-crown/" },
         { name: "Pololine — 6 December league finale", url: "https://www.pololine.com/news/hiper-and-ellerstina-indios-chapaleufu-victorious-in-the-last-league-games-of-the-133rd-argentine-polo-open/" },
@@ -205,13 +208,13 @@ window.POLO_DATA = {
     },
     {
       region: "arg", regionLabel: "Argentina", kind: "Women", kindClass: "live",
-      date: "7 Dec results; 9 Dec final notice",
-      title: "Women's Open: both La Dolfina sides finish unbeaten; finals on 10 and 11 December",
+      date: "10 Dec result; 11 Dec final pending",
+      title: "Women's Open: La Ensenada take the subsidiary 12-11; main final scheduled today",
       body:
-        "The last qualification round was played at Pilar on 7 December: UAE beat Cuatro Vientos Kielder Agro 12-4, La Dolfina II beat Capilla del Señor La Herencia NBP 13-4, and La Dolfina Thai Polo beat La Ensenada 16-4. Both La Dolfina sides enter the main final unbeaten; AAP's 9 December notice confirms Friday 11 December at 17:00 on Palermo's ground 2. La Ensenada and Capilla del Señor contest the separate handicap subsidiary final at Pilar on 10 December at 16:00. Neither final has been played. Earlier scores stay in the ledger; the 3 December report's Nina/Carina Clarkin naming discrepancy is not resolved by assumption.",
+        "La Ensenada beat Capilla del Señor La Herencia NBP 12-11 in the handicap subsidiary final at Pilar on 10 December, having conceded a two-goal start. Juana Lavinia scored six, including the late 30-yard penalty that decided the match. This is the subsidiary title, not the main Women's Open championship. AAP still schedules La Dolfina Thai Polo v La Dolfina II for Friday 11 December at 17:00 on Palermo's ground 2; no main-final result is claimed at this morning's review. Both finalists finished qualification unbeaten: on 7 December La Dolfina Thai Polo beat La Ensenada 16-4, La Dolfina II beat Capilla del Señor 13-4 and UAE beat Cuatro Vientos Kielder Agro 12-4. Earlier scores stay in the ledger; the 3 December report's Nina/Carina Clarkin naming discrepancy is not resolved by assumption.",
       sources: [
         { name: "AAP — 7 December qualification results", url: "https://www.aapolo.com/noticias/detalle/9360" },
-        { name: "AAP — 9 December finals notice", url: "https://www.aapolo.com/noticias/detalle/9363" },
+        { name: "AAP — 10 December subsidiary final and main-final notice", url: "https://www.aapolo.com/noticias/detalle/9363" },
         { name: "AAP — third-round scores, finalists and next fixtures", url: "https://www.aapolo.com/noticias/detalle/9350" },
         { name: "Pololine — finalists and 11 December final", url: "https://www.pololine.com/news/two-la-dolfina-teams-will-play-the-final-of-the-x-argeentine-womens-open/" }
       ]
@@ -240,12 +243,12 @@ window.POLO_DATA = {
     },
     {
       region: "arg", regionLabel: "Argentina", kind: "Result", kindClass: "result",
-      date: "Schedule checked 9 Dec 2026",
+      date: "Schedule checked 11 Dec 2026",
       title: "Cámara de Diputados: AAP now schedules Velay v La Dolfina for 12 December at Palermo",
       body:
-        "AAP's current tournament bulletin lists Velay v La Dolfina for Saturday 12 December at 13:30 on Palermo's ground 2, superseding the 7 December date in Pololine's 3 December preview and our previous calendar. The finalists remain unchanged: Velay beat La Ensenada II 13-10 and La Dolfina beat La Fija La Saga 10-8 in the 2 December semifinals. No final result is listed; this is a rescheduled fixture, not a championship award.",
+        "AAP's 11 December tournament bulletin confirms Velay v La Dolfina for Saturday 12 December on Palermo's ground 2, superseding the 7 December date in Pololine's 3 December preview and our earlier calendar. The start time is unresolved: the bulletin's introduction now says 13:00, while its fixture block still says 13:30. Check the organizer before travelling; neither time is silently preferred here. The finalists remain unchanged: Velay beat La Ensenada II 13-10 and La Dolfina beat La Fija La Saga 10-8 in the 2 December semifinals. No final result is listed; this is a fixture, not a championship award.",
       sources: [
-        { name: "AAP — current final date, time and venue", url: "https://www.aapolo.com/noticias/detalle/9325" },
+        { name: "AAP — final date and venue; 13:00/13:30 conflict", url: "https://www.aapolo.com/noticias/detalle/9325" },
         { name: "Pololine — earlier 7 December announcement", url: "https://www.pololine.com/news/la-dolfina-and-velay-to-decide-copa-camara-de-diputados/" }
       ]
     },
@@ -282,6 +285,37 @@ window.POLO_DATA = {
       sources: [
         { name: "AAP — Sojo and Lalor finals", url: "https://www.aapolo.com/noticias/detalle/9361" },
         { name: "AAP — Pía Pando finals", url: "https://www.aapolo.com/noticias/detalle/9362" }
+      ]
+    },
+    {
+      region: "arg", regionLabel: "Argentina", kind: "Result / backlog resolved", kindClass: "result",
+      date: "Reported 4 Dec 2026",
+      title: "Calgary Cup: La Familia Rincón Chico lead five title winners at Alegría",
+      body:
+        "Prensa Polo's now-readable 4 December report confirms La Familia Rincón Chico won the 2026 Calgary Cup at Alegría Polo Club, General Rodríguez, with Teo Neufforge named tournament MVP. Haras Dos Lunas won the Altos del Polo Cup, La Liófila Cría Candelita the Laboratorio Induvet Cup, Gauchito Gil the Pura Sangre Cup and Odevo the Rabieta Cup. The article gives no final scores, opponents or match dates; those fields remain explicitly unknown rather than being inferred from photographs or the publication date. This closes a previously noted reporting gap, not five newly played matches today.",
+      sources: [
+        { name: "Prensa Polo — 4 December Calgary title report, Spanish original", url: "https://prensapolo.com/2026/12/04/copa-calgary-2026-alegria/" }
+      ]
+    },
+    {
+      region: "arg", regionLabel: "Argentina", kind: "Fixture", kindClass: "",
+      date: "3–11 Dec 2026; announcement 4 Dec",
+      title: "La Fija Cup: four finals advertised for 11 December; results unverified",
+      body:
+        "Prensa Polo's 4 December announcement schedules eight teams in two round-robin zones from 3 to 11 December. The programme advertises four finals on Friday 11 December: the La Fija, Sol de Mayo, Burnet and Cavalier cups. The directly read report is still an advance announcement, not confirmation of finalists, play or winners; no result is added to the ledger. This is separate from the completed Calgary Cup and the Cámara de Diputados.",
+      sources: [
+        { name: "Prensa Polo — La Fija dates and four-cup programme", url: "https://prensapolo.com/2026/12/04/la-fija-cup-2026/" }
+      ]
+    },
+    {
+      region: "europe", regionLabel: "Switzerland", kind: "Team announcement", kindClass: "",
+      date: "11 Dec 2026",
+      title: "St. Moritz names six teams for the 22–24 January Snow Polo World Cup",
+      body:
+        "Polo Times' 11 December report names Azerbaijan Land of Fire, Flexjet, Investec, MACKAGE, Perrier-Jouët and St. Moritz Top of the World for the 42nd Snow Polo World Cup on 22–24 January 2027. Pelón Stirling is listed with Flexjet, Beltrán Laulhé with MACKAGE, Sapo Caset with St. Moritz and Max Charlton and Jack Hyde with Investec. Team handicaps range from 14 to 16 goals. The organizer's site corroborates the dates; the lineups are attributed to Polo Times, and are announcements rather than results. Practice matches are advertised for 21 January, before the tournament proper.",
+      sources: [
+        { name: "Polo Times — six teams and rosters, 11 December", url: "https://www.polotimes.co.uk/index.php?pg=35&story=3712" },
+        { name: "Snow Polo St. Moritz — official 2027 dates", url: "https://www.snowpolo-stmoritz.com/" }
       ]
     },
     {
@@ -1064,6 +1098,18 @@ window.POLO_DATA = {
 
   /* ---------------- RESULTS LEDGER ---------------- */
   results: [
+    { date: "10 Dec 2026", event: "X Argentine Women's Open (handicap subsidiary final)", region: "Argentina · Pilar", winner: "La Ensenada", score: "12–11", runnerUp: "Capilla del Señor La Herencia NBP",
+      sources: [{ name: "AAP — 10 December subsidiary final; includes two-goal handicap start", url: "https://www.aapolo.com/noticias/detalle/9363" }] },
+    { date: "Reported 4 Dec 2026; match date unspecified", event: "Calgary Cup (main title; score and opponent unreported)", region: "Argentina · General Rodríguez", winner: "La Familia Rincón Chico", score: "—", runnerUp: "Unreported",
+      sources: [{ name: "Prensa Polo — title confirmed; no final score, opponent or match date", url: "https://prensapolo.com/2026/12/04/copa-calgary-2026-alegria/" }] },
+    { date: "Reported 4 Dec 2026; match date unspecified", event: "Calgary Cup (Altos del Polo title; score and opponent unreported)", region: "Argentina · General Rodríguez", winner: "Haras Dos Lunas", score: "—", runnerUp: "Unreported",
+      sources: [{ name: "Prensa Polo — subsidiary title winners only", url: "https://prensapolo.com/2026/12/04/copa-calgary-2026-alegria/" }] },
+    { date: "Reported 4 Dec 2026; match date unspecified", event: "Calgary Cup (Laboratorio Induvet title; score and opponent unreported)", region: "Argentina · General Rodríguez", winner: "La Liófila Cría Candelita", score: "—", runnerUp: "Unreported",
+      sources: [{ name: "Prensa Polo — subsidiary title winners only", url: "https://prensapolo.com/2026/12/04/copa-calgary-2026-alegria/" }] },
+    { date: "Reported 4 Dec 2026; match date unspecified", event: "Calgary Cup (Pura Sangre title; score and opponent unreported)", region: "Argentina · General Rodríguez", winner: "Gauchito Gil", score: "—", runnerUp: "Unreported",
+      sources: [{ name: "Prensa Polo — subsidiary title winners only", url: "https://prensapolo.com/2026/12/04/copa-calgary-2026-alegria/" }] },
+    { date: "Reported 4 Dec 2026; match date unspecified", event: "Calgary Cup (Rabieta title; score and opponent unreported)", region: "Argentina · General Rodríguez", winner: "Odevo", score: "—", runnerUp: "Unreported",
+      sources: [{ name: "Prensa Polo — subsidiary title winners only", url: "https://prensapolo.com/2026/12/04/copa-calgary-2026-alegria/" }] },
     { date: "Reported 10 Dec 2026", event: "Abuja Carnival (FCT Minister's Cup, Match 38)", region: "Nigeria · Abuja", winner: "Qayatawa", score: "8–4", runnerUp: "7e Group",
       sources: [{ name: "Okay News / NAN — publication date; match date not specified", url: "https://www.okaynews.com/qayatawa-7e-group-abuja-polo-fct-ministers-cup/" }, { name: "The Guardian — 10 December report", url: "https://guardian.ng/sport/other/qayatawa-polo-team-win-on-fct-ministers-cup-debut/" }] },
     { date: "Reported 10 Dec 2026", event: "Abuja Carnival (FCT Minister's Cup, Match 37)", region: "Nigeria · Abuja", winner: "SKK Avantgardian", score: "5–4", runnerUp: "AA Primo",
@@ -1324,17 +1370,17 @@ window.POLO_DATA = {
   /* ---------------- FORWARD CALENDAR ---------------- */
   calendar: [
     { when: "3 Dec – 3 Jan 2027", title: "Heritage Cup — Palm Beach circuit", detail: "12-16 goal. Regional circuit starts at Port Mayaca before NPC's Sunday season opens on 27 Dec.", where: "Port Mayaca, Florida" },
-    { when: "10 Dec",           title: "X Argentine Women's Open — handicap subsidiary final", detail: "16:00 local, ground 1: La Ensenada vs. Capilla del Señor La Herencia NBP. AAP's 9 Dec notice confirms the fixture; not a played result.", where: "AAP Pilar, Argentina" },
     { when: "11 Dec",           title: "X Argentine Women's Open final", detail: "17:00 local, ground 2: La Dolfina Thai Polo vs. La Dolfina II. Both finished qualification with four wins; no champion yet.", where: "Palermo, Buenos Aires, Argentina" },
+    { when: "11 Dec (announced)", title: "La Fija Cup — four-cup finals programme", detail: "Prensa Polo's 4 Dec preview advertises La Fija, Sol de Mayo, Burnet and Cavalier finals. Finalists, play and results not independently verified at the 11 Dec morning review.", where: "La Fija, Argentina" },
     { when: "Through 13 Dec",   title: "Abuja International Carnival Polo Tournament", detail: "Second-leg FCT Minister's Cup results reported 10 Dec: Qayatawa 8-4 7e Group; SKK Avantgardian 5-4 AA Primo; Linksman Oil and Gas 5-4 Haske and Williams. Opening matches, not title deciders; carnival scheduled through 13 Dec.", where: "Guards Polo Club, Abuja, Nigeria" },
     { when: "8–20 Dec",         title: "Samsung 15th Lahore Open Polo Championship", detail: "Ongoing at Lahore Polo Club, separate from the completed Corps Commander Cup. Master Paints/Biocos and FG/Din won 8 Dec openers; SQ/FG Din won 6-4 on 9 Dec. Dates advertised in the 10 Dec partnership announcement; no champion yet.", where: "Lahore Polo Club, Pakistan" },
-    { when: "12 Dec",           title: "Cámara de Diputados final — revised date", detail: "13:30 local, ground 2: Velay vs. La Dolfina. Current AAP bulletin supersedes the earlier 7 Dec listing at Pilar. Scheduled, not played.", where: "Palermo, Buenos Aires, Argentina" },
-    { when: "12 Dec",           title: "133rd Argentine Open final", detail: "Scheduled, not played: La Zeta Kazak vs. La Natividad La Dolfina, who won the 5 Dec Zone A decider 18-16. A win would complete La Natividad La Dolfina's Triple Crown.", where: "Campo Argentino de Polo" },
+    { when: "12 Dec",           title: "Cámara de Diputados final — start time disputed", detail: "Ground 2: Velay vs. La Dolfina. AAP's 11 Dec bulletin says 13:00 in its introduction but 13:30 in its fixture block; confirm with the organizer. Date and Palermo venue agree. Scheduled, not played.", where: "Palermo, Buenos Aires, Argentina" },
+    { when: "12 Dec",           title: "133rd Argentine Open final", detail: "16:30 local, ground 1, per AAP's 11 Dec preview. La Zeta Kazak vs. La Natividad La Dolfina. Scheduled, not played; a win would complete La Natividad La Dolfina's Triple Crown.", where: "Campo Argentino de Polo" },
     { when: "12–13 Dec",        title: "Mingela Polo Tournament", detail: "VPA confirms 6-8 goal, 2-4 goal, 0 goal and Sub Zero grades; Saturday's draw notice published 9 Dec. Fixture only; no result or start time inferred from the spreadsheet.", where: "Mingela, Victoria, Australia" },
     { when: "10–12 Dec (not reconfirmed)", title: "Polo AlMarsa Qatar", detail: "Official site confirms a 2026 return to Old Doha Port, but the prior secondary date listing was blocked on 2 Dec. Dates and previously announced women's roster remain unverified in this review.", where: "Old Doha Port, Qatar" },
     { when: "14–19 Dec (unverified)", title: "Al Habtoor Polo Festival — prior listing", detail: "Dates appeared in the 8 Nov edition but were not reverified on 2 Dec. Not present on the current readable series calendar; do not treat as a confirmed fixture.", where: "Al Habtoor, UAE" },
     { when: "27 Dec",            title: "Wellington season opens",        detail: "National Polo Center's 2026-27 season runs through to 2 May 2027.",                                 where: "Wellington, Florida" },
-    { when: "22–24 Jan 2027",    title: "42nd Snow Polo World Cup",       detail: "Confirmed dates on the frozen lake.",                                                               where: "St. Moritz, Switzerland" },
+    { when: "22–24 Jan 2027",    title: "42nd Snow Polo World Cup",       detail: "Six teams announced by Polo Times on 11 Dec: Azerbaijan Land of Fire, Flexjet, Investec, MACKAGE, Perrier-Jouët and St. Moritz Top of the World. Official site confirms dates; practice advertised for 21 Jan.", where: "St. Moritz, Switzerland" },
     { when: "23 Jan – 6 Feb 2027", title: "Dubai Silver Cup",             detail: "20 goal. The Gold Cup follows 3–20 March 2027.",                                                    where: "Al Habtoor, UAE" },
     { when: "February 2027",    title: "XIII FIP World Championship — dates conflict", detail: "Uruguay confirmed. Radio Viva's 3 Dec launch report gives 4-14 Feb; Pololine's 4 Dec report gives 4-12 Feb. Venue details and eighth berth also differ; no definitive date change or draw asserted.", where: "Maldonado, Uruguay" },
     { when: "27 Jan – 18 Apr 2027", title: "The 2027 Gauntlet of Polo",   detail: "C.V. Whitney Cup, USPA Gold Cup and U.S. Open in sequence.",                                        where: "Wellington, Florida" },
