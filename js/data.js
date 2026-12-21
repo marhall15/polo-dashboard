@@ -7,11 +7,11 @@
 window.POLO_DATA = {
 
   meta: {
-    updated: "18 December 2026",
-    edition: "No. 27",
+    updated: "21 December 2026",
+    edition: "No. 28",
     stats: [
       { n: "3",   l: "2026 Crown legs won by La Natividad La Dolfina" },
-      { n: "149", l: "Results in the 2026 ledger — not all finals" },
+      { n: "161", l: "Results in the 2026 ledger — not all finals" },
       { n: "40",  l: "Goals — highest-rated team on earth" },
       { n: "Feb 2027", l: "FIP World Cup — Uruguay, confirmed" },
       { n: "7",   l: "Regions tracked" }
@@ -80,18 +80,34 @@ window.POLO_DATA = {
   stories: [
     {
       region: "usa", regionLabel: "Coverage desk", kind: "Access gaps", kindClass: "hot",
-      date: "18 Dec 2026",
-      title: "Palermo completes the Triple Crown; Abuja crowns Rubicon on points",
+      date: "21 Dec 2026",
+      title: "Lahore and Gulf titles settled; Argentine club cups enter the ledger",
       body:
-        "The 12-18 December review confirmed La Natividad La Dolfina's second straight Triple Crown, Velay's Cámara title and Rubicon's Abuja title after a draw. The AAP announced 2027 handicap changes, Lahore reached the knockout stage and Dubai's Festive League finalists are set. North American arena scores, Jaipur's December finals, Qatar dates and play, and several older club results remain unverified in this review.",
+        "The 18-21 December review confirms FG/Din's Lahore Open title, Khorshid's Festive League win in Dubai and Noon's Sultan bin Zayed Cup at Ghantoot. Finca La Rosina won the Cría Cache & CCC Polo Invitational; Ellerstina took the Potrillos Gold Cup. A Lagos club report also resolves an earlier women's final. USPA arena reports remain access-blocked; Jodhpur's final, Windsor, Yaloak, Accra Open and older club outcomes remain gaps. This is a sourced partial update, not a claim that every region's results are complete.",
       sources: [
-        { name: "AAP — Palermo final", url: "https://www.aapolo.com/noticias/detalle/9365" },
-        { name: "AAP — Cámara final", url: "https://www.aapolo.com/noticias/detalle/9325" },
-        { name: "Daily Trust — Abuja finals", url: "https://dailytrust.com/rubicon-edge-stl-to-win-2026-abuja-carnival-polo-presidents-cup/" },
-        { name: "Pakistan Today — Lahore league-stage finish", url: "https://www.pakistantoday.com.pk/2026/12/17/four-teams-seal-semi-final-berths-as-lahore-open-polo-league-stage-concludes" },
-        { name: "Prensa Polo — AAP handicap changes", url: "https://prensapolo.com/en/2026/12/16/modificaciones-de-handicap-2027/" },
-        { name: "Emarat Al Youm — Dubai finalists", url: "https://www.emaratalyoum.com/sports/local/T4NQKRNI4NCQZFHE43PSCEJ5JM/" }
+        { name: "Pakistan Today — Lahore finals", url: "https://www.pakistantoday.com.pk/2026/12/21/fgdin-thrash-diamond-paints-12-2-to-lift-lahore-open-polo-title" },
+        { name: "Emarat Al Youm — Khorshid title", url: "https://www.emaratalyoum.com/sports/local/N7Z4PNJKJBLLDNEUVN5HIZ2VVQ/" },
+        { name: "Emirates 7 — Noon title", url: "https://www.emirates7.com/article/149281" },
+        { name: "Pololine — Finca La Rosina title", url: "https://www.pololine.com/news/finca-la-rosina-ganador-del-cria-cache-ccc-polo-invitational/" },
+        { name: "Pololine — Potrillos finals", url: "https://www.pololine.com/news/ellerstina-won-the-copa-potrillos/" },
+        { name: "Lagos Polo Club — women's final", url: "https://lagospolong.com/blog/accra-polo-club-wins-the-ladies-international-polo-tournament" }
       ]
+    },
+    {
+      region: "arg", regionLabel: "Argentina", kind: "Result", kindClass: "result",
+      date: "Reported 21 Dec 2026; event 16–19 Dec",
+      title: "Finca La Rosina win the Cría Cache & CCC Polo Invitational",
+      body:
+        "Pololine names Finca La Rosina champions over La Hache at El Trébol in Capitán Sarmiento. La Campana–La Victoria took the Lusqtoff Cup over Haras Solís, while Cría Cache won the Municipalidad de Capitán Sarmiento Cup over CCC Polo. Tuni de Narváez was final MVP. The report supplies no final scores; all three ledger entries retain that omission.",
+      sources: [{ name: "Pololine — three titles and awards", url: "https://www.pololine.com/news/finca-la-rosina-ganador-del-cria-cache-ccc-polo-invitational/" }]
+    },
+    {
+      region: "arg", regionLabel: "Argentina · Pilar", kind: "Youth / results", kindClass: "result",
+      date: "14 Dec; reported 18 Dec 2026",
+      title: "Ellerstina take Potrillos Gold; Doña Pacha King's Game win Silver",
+      body:
+        "Ellerstina beat El Overo 7-6 for the Potrillos Gold Cup at the AAP headquarters in Pilar, with Lorenzo Nero named MVP. Doña Pacha King's Game beat Cría Jas 2-1 in the Silver Cup final; Ramón Benoit received that division's MVP award. These youth titles are separate from Ellerstina's senior-season results.",
+      sources: [{ name: "Pololine — 14 December youth finals", url: "https://www.pololine.com/news/ellerstina-won-the-copa-potrillos/" }]
     },
     {
       region: "arg", regionLabel: "Argentina", kind: "Handicaps", kindClass: "hot",
@@ -340,12 +356,13 @@ window.POLO_DATA = {
       ]
     },
     {
-      region: "arg", regionLabel: "Argentina", kind: "Result gap", kindClass: "",
-      date: "Last reported 15 Dec 2026",
-      title: "Ushuaia friendlies: advertised dates elapsed, scores unverified",
+      region: "arg", regionLabel: "Argentina", kind: "Event report", kindClass: "",
+      date: "13 Dec; reported 18 Dec 2026",
+      title: "Arakur Polo Experience brings three teams to Ushuaia",
       body:
-        "Prensa Polo's 11 December report scheduled friendly polo on the Yagán field in Ushuaia on 14-15 December, within Arakur's 13-20 December sports week. Juana Deramo and Juana Lavinia were among the announced participants. Play and outcomes have not been independently verified; no championship or scores are inferred.",
+        "Prensa Polo's follow-up reports the first Arakur Polo Experience at Campo Yagán on 13 December, with three teams of local and Buenos Aires players. That differs from its earlier announcement of friendlies on 14-15 December. The retrospective establishes an event took place, but gives no winner or scores and does not confirm additional play on the previously advertised dates.",
       sources: [
+        { name: "Prensa Polo — retrospective dates event to 13 December", url: "https://prensapolo.com/2026/12/18/arakur-polo-experience/" },
         { name: "Prensa Polo — Ushuaia dates, venue and announced participants", url: "https://prensapolo.com/2026/12/11/ushuaia-arakur-semana-deporte/" },
         { name: "Tiempo Fueguino — local report on the programme", url: "https://www.tiempofueguino.com/semana-del-deporte-en-ushuaia-la-feria-del-domingo-tendra-entrada-libre/" }
       ]
@@ -731,22 +748,23 @@ window.POLO_DATA = {
     },
 
     {
-      region: "europe", regionLabel: "England", kind: "Fixture", kindClass: "",
-      date: "19–20 Dec 2026",
-      title: "Windsor hosts a two-level junior arena tournament",
+      region: "europe", regionLabel: "England", kind: "Result gap", kindClass: "",
+      date: "Checked 21 Dec; fixture 19–20 Dec 2026",
+      title: "Windsor junior arena dates elapsed; results not verified",
       body:
-        "The Hurlingham Polo Association lists the Royal County of Berkshire Polo Club tournament for 19-20 December. It has separate groups for ages 8-12 rated zero or below and ages 13-15 rated one or below on arena handicaps.",
+        "The HPA's Royal County of Berkshire Polo Club listing now marks the 19-20 December event as passed, but gives no results. It advertised separate groups for ages 8-12 rated zero or below and ages 13-15 rated one or below on arena handicaps. The elapsed fixture leaves the upcoming calendar; no winner or postponement is inferred.",
       sources: [{ name: "HPA — Junior Arena Tournament fixture", url: "https://hpa-polo.co.uk/event/junior-arena-tournament-3/" }]
     },
 
     /* ---- MIDDLE EAST ---- */
     {
-      region: "gulf", regionLabel: "UAE", kind: "Results / fixture", kindClass: "hot",
-      date: "18 Dec 2026", accent: "var(--clay)",
-      title: "Al Habtoor and Khorshid to meet in Dubai's Festive League final",
+      region: "gulf", regionLabel: "UAE", kind: "Result", kindClass: "result",
+      date: "Reported 21 Dec 2026", accent: "var(--clay)",
+      title: "Khorshid beat Al Habtoor 5.5-5 for Dubai's Festive League title",
       body:
-        "Khorshid beat Bhansali 7-4.5 in the semifinal and will face Al Habtoor on 19 December, with Bhansali and Dubai Wolves contesting the consolation cup. Emarat Al Youm gives different opening scores for Bhansali's win over Belgravia in its 16 and 18 December reports; that score is withheld. The 4-goal Festive League is separate from the completed Churchill and National Day cups and the 2027 Dubai Gold Cup series.",
+        "Emarat Al Youm's 21 December report confirms Khorshid beat Al Habtoor 5.5-5, with the half-goal handicap advantage decisive. Manuel Perez was tournament MVP. The report does not specify the final's match date, so the ledger labels its publication date; the earlier fixture was 19 December. The consolation outcome and conflicting Bhansali–Belgravia opening score remain withheld. This 4-goal title is separate from the Churchill, National Day and 2027 Gold Cup events.",
       sources: [
+        { name: "Emarat Al Youm — final score and MVP, 21 December", url: "https://www.emaratalyoum.com/sports/local/N7Z4PNJKJBLLDNEUVN5HIZ2VVQ/" },
         { name: "Emarat Al Youm — semifinal and 19 December final pairing", url: "https://www.emaratalyoum.com/sports/local/T4NQKRNI4NCQZFHE43PSCEJ5JM/" },
         { name: "Emarat Al Youm — opening matches", url: "https://www.emaratalyoum.com/sports/local/HAUMS7MPPNFXVEXAAKB3R4MAAQ/" },
         { name: "Visit Dubai — official AHPC Festive League dates and venue", url: "https://www.visitdubai.com/en/festivals-and-events/dubai-events-calendar/ahpc-festive-league" },
@@ -842,12 +860,15 @@ window.POLO_DATA = {
       ]
     },
     {
-      region: "gulf", regionLabel: "UAE · Ghantoot", kind: "Fixture", kindClass: "",
-      date: "18 Dec 2026",
-      title: "Bin Drai and Noon set for Sultan bin Zayed Cup final",
+      region: "gulf", regionLabel: "UAE · Ghantoot", kind: "Result", kindClass: "result",
+      date: "19 Dec; reported 20 Dec 2026",
+      title: "Noon edge Bin Drai 5.5-5 to win the Sultan bin Zayed Cup",
       body:
-        "Ghantoot Racing & Polo Club's season cup concludes on Saturday 19 December, with Bin Drai and Noon listed for the final. The Ghantoot fixture is separate from the Festive League title match in Dubai.",
-      sources: [{ name: "Emarat Al Youm — Ghantoot final announcement", url: "https://www.emaratalyoum.com/sports/local/2MD46SZ4IZHWJLIVZRMPDDV3AM/" }]
+        "Emirates 7's 20 December report records Noon's 5.5-5 victory over Bin Drai the previous evening at Ghantoot Racing & Polo Club. Six teams contested the 8-goal tournament. The completed final leaves the upcoming calendar and is distinct from Khorshid's Festive League title in Dubai.",
+      sources: [
+        { name: "Emirates 7 — 20 December final report", url: "https://www.emirates7.com/article/149281" },
+        { name: "Emarat Al Youm — earlier Ghantoot final announcement", url: "https://www.emaratalyoum.com/sports/local/2MD46SZ4IZHWJLIVZRMPDDV3AM/" }
+      ]
     },
     {
       region: "gulf", regionLabel: "Qatar", kind: "Result gap", kindClass: "",
@@ -864,12 +885,15 @@ window.POLO_DATA = {
 
     /* ---- ASIA ---- */
     {
-      region: "asia", regionLabel: "Pakistan", kind: "Result / ongoing tournament", kindClass: "result",
-      date: "Last confirmed 16 Dec 2026",
-      title: "Lahore Open: four teams advance from the league stage",
+      region: "asia", regionLabel: "Pakistan", kind: "Result", kindClass: "result",
+      date: "20 Dec; reported 21 Dec 2026",
+      title: "FG/Din dominate Lahore Open final 12-2",
       body:
-        "Diamond Paints/Sheikhoo Steel, SQ/FG Din, Diamond Paints/ASEAN and FG Din reached the semifinals. Sheikhoo Steel beat Army 6-4 and Master Paints/Biocos beat Breeo 6-3 on 16 December. Dawn and The News agree on ASEAN's 6-4 win on 14 December but differ on whether it played Breeo or Barry's. Semifinals were scheduled for 18 December; no outcome was verified by publication.",
+        "FG/Din beat Diamond Paints/ASEAN 12-2 in Sunday's final at Lahore Polo Club. Marcos Rivarola scored five and Mumtaz Abbas Niazi three. SQ/FG Din took third place with a 6-3 subsidiary win over Diamond Paints/Sheikhoo Steel. The Nation confirms the 18 December semifinals: FG/Din 6-4 SQ/FG Din and ASEAN 6-5 Sheikhoo. The tournament is complete; the earlier Dawn/The News disagreement over ASEAN's 14 December opponent remains explicit in the historical ledger.",
       sources: [
+        { name: "Pakistan Today — main and subsidiary finals, 21 December", url: "https://www.pakistantoday.com.pk/2026/12/21/fgdin-thrash-diamond-paints-12-2-to-lift-lahore-open-polo-title" },
+        { name: "Minute Mirror — 20 December final report", url: "https://minutemirror.com.pk/fg-din-down-diamond-paints-asean-to-lift-samsung-15th-lahore-open-polo-trophy-677014/" },
+        { name: "The Nation — Friday semifinal results, reported 19 December", url: "https://www.nation.com.pk/19-Dec-2026/fg-din-dp-asean-reach-samsung-15th-lahore-open-polo-final" },
         { name: "Dawn — 16 December league finish and semifinal announcement", url: "https://www.dawn.com/news/2051767" },
         { name: "Pakistan Today — league results and semifinalists", url: "https://www.pakistantoday.com.pk/2026/12/17/four-teams-seal-semi-final-berths-as-lahore-open-polo-league-stage-concludes" },
         { name: "Dawn — 14 December matches", url: "https://www.dawn.com/news/2051269" },
@@ -881,12 +905,15 @@ window.POLO_DATA = {
       ]
     },
     {
-      region: "asia", regionLabel: "India · Rajasthan", kind: "Results / fixture", kindClass: "result",
-      date: "18 Dec 2026",
-      title: "Jodhpur and V Polo reach the Maharaja of Jodhpur Cup final",
+      region: "asia", regionLabel: "India · Rajasthan", kind: "Results / final gap", kindClass: "result",
+      date: "Last fixture report 19 Dec; checked 21 Dec 2026",
+      title: "Maharaja of Jodhpur Cup final date elapsed; title unverified",
       body:
-        "First India News reports Jodhpur beat Caracil-Chandna 9.5-8 and V Polo beat RPC-Cavalry 9.5-5, with both winners starting half a goal ahead on handicap. The report lists the title match for 19 December; this is a fixture, not a result.",
-      sources: [{ name: "First India News — results and final pairing", url: "https://firstindianews.com/breaking-news/jodhpur-polo-sijana-2026-mem-maharaja-opha-jodhapura-kapa-ke-phainala-ki-timem-taya-1797609377" }]
+        "First India News' 19 December morning bulletin still advertises Jodhpur vs. V Polo for that day's title match; no final outcome was independently verified in this review. Its earlier report records Jodhpur 9.5-8 Caracil-Chandna and V Polo 9.5-5 RPC-Cavalry in the semifinals. Those results remain in the ledger, but the elapsed final is no longer an upcoming fixture.",
+      sources: [
+        { name: "First India News — 19 December final-day preview, not a result", url: "https://firstindianews.com/breaking-news/jodhpur-polo-sijana-2026-1797643199" },
+        { name: "First India News — semifinal results", url: "https://firstindianews.com/breaking-news/jodhpur-polo-sijana-2026-mem-maharaja-opha-jodhapura-kapa-ke-phainala-ki-timem-taya-1797609377" }
+      ]
     },
     {
       region: "asia", regionLabel: "Pakistan", kind: "Result", kindClass: "result",
@@ -996,6 +1023,25 @@ window.POLO_DATA = {
     },
 
     /* ---- AFRICA ---- */
+    {
+      region: "africa", regionLabel: "Nigeria · Lagos", kind: "Women / result", kindClass: "result",
+      date: "Reported 6 Dec 2026; match date unspecified",
+      title: "Accra women beat Nairobi 6-4 for the Lagos international title",
+      body:
+        "Lagos Polo Club's own journal names Accra Polo Club winners of its 2026 Ladies International Polo Tournament after a 6-4 final against Nairobi Polo Club. The bulletin is dated 6 December but does not state the match date; the ledger uses the report date. This is a separate event from the Accra Open in Ghana.",
+      sources: [{ name: "Lagos Polo Club — women's final report", url: "https://lagospolong.com/blog/accra-polo-club-wins-the-ladies-international-polo-tournament" }]
+    },
+    {
+      region: "africa", regionLabel: "Ghana", kind: "Result gap / fixture", kindClass: "",
+      date: "Checked 21 Dec 2026",
+      title: "Accra Open dates passed; club lists New Year's Day President's Cup",
+      body:
+        "Accra Polo Club's 2026-27 calendar lists the Accra Open for 15-20 December, but its detailed event page still shows December 2025 fixtures, not a 2026 result. No winner or score is inferred from that stale detail page. The club lists its next President's Cup for 1 January 2027, with dawn play followed by brunch.",
+      sources: [
+        { name: "Accra Polo Club — 2026-27 dates and President's Cup", url: "https://accrapoloclub.com/tournaments/" },
+        { name: "Accra Open — detail page retains 2025 fixtures", url: "https://accrapoloclub.com/tournaments/accra-open/" }
+      ]
+    },
     {
       region: "africa", regionLabel: "Ghana", kind: "Result", kindClass: "result",
       date: "10 Oct 2026",
@@ -1133,10 +1179,10 @@ window.POLO_DATA = {
     /* ---- OCEANIA ---- */
     {
       region: "oceania", regionLabel: "Australia", kind: "Fixtures / result gap", kindClass: "",
-      date: "15 Dec 2026",
-      title: "Victoria: Yaloak announces Christmas polo; Mingela result remains unverified",
+      date: "Checked 21 Dec; last announcement 15 Dec 2026",
+      title: "Victoria: Yaloak dates elapsed; Yarra Valley anniversary next",
       body:
-        "VPA announced Yaloak Christmas Polo for 19-20 December with subzero, 0-2 and 4-goal grades, and Yarra Valley's 75th anniversary tournament for 9-10 January 2027 at Vallex Polo Field in Coldstream. VPA's 12 December notice gives the draw for Mingela's 13 December programme, not a result. Mingela and Eynesbury's 5-6 December outcomes remain unverified.",
+        "Yaloak's advertised 19-20 December Christmas polo dates have passed; VPA's 15 December announcement still supplies no results. The elapsed event leaves the upcoming calendar. Yarra Valley's 75th anniversary tournament remains advertised for 9-10 January 2027 at Vallex Polo Field in Coldstream. Mingela's 12-13 December and Eynesbury's 5-6 December outcomes also remain unverified; draw notices are not results.",
       sources: [
         { name: "VPA — Yaloak Christmas Polo announcement", url: "https://www.vicpolo.com.au/News/Articles/15-Dec-2026/Yaloak-Christmas-Polo-19th-and-20th-December-2026" },
         { name: "VPA — Yarra Valley anniversary tournament", url: "https://www.vicpolo.com.au/News/Articles/15-Dec-2026/Yarra-Valley-75th-Anniversary-Tournament-9th-to-10th-January-2027" },
@@ -1194,6 +1240,30 @@ window.POLO_DATA = {
 
   /* ---------------- RESULTS LEDGER ---------------- */
   results: [
+    { date: "Reported 21 Dec 2026; event 16–19 Dec", event: "Cría Cache & CCC Polo Invitational (main title; score unreported)", region: "Argentina · Capitán Sarmiento", winner: "Finca La Rosina", score: "—", runnerUp: "La Hache",
+      sources: [{ name: "Pololine — main title and runner-up, no score", url: "https://www.pololine.com/news/finca-la-rosina-ganador-del-cria-cache-ccc-polo-invitational/" }] },
+    { date: "Reported 21 Dec 2026; event 16–19 Dec", event: "Cría Cache & CCC Invitational (Lusqtoff Cup; score unreported)", region: "Argentina · Capitán Sarmiento", winner: "La Campana–La Victoria", score: "—", runnerUp: "Haras Solís",
+      sources: [{ name: "Pololine — Lusqtoff Cup title and runner-up, no score", url: "https://www.pololine.com/news/finca-la-rosina-ganador-del-cria-cache-ccc-polo-invitational/" }] },
+    { date: "Reported 21 Dec 2026; event 16–19 Dec", event: "Cría Cache & CCC Invitational (Municipalidad Cup; score unreported)", region: "Argentina · Capitán Sarmiento", winner: "Cría Cache", score: "—", runnerUp: "CCC Polo",
+      sources: [{ name: "Pololine — Municipalidad de Capitán Sarmiento Cup, no score", url: "https://www.pololine.com/news/finca-la-rosina-ganador-del-cria-cache-ccc-polo-invitational/" }] },
+    { date: "Reported 21 Dec 2026; match date unspecified", event: "AHPC Festive League (final)", region: "UAE · Dubai", winner: "Khorshid", score: "5.5–5", runnerUp: "Al Habtoor",
+      sources: [{ name: "Emarat Al Youm — final score, report date not match date", url: "https://www.emaratalyoum.com/sports/local/N7Z4PNJKJBLLDNEUVN5HIZ2VVQ/" }] },
+    { date: "20 Dec 2026", event: "Samsung 15th Lahore Open (main final)", region: "Pakistan · Lahore", winner: "FG/Din", score: "12–2", runnerUp: "Diamond Paints/ASEAN",
+      sources: [{ name: "Pakistan Today — Sunday's main final, reported 21 December", url: "https://www.pakistantoday.com.pk/2026/12/21/fgdin-thrash-diamond-paints-12-2-to-lift-lahore-open-polo-title" }, { name: "Minute Mirror — 20 December final report", url: "https://minutemirror.com.pk/fg-din-down-diamond-paints-asean-to-lift-samsung-15th-lahore-open-polo-trophy-677014/" }] },
+    { date: "20 Dec 2026", event: "Samsung 15th Lahore Open (subsidiary final / third place)", region: "Pakistan · Lahore", winner: "SQ/FG Din", score: "6–3", runnerUp: "Diamond Paints/Sheikhoo Steel",
+      sources: [{ name: "Pakistan Today — Sunday's subsidiary final", url: "https://www.pakistantoday.com.pk/2026/12/21/fgdin-thrash-diamond-paints-12-2-to-lift-lahore-open-polo-title" }] },
+    { date: "19 Dec 2026", event: "Sultan bin Zayed Polo Cup (final)", region: "UAE · Ghantoot", winner: "Noon", score: "5.5–5", runnerUp: "Bin Drai",
+      sources: [{ name: "Emirates 7 — previous evening's final, reported 20 December", url: "https://www.emirates7.com/article/149281" }] },
+    { date: "18 Dec 2026", event: "Samsung 15th Lahore Open (semifinal)", region: "Pakistan · Lahore", winner: "FG/Din", score: "6–4", runnerUp: "SQ/FG Din",
+      sources: [{ name: "The Nation — Friday semifinals, reported 19 December", url: "https://www.nation.com.pk/19-Dec-2026/fg-din-dp-asean-reach-samsung-15th-lahore-open-polo-final" }] },
+    { date: "18 Dec 2026", event: "Samsung 15th Lahore Open (semifinal)", region: "Pakistan · Lahore", winner: "Diamond Paints/ASEAN", score: "6–5", runnerUp: "Diamond Paints/Sheikhoo Steel",
+      sources: [{ name: "The Nation — Friday semifinals, reported 19 December", url: "https://www.nation.com.pk/19-Dec-2026/fg-din-dp-asean-reach-samsung-15th-lahore-open-polo-final" }] },
+    { date: "14 Dec 2026", event: "Copa Potrillos (Gold Cup final)", region: "Argentina · Pilar", winner: "Ellerstina", score: "7–6", runnerUp: "El Overo",
+      sources: [{ name: "Pololine — Gold Cup final, reported 18 December", url: "https://www.pololine.com/news/ellerstina-won-the-copa-potrillos/" }] },
+    { date: "14 Dec 2026", event: "Copa Potrillos (Silver Cup final)", region: "Argentina · Pilar", winner: "Doña Pacha King's Game", score: "2–1", runnerUp: "Cría Jas",
+      sources: [{ name: "Pololine — Silver Cup final, reported 18 December", url: "https://www.pololine.com/news/ellerstina-won-the-copa-potrillos/" }] },
+    { date: "Reported 6 Dec 2026; match date unspecified", event: "Ladies International Polo Tournament (final)", region: "Nigeria · Lagos", winner: "Accra Polo Club", score: "6–4", runnerUp: "Nairobi Polo Club",
+      sources: [{ name: "Lagos Polo Club — 6 December bulletin, match date unspecified", url: "https://lagospolong.com/blog/accra-polo-club-wins-the-ladies-international-polo-tournament" }] },
     { date: "Reported 18 Dec 2026", event: "Maharaja of Jodhpur Cup (semifinal)", region: "India · Jodhpur", winner: "Jodhpur", score: "9.5–8", runnerUp: "Caracil-Chandna",
       sources: [{ name: "First India News — semifinal results", url: "https://firstindianews.com/breaking-news/jodhpur-polo-sijana-2026-mem-maharaja-opha-jodhapura-kapa-ke-phainala-ki-timem-taya-1797609377" }] },
     { date: "Reported 18 Dec 2026", event: "Maharaja of Jodhpur Cup (semifinal)", region: "India · Jodhpur", winner: "V Polo", score: "9.5–5", runnerUp: "RPC-Cavalry",
@@ -1517,13 +1587,8 @@ window.POLO_DATA = {
 
   /* ---------------- FORWARD CALENDAR ---------------- */
   calendar: [
-    { when: "8–20 Dec",         title: "Samsung 15th Lahore Open Polo Championship", detail: "Advertised through 20 Dec. League play confirmed through 16 Dec; semifinal results and final pairing not verified at publication.", where: "Lahore Polo Club, Pakistan" },
-    { when: "19 Dec",           title: "AHPC Festive League final", detail: "Al Habtoor vs. Khorshid; Bhansali vs. Dubai Wolves for the consolation cup. Pairings reported by Emarat Al Youm on 18 Dec.", where: "Al Habtoor, Dubai, UAE" },
-    { when: "19 Dec",           title: "Sultan bin Zayed Polo Cup final", detail: "Bin Drai vs. Noon, announced by Ghantoot and reported by Emarat Al Youm.", where: "Ghantoot Racing & Polo Club, UAE" },
-    { when: "19 Dec",           title: "Maharaja of Jodhpur Cup final", detail: "Jodhpur vs. V Polo, per First India News' 18 Dec semifinal report.", where: "Jodhpur, Rajasthan, India" },
-    { when: "19–20 Dec",        title: "Yaloak Christmas Polo", detail: "VPA lists subzero, 0-2 and 4-goal grades.", where: "Yaloak, Victoria, Australia" },
-    { when: "19–20 Dec",        title: "Junior Arena Tournament", detail: "HPA lists divisions for ages 8-12 (0 or below) and ages 13-15 (1 or below).", where: "Royal County of Berkshire Polo Club, Windsor, England" },
     { when: "27 Dec",            title: "Wellington season opens",        detail: "National Polo Center's 2026-27 season runs through to 2 May 2027.",                                 where: "Wellington, Florida" },
+    { when: "1 Jan 2027",       title: "Accra President's Cup", detail: "Accra Polo Club's 2026-27 calendar advertises dawn play followed by a celebratory brunch.", where: "Accra Polo Club, Ghana" },
     { when: "3 Jan 2027",       title: "USPA Heritage Cup", detail: "Port Mayaca's official winter calendar lists a 16-goal event and final on 3 Jan; earlier December play was not verified.", where: "Port Mayaca, Florida" },
     { when: "9–10 Jan 2027",    title: "Yarra Valley 75th Anniversary Tournament", detail: "Club anniversary tournament announced by VPA at Vallex Polo Field.", where: "Coldstream, Victoria, Australia" },
     { when: "22–24 Jan 2027",    title: "42nd Snow Polo World Cup",       detail: "Six teams announced by Polo Times on 11 Dec: Azerbaijan Land of Fire, Flexjet, Investec, MACKAGE, Perrier-Jouët and St. Moritz Top of the World. Official site confirms dates; practice advertised for 21 Jan.", where: "St. Moritz, Switzerland" },
