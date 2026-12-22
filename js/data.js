@@ -7,11 +7,11 @@
 window.POLO_DATA = {
 
   meta: {
-    updated: "21 December 2026",
-    edition: "No. 28",
+    updated: "22 December 2026",
+    edition: "No. 29",
     stats: [
       { n: "3",   l: "2026 Crown legs won by La Natividad La Dolfina" },
-      { n: "161", l: "Results in the 2026 ledger — not all finals" },
+      { n: "167", l: "Results in the 2026 ledger — not all finals" },
       { n: "40",  l: "Goals — highest-rated team on earth" },
       { n: "Feb 2027", l: "FIP World Cup — Uruguay, confirmed" },
       { n: "7",   l: "Regions tracked" }
@@ -80,18 +80,53 @@ window.POLO_DATA = {
   stories: [
     {
       region: "usa", regionLabel: "Coverage desk", kind: "Access gaps", kindClass: "hot",
-      date: "21 Dec 2026",
-      title: "Lahore and Gulf titles settled; Argentine club cups enter the ledger",
+      date: "22 Dec 2026",
+      title: "Chile, Aspen and Jodhpur finals enter the ledger",
       body:
-        "The 18-21 December review confirms FG/Din's Lahore Open title, Khorshid's Festive League win in Dubai and Noon's Sultan bin Zayed Cup at Ghantoot. Finca La Rosina won the Cría Cache & CCC Polo Invitational; Ellerstina took the Potrillos Gold Cup. A Lagos club report also resolves an earlier women's final. USPA arena reports remain access-blocked; Jodhpur's final, Windsor, Yaloak, Accra Open and older club outcomes remain gaps. This is a sourced partial update, not a claim that every region's results are complete.",
+        "La Baguala Ranchillo won the Chilean Open, Piaget took Aspen's St. Regis Cup and V Polo's win resolves the Jodhpur final gap. Argentina's Camilo Castagnola received the Olimpia de Plata for polo. Brookshire's USPA arena results remain access-blocked; Windsor, Yaloak, Accra Open and older club outcomes remain unverified.",
       sources: [
-        { name: "Pakistan Today — Lahore finals", url: "https://www.pakistantoday.com.pk/2026/12/21/fgdin-thrash-diamond-paints-12-2-to-lift-lahore-open-polo-title" },
-        { name: "Emarat Al Youm — Khorshid title", url: "https://www.emaratalyoum.com/sports/local/N7Z4PNJKJBLLDNEUVN5HIZ2VVQ/" },
-        { name: "Emirates 7 — Noon title", url: "https://www.emirates7.com/article/149281" },
-        { name: "Pololine — Finca La Rosina title", url: "https://www.pololine.com/news/finca-la-rosina-ganador-del-cria-cache-ccc-polo-invitational/" },
-        { name: "Pololine — Potrillos finals", url: "https://www.pololine.com/news/ellerstina-won-the-copa-potrillos/" },
-        { name: "Lagos Polo Club — women's final", url: "https://lagospolong.com/blog/accra-polo-club-wins-the-ladies-international-polo-tournament" }
+        { name: "PoloHUB — Chilean Open final", url: "https://polohub.net/es/noticias/la-baguala-ranchillo-se-consagro-campeon-del-abierto-de-polo-de-chile" },
+        { name: "The Aspen Times — St. Regis Cup final", url: "https://www.aspentimes.com/news/photos-aspen-world-snow-polo-championship-moves-to-buttermilk/" },
+        { name: "First India News — Jodhpur final", url: "https://firstindianews.com/breaking-news/jodhpur-27vem-jodhapura-polo-sijana-mem-ecaeca-maharaja-opha-jodhapura-kapa-ka-phainala-1797691452" },
+        { name: "PoloHUB — Castagnola's Olimpia award", url: "https://polohub.net/es/noticias/jeta-castagnola-gano-el-olimpia-de-plata-2026-en-polo" }
       ]
+    },
+    {
+      region: "arg", regionLabel: "Chile", kind: "Results", kindClass: "result",
+      date: "19–20 Dec 2026; subsidiary reported 17 Dec",
+      title: "La Baguala Ranchillo win the Chilean Open 13-12",
+      body:
+        "Victorino Ruiz Jorba scored on the last play to beat Pedernales in the main final at Club de Polo y Equitación San Cristóbal. In separate finals, Standing Rock came from 8-5 down to beat Andes by APEX 10-8 in the 12-goal division, and Los Castaños beat Almahue por Banana Republic 9-8 for the subsidiary cup.",
+      sources: [
+        { name: "PoloHUB — main final score and deciding goal", url: "https://polohub.net/es/noticias/la-baguala-ranchillo-se-consagro-campeon-del-abierto-de-polo-de-chile" },
+        { name: "PoloHUB — main and Serie A finals programme", url: "https://polohub.net/es/noticias/todo-listo-para-la-gran-definicion-del-abierto-de-chile-2026" },
+        { name: "PoloHUB — Standing Rock's 12-goal final", url: "https://polohub.net/es/noticias/standing-rock-claims-the-12-goal-title-in-chile" },
+        { name: "PoloHUB — Los Castaños' subsidiary final", url: "https://polohub.net/es/noticias/los-castanos-cerro-una-temporada-de-pelicula-con-la-copa-subsidiaria" }
+      ]
+    },
+    {
+      region: "arg", regionLabel: "Argentina", kind: "Awards", kindClass: "",
+      date: "21 Dec 2026",
+      title: "Camilo Castagnola wins the 2026 Olimpia de Plata for polo",
+      body:
+        "Argentina's sports journalists' association presented Castagnola with the discipline's silver award in Buenos Aires. His La Natividad La Dolfina teammates Poroto Cambiaso and Bartolomé Castagnola Jr. were the other polo nominees.",
+      sources: [{ name: "PoloHUB — award and nominees", url: "https://polohub.net/es/noticias/jeta-castagnola-gano-el-olimpia-de-plata-2026-en-polo" }]
+    },
+    {
+      region: "arg", regionLabel: "Argentina", kind: "Lineups", kindClass: "",
+      date: "Reported 21 Dec 2026",
+      title: "Prensa Polo reports eight lineups for the 2027 Argentine Triple Crown",
+      body:
+        "The reigning champions La Natividad La Dolfina are set to retain their 40-goal foursome. La Hache keeps its lineup and rises to 37 goals under the new handicaps; La Fija is listed as a new 32-goal entry. The outlet says official team names will be confirmed later. These are next-season lineups, not new results for the 2026 tracker.",
+      sources: [{ name: "Prensa Polo — reported 2027 lineups", url: "https://prensapolo.com/2026/12/21/triple-corona-2027-equipos/" }]
+    },
+    {
+      region: "usa", regionLabel: "USA · Aspen", kind: "Results", kindClass: "result",
+      date: "18 Dec; reported 19 Dec 2026",
+      title: "Piaget beat Benetti 14-11 for Aspen's St. Regis Cup",
+      body:
+        "Jason Crowder, Alejandro Novillo Astrada and Ken Mayer won the championship final at Buttermilk Ski Area after drought forced a move from Rio Grande Park. The Aspen Times also records Aspen Valley Polo Club beating St. Regis in the separate High Alpine Cup, without giving a score.",
+      sources: [{ name: "The Aspen Times — final score and photo report", url: "https://www.aspentimes.com/news/photos-aspen-world-snow-polo-championship-moves-to-buttermilk/" }]
     },
     {
       region: "arg", regionLabel: "Argentina", kind: "Result", kindClass: "result",
@@ -864,9 +899,10 @@ window.POLO_DATA = {
       date: "19 Dec; reported 20 Dec 2026",
       title: "Noon edge Bin Drai 5.5-5 to win the Sultan bin Zayed Cup",
       body:
-        "Emirates 7's 20 December report records Noon's 5.5-5 victory over Bin Drai the previous evening at Ghantoot Racing & Polo Club. Six teams contested the 8-goal tournament. The completed final leaves the upcoming calendar and is distinct from Khorshid's Festive League title in Dubai.",
+        "Emirates 7 and Gulf Today report Noon's 5.5-5 victory over Bin Drai on 19 December at Ghantoot Racing & Polo Club. Six teams contested the 8-goal tournament. Gulf Today names Bautista Alberdi Best Professional Player and Rashid Alabbar Best Amateur Player. This is distinct from Khorshid's Festive League title in Dubai.",
       sources: [
         { name: "Emirates 7 — 20 December final report", url: "https://www.emirates7.com/article/149281" },
+        { name: "Gulf Today — final and player awards", url: "https://www.gulftoday.ae/sport/2026/12/21/noon-crowned-champions-of-sultan-bin-zayed-polo-cup" },
         { name: "Emarat Al Youm — earlier Ghantoot final announcement", url: "https://www.emaratalyoum.com/sports/local/2MD46SZ4IZHWJLIVZRMPDDV3AM/" }
       ]
     },
@@ -905,13 +941,14 @@ window.POLO_DATA = {
       ]
     },
     {
-      region: "asia", regionLabel: "India · Rajasthan", kind: "Results / final gap", kindClass: "result",
-      date: "Last fixture report 19 Dec; checked 21 Dec 2026",
-      title: "Maharaja of Jodhpur Cup final date elapsed; title unverified",
+      region: "asia", regionLabel: "India · Rajasthan", kind: "Result", kindClass: "result",
+      date: "19 Dec 2026",
+      title: "V Polo beat Jodhpur 8-6 for the Maharaja of Jodhpur Cup",
       body:
-        "First India News' 19 December morning bulletin still advertises Jodhpur vs. V Polo for that day's title match; no final outcome was independently verified in this review. Its earlier report records Jodhpur 9.5-8 Caracil-Chandna and V Polo 9.5-5 RPC-Cavalry in the semifinals. Those results remain in the ledger, but the elapsed final is no longer an upcoming fixture.",
+        "First India News and Kotputli News report V Polo's two-goal win at the Maharaja Gajsingh Sports Foundation ground. First India credits Santiago Marambio with five goals for V Polo. The final joins the two semifinal results already in the ledger.",
       sources: [
-        { name: "First India News — 19 December final-day preview, not a result", url: "https://firstindianews.com/breaking-news/jodhpur-polo-sijana-2026-1797643199" },
+        { name: "First India News — 19 December final report", url: "https://firstindianews.com/breaking-news/jodhpur-27vem-jodhapura-polo-sijana-mem-ecaeca-maharaja-opha-jodhapura-kapa-ka-phainala-1797691452" },
+        { name: "Kotputli News — final score corroboration", url: "https://www.kotputlinews.in/news/indian-air-force-displays-ultimate-aerial-might-at-jodhpur-polo-season-2026" },
         { name: "First India News — semifinal results", url: "https://firstindianews.com/breaking-news/jodhpur-polo-sijana-2026-mem-maharaja-opha-jodhapura-kapa-ke-phainala-ki-timem-taya-1797609377" }
       ]
     },
@@ -1240,6 +1277,18 @@ window.POLO_DATA = {
 
   /* ---------------- RESULTS LEDGER ---------------- */
   results: [
+    { date: "20 Dec 2026", event: "Chilean Open (main final)", region: "Chile · San Cristóbal", winner: "La Baguala Ranchillo", score: "13–12", runnerUp: "Pedernales",
+      sources: [{ name: "PoloHUB — main final score", url: "https://polohub.net/es/noticias/la-baguala-ranchillo-se-consagro-campeon-del-abierto-de-polo-de-chile" }, { name: "PoloHUB — final date and pairing", url: "https://polohub.net/es/noticias/todo-listo-para-la-gran-definicion-del-abierto-de-chile-2026" }] },
+    { date: "19 Dec 2026", event: "Maharaja of Jodhpur Cup (final)", region: "India · Jodhpur", winner: "V Polo", score: "8–6", runnerUp: "Jodhpur",
+      sources: [{ name: "First India News — 19 December final", url: "https://firstindianews.com/breaking-news/jodhpur-27vem-jodhapura-polo-sijana-mem-ecaeca-maharaja-opha-jodhapura-kapa-ka-phainala-1797691452" }, { name: "Kotputli News — final score corroboration", url: "https://www.kotputlinews.in/news/indian-air-force-displays-ultimate-aerial-might-at-jodhpur-polo-season-2026" }] },
+    { date: "19 Dec 2026", event: "Chilean Open (12-goal Serie A final)", region: "Chile · San Cristóbal", winner: "Standing Rock", score: "10–8", runnerUp: "Andes by APEX",
+      sources: [{ name: "PoloHUB — 12-goal final score", url: "https://polohub.net/es/noticias/standing-rock-claims-the-12-goal-title-in-chile" }, { name: "PoloHUB — Serie A final date", url: "https://polohub.net/es/noticias/todo-listo-para-la-gran-definicion-del-abierto-de-chile-2026" }] },
+    { date: "18 Dec 2026", event: "Aspen World Snow Polo (St. Regis Cup final)", region: "USA · Aspen", winner: "Piaget", score: "14–11", runnerUp: "Benetti",
+      sources: [{ name: "The Aspen Times — championship final", url: "https://www.aspentimes.com/news/photos-aspen-world-snow-polo-championship-moves-to-buttermilk/" }] },
+    { date: "18 Dec 2026", event: "Aspen World Snow Polo (High Alpine Cup; score unreported)", region: "USA · Aspen", winner: "Aspen Valley Polo Club", score: "—", runnerUp: "St. Regis",
+      sources: [{ name: "The Aspen Times — High Alpine Cup photo captions", url: "https://www.aspentimes.com/news/photos-aspen-world-snow-polo-championship-moves-to-buttermilk/" }] },
+    { date: "Reported 17 Dec 2026; match date unspecified", event: "Chilean Open (subsidiary final)", region: "Chile · San Cristóbal", winner: "Los Castaños", score: "9–8", runnerUp: "Almahue por Banana Republic",
+      sources: [{ name: "PoloHUB — subsidiary final score", url: "https://polohub.net/es/noticias/los-castanos-cerro-una-temporada-de-pelicula-con-la-copa-subsidiaria" }] },
     { date: "Reported 21 Dec 2026; event 16–19 Dec", event: "Cría Cache & CCC Polo Invitational (main title; score unreported)", region: "Argentina · Capitán Sarmiento", winner: "Finca La Rosina", score: "—", runnerUp: "La Hache",
       sources: [{ name: "Pololine — main title and runner-up, no score", url: "https://www.pololine.com/news/finca-la-rosina-ganador-del-cria-cache-ccc-polo-invitational/" }] },
     { date: "Reported 21 Dec 2026; event 16–19 Dec", event: "Cría Cache & CCC Invitational (Lusqtoff Cup; score unreported)", region: "Argentina · Capitán Sarmiento", winner: "La Campana–La Victoria", score: "—", runnerUp: "Haras Solís",
