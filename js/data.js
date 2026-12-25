@@ -7,11 +7,11 @@
 window.POLO_DATA = {
 
   meta: {
-    updated: "22 December 2026",
-    edition: "No. 29",
+    updated: "25 December 2026",
+    edition: "No. 30",
     stats: [
       { n: "3",   l: "2026 Crown legs won by La Natividad La Dolfina" },
-      { n: "167", l: "Results in the 2026 ledger — not all finals" },
+      { n: "194", l: "Results in the 2026 ledger — not all finals" },
       { n: "40",  l: "Goals — highest-rated team on earth" },
       { n: "Feb 2027", l: "FIP World Cup — Uruguay, confirmed" },
       { n: "7",   l: "Regions tracked" }
@@ -79,11 +79,75 @@ window.POLO_DATA = {
   /* ---------------- THE WIRE ---------------- */
   stories: [
     {
+      region: "asia", regionLabel: "Pakistan · Lahore", kind: "Results", kindClass: "result",
+      date: "22–24 Dec 2026",
+      title: "Master Paints and FG/Din post two wins each in the Allama Iqbal Cup",
+      body:
+        "At Jinnah Polo Fields, Master Paints edged Din/FG 6-5 on Tuesday, then beat Army 10-4.5 on Thursday behind nine goals from Mekayial Sami. FG/Din beat Army 7-2 and Diamond Paints 6-4. Diamond Paints opened with a 7-3 win over Marinella’s CN, and Diamond/Sheikhoo beat Din/FG 7-6 on Thursday. Din/FG and FG/Din are separate entries in the reports; these were not finals.",
+      sources: [
+        { name: "The Nation — opening-day results", url: "https://www.nation.com.pk/23-Dec-2026/mp-fg-din-dp-shine-alama-iqbal-polo-cup" },
+        { name: "Pakistan Today — Thursday triple-header", url: "https://www.pakistantoday.com.pk/2026/12/25/master-paints-diamondsheikhoo-and-fgdin-strike-winning-blows-in-allama-iqbal-polo-cup" }
+      ]
+    },
+    {
+      region: "asia", regionLabel: "Pakistan · Lahore", kind: "Results", kindClass: "result",
+      date: "23–25 Dec 2026 reports",
+      title: "Technimen Agha and Aeon & Trisl qualify for the Cavalier Cup final",
+      body:
+        "In a separate Lahore tournament, Technimen Agha reached the main final after winning both opening fixtures; Aeon & Trisl qualified on Friday with two 3.5-3 wins. Lotto Carpets Singapore and Super Asia reached the subsidiary final from their respective two-chukker groups. The reports establish qualification, not either final result or a confirmed final date.",
+      sources: [
+        { name: "The Nation — opening matches", url: "https://www.nation.com.pk/23-Dec-2026/total-nutrition-technimen-agha-excel-cavalier-polo-cup" },
+        { name: "Pakistan Today — Thursday qualifiers", url: "https://www.pakistantoday.com.pk/2026/12/25/lotto-carpets-singapore-sweep-into-subsidiary-final-of-cavalier-developers-polo-cup" },
+        { name: "24NewsHD — Friday qualifiers", url: "https://www.24newshd.tv/25-Dec-2026/aeon-trisl-super-asia-shine-cavalier-polo-cup-semifinals" }
+      ]
+    },
+    {
+      region: "asia", regionLabel: "India · Jodhpur", kind: "Results / fixtures", kindClass: "result",
+      date: "20–25 Dec 2026 reports",
+      title: "Bhutani Infra Achievers reach the Rajputana & Central India Cup final",
+      body:
+        "Bhutani beat Jodhpur 8-4.5 in the 24 December semifinal, also billed as the Hermes Cup exhibition. V Polo beat Jaipur 9.5-5 the day before in the Army Commander’s Cup exhibition, which ETV Bharat also listed on the tournament programme. The 25 December Jaipur–Carlisles semifinal was reported as a fixture, not a result. The organizer lists the 8-goal tournament through 26 December, the Golden Jubilee Cup for 27–31 December, and the International Ladies Polo Cup for 29 December.",
+      sources: [
+        { name: "Patrika — opening result", url: "https://www.patrika.com/jodhpur-news/jodhpur-bhutani-infra-achievers-defeat-navy-academy-prt-21265474" },
+        { name: "ETV Bharat — Tuesday results and Wednesday fixture", url: "https://www.etvbharat.com/hi/state/jodhpur-polo-2026-victory-for-jaipur-against-jodhpur-carisil-polo-beats-navy-central-academy-rjs26122206735" },
+        { name: "First India News — Army Commander’s Cup", url: "https://firstindianews.com/breaking-news/jodhpur-27vem-jodhapura-polo-sijana-2026-ke-tahata-aja-khela-gaya-armi-kamandarsa-kapa-ka-pradarsana-maica-1798035115" },
+        { name: "Patrika — first semifinal and second semifinal preview", url: "https://www.patrika.com/jodhpur-news/jodhpur-bhutan-team-big-win-five-goals-prt-21305343" },
+        { name: "Jodhpur Polo — official season programme", url: "https://www.jodhpurpolo.com/jodhpur-polo-season" }
+      ]
+    },
+    {
+      region: "arg", regionLabel: "Uruguay · Punta del Este", kind: "Tournament", kindClass: "",
+      date: "17–23 Dec 2026",
+      title: "Stirling Polo’s Christmas Cup opens the Punta del Este season",
+      body:
+        "PoloHUB lists 16 teams across low- and medium-handicap divisions in the 17–23 December tournament. Its report does not name a winner in either division; no final score is verified.",
+      sources: [{ name: "PoloHUB — dates and division entries", url: "https://polohub.net/en/news/la-christmas-cup-reunio-a-16-equipos-para-abrir-la-temporada-de-polo" }]
+    },
+    {
+      region: "europe", regionLabel: "Germany · Sylt", kind: "Archive result", kindClass: "result",
+      date: "2 Aug 2026; republished 23 Dec",
+      title: "Sylt archive: Clé de Peau Beauté beat Berenberg 7-6",
+      body:
+        "POLO+10’s December feature reports the August German Polo Masters final at Keitum-Siidik, not a December fixture. König Sylt took third 6-4.5 over Different Fashion Sylt & Blackforest Polo, and Burckhardt’s Glide won the fifth-place playoff 8-3 over PONY Club Kampen.",
+      sources: [{ name: "POLO+10 — August match report", url: "https://poloplus10.com/newcomer-team-cle-de-peau-beaute-wins-the-28th-berenberg-german-polo-masters/" }]
+    },
+    {
+      region: "usa", regionLabel: "USA · Florida", kind: "Fixtures", kindClass: "",
+      date: "Reported 22 Dec 2026",
+      title: "Wellington’s published schedule distinguishes the opener from the Heritage Cup final",
+      body:
+        "The USPA and National Polo Center schedule republished by Hurlingham Polo lists the opening day on 27 December and the Heritage Cup final on 3 January. Pololine’s December preview starts its calendar on 3 January; it does not report a cancellation or date change for 27 December. The 22-goal Gauntlet is listed from 27 January to the U.S. Open final on 18 April.",
+      sources: [
+        { name: "Hurlingham Polo — USPA/NPC season announcement", url: "https://hurlinghampolo.com/new-season-new-chapter-national-polo-center-wellington-announces-2027-winter-season-schedule/" },
+        { name: "Pololine — December season preview", url: "https://www.pololine.com/news/palm-beach-is-getting-ready-for-the-2027-season/" }
+      ]
+    },
+    {
       region: "usa", regionLabel: "Coverage desk", kind: "Access gaps", kindClass: "hot",
       date: "22 Dec 2026",
       title: "Chile, Aspen and Jodhpur finals enter the ledger",
       body:
-        "La Baguala Ranchillo won the Chilean Open, Piaget took Aspen's St. Regis Cup and V Polo's win resolves the Jodhpur final gap. Argentina's Camilo Castagnola received the Olimpia de Plata for polo. Brookshire's USPA arena results remain access-blocked; Windsor, Yaloak, Accra Open and older club outcomes remain unverified.",
+        "La Baguala Ranchillo won the Chilean Open, Piaget won the Aspen championship final and V Polo won the Maharaja of Jodhpur Cup. Argentina's Camilo Castagnola received the Olimpia de Plata for polo. Aspen's trophy naming is disputed; Brookshire's USPA arena results remain access-blocked, and Windsor, Yaloak and Accra Open scores remain unverified.",
       sources: [
         { name: "PoloHUB — Chilean Open final", url: "https://polohub.net/es/noticias/la-baguala-ranchillo-se-consagro-campeon-del-abierto-de-polo-de-chile" },
         { name: "The Aspen Times — St. Regis Cup final", url: "https://www.aspentimes.com/news/photos-aspen-world-snow-polo-championship-moves-to-buttermilk/" },
@@ -123,10 +187,13 @@ window.POLO_DATA = {
     {
       region: "usa", regionLabel: "USA · Aspen", kind: "Results", kindClass: "result",
       date: "18 Dec; reported 19 Dec 2026",
-      title: "Piaget beat Benetti 14-11 for Aspen's St. Regis Cup",
+      title: "Piaget beat Benetti 14-11 in Aspen; reports differ on trophy name",
       body:
-        "Jason Crowder, Alejandro Novillo Astrada and Ken Mayer won the championship final at Buttermilk Ski Area after drought forced a move from Rio Grande Park. The Aspen Times also records Aspen Valley Polo Club beating St. Regis in the separate High Alpine Cup, without giving a score.",
-      sources: [{ name: "The Aspen Times — final score and photo report", url: "https://www.aspentimes.com/news/photos-aspen-world-snow-polo-championship-moves-to-buttermilk/" }]
+        "Jason Crowder, Alejandro Novillo Astrada and Ken Mayer won the championship final at Buttermilk Ski Area after drought forced a move from Rio Grande Park. The Aspen Times also records Aspen Valley Polo Club beating St. Regis in the separate High Alpine Cup, without giving a score. Trophy naming conflicts: PoloHUB's 17 December report says Grant Ganzi's Benetti 'took home the St. Regis Cup' by beating Nacho Figueras' St. Regis in Thursday's opening match (no score given), whereas The Aspen Times applies the St. Regis Cup name to Friday's Piaget-Benetti final. Both results are listed; which game carried that trophy is unresolved.",
+      sources: [
+        { name: "The Aspen Times — final score and photo report", url: "https://www.aspentimes.com/news/photos-aspen-world-snow-polo-championship-moves-to-buttermilk/" },
+        { name: "PoloHUB — Benetti's opening-match win, 17 December", url: "https://polohub.net/es/noticias/benetti-claims-the-st-regis-cup-after-an-action-packed-showdown" }
+      ]
     },
     {
       region: "arg", regionLabel: "Argentina", kind: "Result", kindClass: "result",
@@ -1070,11 +1137,12 @@ window.POLO_DATA = {
     },
     {
       region: "africa", regionLabel: "Ghana", kind: "Result gap / fixture", kindClass: "",
-      date: "Checked 21 Dec 2026",
-      title: "Accra Open dates passed; club lists New Year's Day President's Cup",
+      date: "Final 20 Dec; checked 25 Dec 2026",
+      title: "Accra Open final streamed 20 Dec; winner unverified",
       body:
-        "Accra Polo Club's 2026-27 calendar lists the Accra Open for 15-20 December, but its detailed event page still shows December 2025 fixtures, not a 2026 result. No winner or score is inferred from that stale detail page. The club lists its next President's Cup for 1 January 2027, with dawn play followed by brunch.",
+        "Accra Polo Club's 2026-27 calendar lists the Accra Open for 15-20 December, and a livestream identified as the 2026 final began on 20 December at the club. The club's detail page still shows December 2025 fixtures. The 2026 finalists, winner and score are not verified here. The club lists its next President's Cup for 1 January 2027, with dawn play followed by brunch.",
       sources: [
+        { name: "The Titan (YouTube) — 20 December final live stream", url: "https://www.youtube.com/live/Vwlr7pP8Vfk" },
         { name: "Accra Polo Club — 2026-27 dates and President's Cup", url: "https://accrapoloclub.com/tournaments/" },
         { name: "Accra Open — detail page retains 2025 fixtures", url: "https://accrapoloclub.com/tournaments/accra-open/" }
       ]
@@ -1277,16 +1345,64 @@ window.POLO_DATA = {
 
   /* ---------------- RESULTS LEDGER ---------------- */
   results: [
+    { date: "25 Dec 2026", event: "Cavalier Developers Polo Cup (main-final qualifier)", region: "Pakistan · Lahore", winner: "Aeon & Trisl", score: "3.5–3", runnerUp: "Pebble Breaker",
+      sources: [{ name: "24NewsHD — Friday qualifiers", url: "https://www.24newshd.tv/25-Dec-2026/aeon-trisl-super-asia-shine-cavalier-polo-cup-semifinals" }] },
+    { date: "25 Dec 2026", event: "Cavalier Developers Polo Cup (main-final qualifier)", region: "Pakistan · Lahore", winner: "Aeon & Trisl", score: "3.5–3", runnerUp: "AOS/Rijas/Guard Group",
+      sources: [{ name: "24NewsHD — Friday qualifiers", url: "https://www.24newshd.tv/25-Dec-2026/aeon-trisl-super-asia-shine-cavalier-polo-cup-semifinals" }] },
+    { date: "25 Dec 2026", event: "Cavalier Developers Polo Cup (main-final qualifier)", region: "Pakistan · Lahore", winner: "AOS/Rijas/Guard Group", score: "3–2", runnerUp: "Pebble Breaker",
+      sources: [{ name: "24NewsHD — Friday qualifiers", url: "https://www.24newshd.tv/25-Dec-2026/aeon-trisl-super-asia-shine-cavalier-polo-cup-semifinals" }] },
+    { date: "25 Dec 2026", event: "Cavalier Developers Polo Cup (subsidiary-final qualifier)", region: "Pakistan · Lahore", winner: "Super Asia", score: "6–1", runnerUp: "Guard Group",
+      sources: [{ name: "24NewsHD — Friday qualifiers", url: "https://www.24newshd.tv/25-Dec-2026/aeon-trisl-super-asia-shine-cavalier-polo-cup-semifinals" }] },
+    { date: "25 Dec 2026", event: "Cavalier Developers Polo Cup (subsidiary-final qualifier)", region: "Pakistan · Lahore", winner: "Super Asia", score: "5–2", runnerUp: "Platinum Homes",
+      sources: [{ name: "24NewsHD — Friday qualifiers", url: "https://www.24newshd.tv/25-Dec-2026/aeon-trisl-super-asia-shine-cavalier-polo-cup-semifinals" }] },
+    { date: "24 Dec 2026", event: "Allama Iqbal Polo Cup", region: "Pakistan · Lahore", winner: "Master Paints", score: "10–4.5", runnerUp: "Army",
+      sources: [{ name: "Pakistan Today — Thursday triple-header", url: "https://www.pakistantoday.com.pk/2026/12/25/master-paints-diamondsheikhoo-and-fgdin-strike-winning-blows-in-allama-iqbal-polo-cup" }] },
+    { date: "24 Dec 2026", event: "Allama Iqbal Polo Cup", region: "Pakistan · Lahore", winner: "Diamond/Sheikhoo", score: "7–6", runnerUp: "Din/FG",
+      sources: [{ name: "Pakistan Today — Thursday triple-header", url: "https://www.pakistantoday.com.pk/2026/12/25/master-paints-diamondsheikhoo-and-fgdin-strike-winning-blows-in-allama-iqbal-polo-cup" }] },
+    { date: "24 Dec 2026", event: "Allama Iqbal Polo Cup", region: "Pakistan · Lahore", winner: "FG/Din", score: "6–4", runnerUp: "Diamond Paints",
+      sources: [{ name: "Pakistan Today — Thursday triple-header", url: "https://www.pakistantoday.com.pk/2026/12/25/master-paints-diamondsheikhoo-and-fgdin-strike-winning-blows-in-allama-iqbal-polo-cup" }] },
+    { date: "24 Dec 2026", event: "Cavalier Developers Polo Cup (subsidiary-final qualifier)", region: "Pakistan · Lahore", winner: "Zacky Farms Reapers", score: "4.5–4", runnerUp: "The Nurpur Bandobast",
+      sources: [{ name: "Pakistan Today — Thursday qualifiers", url: "https://www.pakistantoday.com.pk/2026/12/25/lotto-carpets-singapore-sweep-into-subsidiary-final-of-cavalier-developers-polo-cup" }] },
+    { date: "24 Dec 2026", event: "Cavalier Developers Polo Cup (subsidiary-final qualifier)", region: "Pakistan · Lahore", winner: "Lotto Carpets Singapore", score: "4–2.5", runnerUp: "Zacky Farms Reapers",
+      sources: [{ name: "Pakistan Today — Thursday qualifiers", url: "https://www.pakistantoday.com.pk/2026/12/25/lotto-carpets-singapore-sweep-into-subsidiary-final-of-cavalier-developers-polo-cup" }] },
+    { date: "24 Dec 2026", event: "Cavalier Developers Polo Cup (subsidiary-final qualifier)", region: "Pakistan · Lahore", winner: "Lotto Carpets Singapore", score: "3–1.5", runnerUp: "The Nurpur Bandobast",
+      sources: [{ name: "Pakistan Today — Thursday qualifiers", url: "https://www.pakistantoday.com.pk/2026/12/25/lotto-carpets-singapore-sweep-into-subsidiary-final-of-cavalier-developers-polo-cup" }] },
+    { date: "24 Dec 2026", event: "Rajputana & Central India Cup (semifinal / Hermes Cup exhibition)", region: "India · Jodhpur", winner: "Bhutani Infra Achievers", score: "8–4.5", runnerUp: "Jodhpur",
+      sources: [{ name: "Patrika — first semifinal", url: "https://www.patrika.com/jodhpur-news/jodhpur-bhutan-team-big-win-five-goals-prt-21305343" }] },
+    { date: "23 Dec 2026", event: "Rajputana & Central India Cup programme (Army Commander’s Cup exhibition)", region: "India · Jodhpur", winner: "V Polo", score: "9.5–5", runnerUp: "Jaipur",
+      sources: [{ name: "First India News — exhibition result", url: "https://firstindianews.com/breaking-news/jodhpur-27vem-jodhapura-polo-sijana-2026-ke-tahata-aja-khela-gaya-armi-kamandarsa-kapa-ka-pradarsana-maica-1798035115" }, { name: "ETV Bharat — tournament programme", url: "https://www.etvbharat.com/hi/state/jodhpur-polo-2026-victory-for-jaipur-against-jodhpur-carisil-polo-beats-navy-central-academy-rjs26122206735" }] },
+    { date: "Reported 23 Dec 2026", event: "Cavalier Developers Polo Cup (opening day)", region: "Pakistan · Lahore", winner: "Total Nutrition", score: "4–2", runnerUp: "The Nurpur Bandobast",
+      sources: [{ name: "The Nation — opening results", url: "https://www.nation.com.pk/23-Dec-2026/total-nutrition-technimen-agha-excel-cavalier-polo-cup" }] },
+    { date: "Reported 23 Dec 2026", event: "Cavalier Developers Polo Cup (opening day)", region: "Pakistan · Lahore", winner: "Technimen Agha", score: "6–5", runnerUp: "Lotto Carpets Singapore",
+      sources: [{ name: "The Nation — opening results", url: "https://www.nation.com.pk/23-Dec-2026/total-nutrition-technimen-agha-excel-cavalier-polo-cup" }] },
+    { date: "Reported 23 Dec 2026", event: "Cavalier Developers Polo Cup (opening day)", region: "Pakistan · Lahore", winner: "Technimen Agha", score: "5–3", runnerUp: "Zacky Farms Reapers",
+      sources: [{ name: "The Nation — opening results", url: "https://www.nation.com.pk/23-Dec-2026/total-nutrition-technimen-agha-excel-cavalier-polo-cup" }] },
+    { date: "Reported 23 Dec 2026", event: "Cavalier Developers Polo Cup (opening day; score unreported)", region: "Pakistan · Lahore", winner: "Lotto Carpets Singapore", score: "—", runnerUp: "Zacky Farms Reapers",
+      sources: [{ name: "The Nation — opening results and three-team group", url: "https://www.nation.com.pk/23-Dec-2026/total-nutrition-technimen-agha-excel-cavalier-polo-cup" }] },
+    { date: "22 Dec 2026", event: "Allama Iqbal Polo Cup (opening day)", region: "Pakistan · Lahore", winner: "Master Paints", score: "6–5", runnerUp: "Din/FG",
+      sources: [{ name: "The Nation — opening-day results", url: "https://www.nation.com.pk/23-Dec-2026/mp-fg-din-dp-shine-alama-iqbal-polo-cup" }] },
+    { date: "22 Dec 2026", event: "Allama Iqbal Polo Cup (opening day)", region: "Pakistan · Lahore", winner: "FG/Din", score: "7–2", runnerUp: "Army",
+      sources: [{ name: "The Nation — opening-day results", url: "https://www.nation.com.pk/23-Dec-2026/mp-fg-din-dp-shine-alama-iqbal-polo-cup" }] },
+    { date: "22 Dec 2026", event: "Allama Iqbal Polo Cup (opening day)", region: "Pakistan · Lahore", winner: "Diamond Paints", score: "7–3", runnerUp: "Marinella’s CN",
+      sources: [{ name: "The Nation — opening-day results", url: "https://www.nation.com.pk/23-Dec-2026/mp-fg-din-dp-shine-alama-iqbal-polo-cup" }] },
+    { date: "22 Dec 2026", event: "Rajputana & Central India Cup (pool match)", region: "India · Jodhpur", winner: "Caracil Polo", score: "7–6.5", runnerUp: "Navy Central Academy",
+      sources: [{ name: "ETV Bharat — Tuesday results", url: "https://www.etvbharat.com/hi/state/jodhpur-polo-2026-victory-for-jaipur-against-jodhpur-carisil-polo-beats-navy-central-academy-rjs26122206735" }] },
+    { date: "22 Dec 2026", event: "Rajputana & Central India Cup (pool match)", region: "India · Jodhpur", winner: "Jaipur", score: "6–4", runnerUp: "Jodhpur",
+      sources: [{ name: "ETV Bharat — Tuesday results", url: "https://www.etvbharat.com/hi/state/jodhpur-polo-2026-victory-for-jaipur-against-jodhpur-carisil-polo-beats-navy-central-academy-rjs26122206735" }] },
+    { date: "20 Dec 2026", event: "Rajputana & Central India Cup (opening match)", region: "India · Jodhpur", winner: "Bhutani Infra Achievers", score: "6–4.5", runnerUp: "Navy Central Academy",
+      sources: [{ name: "Patrika — opening result", url: "https://www.patrika.com/jodhpur-news/jodhpur-bhutani-infra-achievers-defeat-navy-academy-prt-21265474" }] },
     { date: "20 Dec 2026", event: "Chilean Open (main final)", region: "Chile · San Cristóbal", winner: "La Baguala Ranchillo", score: "13–12", runnerUp: "Pedernales",
       sources: [{ name: "PoloHUB — main final score", url: "https://polohub.net/es/noticias/la-baguala-ranchillo-se-consagro-campeon-del-abierto-de-polo-de-chile" }, { name: "PoloHUB — final date and pairing", url: "https://polohub.net/es/noticias/todo-listo-para-la-gran-definicion-del-abierto-de-chile-2026" }] },
     { date: "19 Dec 2026", event: "Maharaja of Jodhpur Cup (final)", region: "India · Jodhpur", winner: "V Polo", score: "8–6", runnerUp: "Jodhpur",
       sources: [{ name: "First India News — 19 December final", url: "https://firstindianews.com/breaking-news/jodhpur-27vem-jodhapura-polo-sijana-mem-ecaeca-maharaja-opha-jodhapura-kapa-ka-phainala-1797691452" }, { name: "Kotputli News — final score corroboration", url: "https://www.kotputlinews.in/news/indian-air-force-displays-ultimate-aerial-might-at-jodhpur-polo-season-2026" }] },
     { date: "19 Dec 2026", event: "Chilean Open (12-goal Serie A final)", region: "Chile · San Cristóbal", winner: "Standing Rock", score: "10–8", runnerUp: "Andes by APEX",
       sources: [{ name: "PoloHUB — 12-goal final score", url: "https://polohub.net/es/noticias/standing-rock-claims-the-12-goal-title-in-chile" }, { name: "PoloHUB — Serie A final date", url: "https://polohub.net/es/noticias/todo-listo-para-la-gran-definicion-del-abierto-de-chile-2026" }] },
-    { date: "18 Dec 2026", event: "Aspen World Snow Polo (St. Regis Cup final)", region: "USA · Aspen", winner: "Piaget", score: "14–11", runnerUp: "Benetti",
-      sources: [{ name: "The Aspen Times — championship final", url: "https://www.aspentimes.com/news/photos-aspen-world-snow-polo-championship-moves-to-buttermilk/" }] },
+    { date: "18 Dec 2026", event: "Aspen World Snow Polo (championship final; trophy naming disputed)", region: "USA · Aspen", winner: "Piaget", score: "14–11", runnerUp: "Benetti",
+      sources: [{ name: "The Aspen Times — championship final", url: "https://www.aspentimes.com/news/photos-aspen-world-snow-polo-championship-moves-to-buttermilk/" }, { name: "PoloHUB — different trophy attribution", url: "https://polohub.net/es/noticias/benetti-claims-the-st-regis-cup-after-an-action-packed-showdown" }] },
     { date: "18 Dec 2026", event: "Aspen World Snow Polo (High Alpine Cup; score unreported)", region: "USA · Aspen", winner: "Aspen Valley Polo Club", score: "—", runnerUp: "St. Regis",
       sources: [{ name: "The Aspen Times — High Alpine Cup photo captions", url: "https://www.aspentimes.com/news/photos-aspen-world-snow-polo-championship-moves-to-buttermilk/" }] },
+    { date: "17 Dec 2026", event: "Aspen World Snow Polo (opening match; score unreported)", region: "USA · Aspen", winner: "Benetti", score: "—", runnerUp: "St. Regis",
+      sources: [{ name: "PoloHUB — opening match", url: "https://polohub.net/es/noticias/benetti-claims-the-st-regis-cup-after-an-action-packed-showdown" }] },
     { date: "Reported 17 Dec 2026; match date unspecified", event: "Chilean Open (subsidiary final)", region: "Chile · San Cristóbal", winner: "Los Castaños", score: "9–8", runnerUp: "Almahue por Banana Republic",
       sources: [{ name: "PoloHUB — subsidiary final score", url: "https://polohub.net/es/noticias/los-castanos-cerro-una-temporada-de-pelicula-con-la-copa-subsidiaria" }] },
     { date: "Reported 21 Dec 2026; event 16–19 Dec", event: "Cría Cache & CCC Polo Invitational (main title; score unreported)", region: "Argentina · Capitán Sarmiento", winner: "Finca La Rosina", score: "—", runnerUp: "La Hache",
@@ -1592,6 +1708,12 @@ window.POLO_DATA = {
       sources: [{ name: "HPA", url: "https://hurlinghampolo.com/past-winners-of-the-coronation-cup/" }] },
     { date: "19 Jul 2026", event: "British Open / Cowdray Gold Cup",  region: "England",      winner: "Gaston",                  score: "9–8",   runnerUp: "Dubai",
       sources: [{ name: "Cowdray Park", url: "https://cowdraypolo.co.uk/" }] },
+    { date: "2 Aug 2026", event: "German Polo Masters (final)", region: "Germany · Sylt", winner: "Clé de Peau Beauté", score: "7–6", runnerUp: "Berenberg",
+      sources: [{ name: "POLO+10 — August match report", url: "https://poloplus10.com/newcomer-team-cle-de-peau-beaute-wins-the-28th-berenberg-german-polo-masters/" }] },
+    { date: "2 Aug 2026", event: "German Polo Masters (third place)", region: "Germany · Sylt", winner: "König Sylt", score: "6–4.5", runnerUp: "Different Fashion Sylt & Blackforest Polo",
+      sources: [{ name: "POLO+10 — August match report", url: "https://poloplus10.com/newcomer-team-cle-de-peau-beaute-wins-the-28th-berenberg-german-polo-masters/" }] },
+    { date: "2 Aug 2026", event: "German Polo Masters (fifth place)", region: "Germany · Sylt", winner: "Burckhardt’s Glide", score: "8–3", runnerUp: "PONY Club Kampen",
+      sources: [{ name: "POLO+10 — August match report", url: "https://poloplus10.com/newcomer-team-cle-de-peau-beaute-wins-the-28th-berenberg-german-polo-masters/" }] },
     { date: "20 Jun 2026", event: "Warwickshire Cup",                 region: "England",      winner: "Thai Polo",               score: "11–10", runnerUp: "Lovelocks Polo Stud",
       sources: [{ name: "Polo Times", url: "https://www.polotimes.co.uk/index.php?pg=35&story=3671" }] },
     { date: "14 Jun 2026", event: "Cartier Queen's Cup",              region: "England",      winner: "Balanz Capital",          score: "17–7",  runnerUp: "Aureus",
@@ -1636,7 +1758,10 @@ window.POLO_DATA = {
 
   /* ---------------- FORWARD CALENDAR ---------------- */
   calendar: [
-    { when: "27 Dec",            title: "Wellington season opens",        detail: "National Polo Center's 2026-27 season runs through to 2 May 2027.",                                 where: "Wellington, Florida" },
+    { when: "Through 26 Dec 2026", title: "Rajputana & Central India Cup", detail: "Jodhpur Polo lists the 8-goal tournament through 26 Dec. Bhutani qualified on 24 Dec; the other finalist is unverified.", where: "Jodhpur, India" },
+    { when: "27 Dec",            title: "Wellington season opens",        detail: "The USPA/NPC schedule lists 27 Dec as opening day; the Heritage Cup final is 3 Jan.", where: "Wellington, Florida" },
+    { when: "27–31 Dec 2026",    title: "Maharaja of Jodhpur Golden Jubilee Cup", detail: "8-goal tournament listed by Jodhpur Polo on its official season programme.", where: "Jodhpur, India" },
+    { when: "29 Dec 2026",       title: "Jodhpur International Ladies Polo Cup", detail: "One-day exhibition listed on the official season programme.", where: "Jodhpur, India" },
     { when: "1 Jan 2027",       title: "Accra President's Cup", detail: "Accra Polo Club's 2026-27 calendar advertises dawn play followed by a celebratory brunch.", where: "Accra Polo Club, Ghana" },
     { when: "3 Jan 2027",       title: "USPA Heritage Cup", detail: "Port Mayaca's official winter calendar lists a 16-goal event and final on 3 Jan; earlier December play was not verified.", where: "Port Mayaca, Florida" },
     { when: "9–10 Jan 2027",    title: "Yarra Valley 75th Anniversary Tournament", detail: "Club anniversary tournament announced by VPA at Vallex Polo Field.", where: "Coldstream, Victoria, Australia" },
