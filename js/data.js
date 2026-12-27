@@ -7,11 +7,11 @@
 window.POLO_DATA = {
 
   meta: {
-    updated: "26 December 2026",
-    edition: "No. 31",
+    updated: "27 December 2026",
+    edition: "No. 32",
     stats: [
       { n: "3",   l: "2026 Crown legs won by La Natividad La Dolfina" },
-      { n: "197", l: "Results in the 2026 ledger — not all finals" },
+      { n: "204", l: "Results in the 2026 ledger — not all finals" },
       { n: "40",  l: "Goals — highest-rated team on earth" },
       { n: "Feb 2027", l: "FIP World Cup — Uruguay, confirmed" },
       { n: "7",   l: "Regions tracked" }
@@ -79,12 +79,28 @@ window.POLO_DATA = {
   /* ---------------- THE WIRE ---------------- */
   stories: [
     {
-      region: "asia", regionLabel: "India · Imphal", kind: "Results", kindClass: "result",
-      date: "24 Dec 2026",
-      title: "X-Polo Club and AR Polo Team win DGAR matches in Imphal",
+      region: "africa", regionLabel: "Nigeria · Jos", kind: "Fixtures", kindClass: "",
+      date: "26 Dec 2026 – 2 Jan 2027 (scheduled)",
+      title: "Jos Winter Polo Festival listed through 2 January",
       body:
-        "X-Polo Club beat UPC-A 9-3 at Mapal Kangjeibung to reach the men’s quarterfinals, with three goals from Kh Yaikhomba. In the women’s championship, Th Tanna scored six as AR Polo Team beat Thangmeiband Youth PC 20-1 for its third straight win. The 25 December report does not establish either tournament’s eventual champion.",
-      sources: [{ name: "The Sangai Express — men’s and women’s match report", url: "https://www.thesangaiexpress.com/Encyc/2026/12/25/by-our-staff-reporter-imphal-dec-24-x-polo-club-outclassed-upc-a-9-3-today-to-advance-to-the-quarterfinals-of-.html" }]
+        "The Jos Polo Club schedule reported by The Nation runs from Boxing Day to 2 January. Daily Trust names the General Hassan Usman Katsina Polo Ground as the venue and lists the Governor’s, NASCO and President’s cups among the trophies. These are advance reports; opening play and results were not verified as of 27 December.",
+      sources: [
+        { name: "The Nation (Nigeria) — festival dates", url: "https://thenationonlineng.net/jos-winter-polo-festival-gallops-off-dec-26/amp/" },
+        { name: "Daily Trust — venue and cup preview", url: "https://dailytrust.com/jos-winter-polo-tournament-promises-eight-days-of-thrilling-action/" }
+      ]
+    },
+    {
+      region: "asia", regionLabel: "India · Imphal", kind: "Results", kindClass: "result",
+      date: "18–24 Dec 2026",
+      title: "Imphal DGAR: three men’s quarterfinalists confirmed, AR women win three",
+      body:
+        "MPSC-A reached the men’s quarterfinals with a 6-5 extra-chukker win over ESC PC, while Luwangpokpa Den Alliance-B beat Ibudhou Marjing PC 6-3 and X-Polo Club beat UPC-A 9-3 to advance. In the women’s championship, AR Polo Team beat Ibudhou Pakhangba PC 5-1, MPSC 11-2 and Thangmeiband Youth PC 20-1. Uripok Youth PC beat MPSC 10-0 on 22 December. The latest verified matches were on 24 December; neither champion is verified.",
+      sources: [
+        { name: "The Sangai Express — 18 December matches", url: "https://www.thesangaiexpress.com/Encyc/2026/12/19/by-our-staff-reporter-imphal-dec-18-ar-polo-team-launched-their-campaign-in-the-3rd-dgar-womens-polo-champions.html" },
+        { name: "The Sangai Express — 20 December matches", url: "https://www.thesangaiexpress.com/Encyc/2026/12/20/by-our-staff-reporter-imphal-dec-20-viking-salam-struck-a-dramatic-golden-goal-in-the-fifth-chukker-to-hand-mp.html" },
+        { name: "The Sangai Express — 22 December matches", url: "https://www.thesangaiexpress.com/Encyc/2026/12/23/by-our-staff-reporter-imphal-dec-22-uripok-youth-pc-prevailed-10-0-over-mpsc-to-extend-their-winning-run-to-tw.html" },
+        { name: "The Sangai Express — 24 December matches", url: "https://www.thesangaiexpress.com/Encyc/2026/12/25/by-our-staff-reporter-imphal-dec-24-x-polo-club-outclassed-upc-a-9-3-today-to-advance-to-the-quarterfinals-of-.html" }
+      ]
     },
     {
       region: "gulf", regionLabel: "UAE · Dubai", kind: "Result gap", kindClass: "",
@@ -120,10 +136,10 @@ window.POLO_DATA = {
     },
     {
       region: "asia", regionLabel: "India · Jodhpur", kind: "Results / fixtures", kindClass: "result",
-      date: "26 Dec 2026 status check",
+      date: "27 Dec 2026 status check",
       title: "Jodhpur’s Rajputana & Central India Cup window closes; result unverified",
       body:
-        "Bhutani beat Jodhpur 8-4.5 in the 24 December semifinal, also billed as the Hermes Cup exhibition. V Polo beat Jaipur 9.5-5 the day before in the Army Commander’s Cup exhibition. The 25 December Jaipur–Carlisles semifinal was reported as a fixture, not a result. The organizer’s published window ended 26 December; the second semifinal outcome and final result are unverified. The Golden Jubilee Cup (27–31 December) and International Ladies Polo Cup (29 December) remain listed.",
+        "Bhutani beat Jodhpur 8-4.5 in the 24 December semifinal, also billed as the Hermes Cup exhibition. V Polo beat Jaipur 9.5-5 the day before in the Army Commander’s Cup exhibition. The 25 December Jaipur–Carlisles semifinal was reported as a fixture, not a result. The organizer’s published window ended 26 December; the second semifinal and final results are unverified. The programme lists the Golden Jubilee Cup for 27–31 December, the Indian Navy Admiral’s Polo Cup for 28 December, and the International Ladies Polo Cup and Abu Seir Cup for 29 December.",
       sources: [
         { name: "Patrika — opening result", url: "https://www.patrika.com/jodhpur-news/jodhpur-bhutani-infra-achievers-defeat-navy-academy-prt-21265474" },
         { name: "ETV Bharat — Tuesday results and Wednesday fixture", url: "https://www.etvbharat.com/hi/state/jodhpur-polo-2026-victory-for-jaipur-against-jodhpur-carisil-polo-beats-navy-central-academy-rjs26122206735" },
@@ -150,13 +166,12 @@ window.POLO_DATA = {
     },
     {
       region: "usa", regionLabel: "USA · Florida", kind: "Fixtures", kindClass: "",
-      date: "Checked 26 Dec 2026",
-      title: "Wellington’s published schedule distinguishes the opener from the Heritage Cup final",
+      date: "27 Dec 2026 (scheduled opener)",
+      title: "Wellington’s opener is listed for 3 p.m.; Heritage Cup final follows on 3 January",
       body:
-        "The USPA/NPC announcement lists the season opener on 27 December and the Heritage Cup final on 3 January. Polo in Wellington specifies U.S. Polo Assn. Field One at NPC for both matches, with Port Mayaca managing the Heritage Cup. Its 3 December–3 January tournament window is a schedule, not verification of earlier play. Pololine starts its preview on 3 January but reports no cancellation of the opener.",
+        "National Polo Center’s ticket listing gives a 3 p.m. local start for the 27 December opener. Polo in Wellington puts both the opener and the 3 January Heritage Cup final on U.S. Polo Assn. Field One at NPC, with Port Mayaca managing the Heritage Cup. These listings do not confirm play or a result for either event.",
       sources: [
-        { name: "Hurlingham Polo — USPA/NPC season announcement", url: "https://hurlinghampolo.com/new-season-new-chapter-national-polo-center-wellington-announces-2027-winter-season-schedule/" },
-        { name: "Pololine — December season preview", url: "https://www.pololine.com/news/palm-beach-is-getting-ready-for-the-2027-season/" },
+        { name: "National Polo Center — opening-day ticket listing", url: "https://nationalpolocenter.ticketspice.com/opening-day-stadium-december-27-2026" },
         { name: "Polo in Wellington — opener and Heritage Cup final venue", url: "https://poloinwellington.com/calendar/" }
       ]
     },
@@ -1423,6 +1438,14 @@ window.POLO_DATA = {
       sources: [{ name: "ETV Bharat — Tuesday results", url: "https://www.etvbharat.com/hi/state/jodhpur-polo-2026-victory-for-jaipur-against-jodhpur-carisil-polo-beats-navy-central-academy-rjs26122206735" }] },
     { date: "22 Dec 2026", event: "Rajputana & Central India Cup (pool match)", region: "India · Jodhpur", winner: "Jaipur", score: "6–4", runnerUp: "Jodhpur",
       sources: [{ name: "ETV Bharat — Tuesday results", url: "https://www.etvbharat.com/hi/state/jodhpur-polo-2026-victory-for-jaipur-against-jodhpur-carisil-polo-beats-navy-central-academy-rjs26122206735" }] },
+    { date: "22 Dec 2026", event: "3rd DGAR Men's Polo Championship (quarterfinal qualifier)", region: "India · Imphal", winner: "Luwangpokpa Den Alliance-B", score: "6–3", runnerUp: "Ibudhou Marjing PC",
+      sources: [{ name: "The Sangai Express — 22 December matches", url: "https://www.thesangaiexpress.com/Encyc/2026/12/23/by-our-staff-reporter-imphal-dec-22-uripok-youth-pc-prevailed-10-0-over-mpsc-to-extend-their-winning-run-to-tw.html" }] },
+    { date: "22 Dec 2026", event: "3rd DGAR Women's Polo Championship (non-final)", region: "India · Imphal", winner: "Uripok Youth PC", score: "10–0", runnerUp: "MPSC Polo Team",
+      sources: [{ name: "The Sangai Express — 22 December matches", url: "https://www.thesangaiexpress.com/Encyc/2026/12/23/by-our-staff-reporter-imphal-dec-22-uripok-youth-pc-prevailed-10-0-over-mpsc-to-extend-their-winning-run-to-tw.html" }] },
+    { date: "20 Dec 2026", event: "3rd DGAR Men's Polo Championship (quarterfinal qualifier)", region: "India · Imphal", winner: "MPSC-A", score: "6–5", runnerUp: "ESC PC",
+      sources: [{ name: "The Sangai Express — 20 December matches", url: "https://www.thesangaiexpress.com/Encyc/2026/12/20/by-our-staff-reporter-imphal-dec-20-viking-salam-struck-a-dramatic-golden-goal-in-the-fifth-chukker-to-hand-mp.html" }] },
+    { date: "20 Dec 2026", event: "3rd DGAR Women's Polo Championship (non-final)", region: "India · Imphal", winner: "AR Polo Team", score: "11–2", runnerUp: "MPSC Polo Team",
+      sources: [{ name: "The Sangai Express — 20 December matches", url: "https://www.thesangaiexpress.com/Encyc/2026/12/20/by-our-staff-reporter-imphal-dec-20-viking-salam-struck-a-dramatic-golden-goal-in-the-fifth-chukker-to-hand-mp.html" }] },
     { date: "20 Dec 2026", event: "Rajputana & Central India Cup (opening match)", region: "India · Jodhpur", winner: "Bhutani Infra Achievers", score: "6–4.5", runnerUp: "Navy Central Academy",
       sources: [{ name: "Patrika — opening result", url: "https://www.patrika.com/jodhpur-news/jodhpur-bhutani-infra-achievers-defeat-navy-academy-prt-21265474" }] },
     { date: "20 Dec 2026", event: "Chilean Open (main final)", region: "Chile · San Cristóbal", winner: "La Baguala Ranchillo", score: "13–12", runnerUp: "Pedernales",
@@ -1431,6 +1454,12 @@ window.POLO_DATA = {
       sources: [{ name: "First India News — 19 December final", url: "https://firstindianews.com/breaking-news/jodhpur-27vem-jodhapura-polo-sijana-mem-ecaeca-maharaja-opha-jodhapura-kapa-ka-phainala-1797691452" }, { name: "Kotputli News — final score corroboration", url: "https://www.kotputlinews.in/news/indian-air-force-displays-ultimate-aerial-might-at-jodhpur-polo-season-2026" }] },
     { date: "19 Dec 2026", event: "Chilean Open (12-goal Serie A final)", region: "Chile · San Cristóbal", winner: "Standing Rock", score: "10–8", runnerUp: "Andes by APEX",
       sources: [{ name: "PoloHUB — 12-goal final score", url: "https://polohub.net/es/noticias/standing-rock-claims-the-12-goal-title-in-chile" }, { name: "PoloHUB — Serie A final date", url: "https://polohub.net/es/noticias/todo-listo-para-la-gran-definicion-del-abierto-de-chile-2026" }] },
+    { date: "18 Dec 2026", event: "3rd DGAR Women's Polo Championship (non-final)", region: "India · Imphal", winner: "AR Polo Team", score: "5–1", runnerUp: "Ibudhou Pakhangba PC",
+      sources: [{ name: "The Sangai Express — 18 December matches", url: "https://www.thesangaiexpress.com/Encyc/2026/12/19/by-our-staff-reporter-imphal-dec-18-ar-polo-team-launched-their-campaign-in-the-3rd-dgar-womens-polo-champions.html" }] },
+    { date: "18 Dec 2026", event: "3rd DGAR Men's Polo Championship (last-16 qualifier)", region: "India · Imphal", winner: "MPSC-B", score: "5–3", runnerUp: "Thangmeiband Youth Polo Club-A",
+      sources: [{ name: "The Sangai Express — 18 December matches", url: "https://www.thesangaiexpress.com/Encyc/2026/12/19/by-our-staff-reporter-imphal-dec-18-ar-polo-team-launched-their-campaign-in-the-3rd-dgar-womens-polo-champions.html" }] },
+    { date: "18 Dec 2026", event: "3rd DGAR Men's Polo Championship (last-16 qualifier)", region: "India · Imphal", winner: "AR Polo Team", score: "9–4", runnerUp: "Nongpok Apunba PC",
+      sources: [{ name: "The Sangai Express — 18 December matches", url: "https://www.thesangaiexpress.com/Encyc/2026/12/19/by-our-staff-reporter-imphal-dec-18-ar-polo-team-launched-their-campaign-in-the-3rd-dgar-womens-polo-champions.html" }] },
     { date: "18 Dec 2026", event: "Aspen World Snow Polo (championship final; trophy naming disputed)", region: "USA · Aspen", winner: "Piaget", score: "14–11", runnerUp: "Benetti",
       sources: [{ name: "The Aspen Times — championship final", url: "https://www.aspentimes.com/news/photos-aspen-world-snow-polo-championship-moves-to-buttermilk/" }, { name: "PoloHUB — different trophy attribution", url: "https://polohub.net/es/noticias/benetti-claims-the-st-regis-cup-after-an-action-packed-showdown" }] },
     { date: "18 Dec 2026", event: "Aspen World Snow Polo (High Alpine Cup; score unreported)", region: "USA · Aspen", winner: "Aspen Valley Polo Club", score: "—", runnerUp: "St. Regis",
@@ -1794,9 +1823,12 @@ window.POLO_DATA = {
 
   /* ---------------- FORWARD CALENDAR ---------------- */
   calendar: [
-    { when: "27 Dec",            title: "Wellington season opens",        detail: "The USPA/NPC schedule lists 27 Dec as opening day; the Heritage Cup final is 3 Jan.", where: "Wellington, Florida" },
+    { when: "26 Dec 2026 – 2 Jan 2027", title: "Jos Winter Polo Festival", detail: "Published schedule at the General Hassan Usman Katsina Polo Ground; opening play unverified.", where: "Jos, Nigeria" },
+    { when: "27 Dec 2026",       title: "Wellington season opener",        detail: "Scheduled for 3 p.m. local time on U.S. Polo Assn. Field One; the Heritage Cup final is 3 Jan.", where: "Wellington, Florida" },
     { when: "27–31 Dec 2026",    title: "Maharaja of Jodhpur Golden Jubilee Cup", detail: "8-goal tournament listed by Jodhpur Polo on its official season programme.", where: "Jodhpur, India" },
+    { when: "28 Dec 2026",       title: "Indian Navy Admiral’s Polo Cup", detail: "One-day exhibition listed on the official season programme.", where: "Jodhpur, India" },
     { when: "29 Dec 2026",       title: "Jodhpur International Ladies Polo Cup", detail: "One-day exhibition listed on the official season programme.", where: "Jodhpur, India" },
+    { when: "29 Dec 2026",       title: "Abu Seir Cup", detail: "One-day exhibition listed on the official season programme.", where: "Jodhpur, India" },
     { when: "1 Jan 2027",       title: "Accra President's Cup", detail: "Accra Polo Club's 2026-27 calendar advertises dawn play followed by a celebratory brunch.", where: "Accra Polo Club, Ghana" },
     { when: "3 Jan 2027",       title: "USPA Heritage Cup final", detail: "Port Mayaca hosts the tournament; the published schedule puts the final on U.S. Polo Assn. Field One at NPC.", where: "Wellington, Florida" },
     { when: "9–10 Jan 2027",    title: "Yarra Valley 75th Anniversary Tournament", detail: "Club anniversary tournament announced by VPA at Vallex Polo Field.", where: "Coldstream, Victoria, Australia" },
