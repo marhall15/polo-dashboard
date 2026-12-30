@@ -13,7 +13,7 @@ A single-page dashboard blog tracking the latest polo from every global region, 
 | **Triple Crown tracker** | Live status of the three Argentine legs — Hurlingham, Tortugas, Palermo |
 | **The Wire** | Filterable, dated stories across 7 regions |
 | **Results ledger** | Sourced 2026 results, including finals, group games, deciders, qualifiers and draws |
-| **What's Next** | Forward calendar through to May 2027 |
+| **What's Next** | Forward calendar through mid-May 2027 |
 | **Drills & Stick-and-Ball** | 12 sourced drills plus a four-shots reference, filterable by type |
 | **The Forum** | Community discussion, powered by GitHub Discussions via giscus |
 | **Where to Watch** | Broadcasters and streaming platforms by region |
@@ -74,6 +74,14 @@ All content lives in `js/data.js` as a single `window.POLO_DATA` object:
 Every story and result takes a `sources: [{ name, url }]` array, which renders as the linked attributions in the card footer.
 
 The ledger headline counts `results.length`, **not finals**. The Crown headline counts completed 2026 legs won by La Natividad La Dolfina, not its current winning streak. Unknown scores and runners-up stay explicitly unknown; publication dates are labelled as such when a report does not specify the match date. Draws are identified in both the event and team fields because the existing table has winner/runner-up columns.
+
+### Editorial coverage — 30 December 2026, edition No. 35
+
+Reviewed 29–30 December from published edition No. 34 (`392d432`), which matched local `main`, remote `main` and Pages byte for byte. [The Sangai Express via E-Pao](https://e-pao.net/GP.asp?src=Sport2..301226.dec26) reports two 29 December Imphal men's quarterfinals: X-Polo Club 8–6 MPSC-A and MPSC-B 13–2 Luwangpokpa Den Alliance-B. Those additions bring the ledger to 215 entries, not 215 finals. The 2026 Argentine Triple Crown is unchanged.
+
+[FIP](https://www.fippolo.com/coming-tournaments) now lists eight sides for Uruguay, including Australia, and dates the women's championship in Wellington for 24 April–2 May, in line with USPA/NPC. The 4–14 February Uruguay listing still differs from Pololine's earlier 4–12 February report. Added three fixtures from the [AAP autumn schedule](https://www.aapolo.com/noticias/detalle/8820) highlighted by PoloHUB, and covered [La Dolfina's documentary](https://polohub.net/en/news/estreno-caballos-que-hacen-historia-la-dolfina-cria-abre-las-puertas). Prensa Polo supplies [Uruguayan Women's Open venues and lineups](https://prensapolo.com/2026/12/30/ii-abierto-femenino-uruguayo/) and rechecks the [St. Moritz lineup and final day](https://prensapolo.com/2026/12/30/st-moritz-snow-polo-world-cup/). The two elapsed 29 December Jodhpur exhibitions leave the forward calendar without inferred results.
+
+The review also checked Pololine, PoloCam TV, La Dolfina, Los Machitos, Polo Times, POLO+10, Port Mayaca, PLYRS, Pakistan Today, the UAE Polo Federation, Daily Trust, Accra Polo Club, the Australian Polo Federation and Victorian Polo. USPA's scoreboard returned HTTP 403; Port Mayaca and the republished USPA/NPC programme supplied fixture context, not match results. Scores remain unverified for the Imphal women's final, Lahore's Cavalier finals and any play after the 29 December Allama Iqbal reports, late-December Jodhpur, Dubai's Christmas final, Jos, Accra, Yaloak, Windsor, and the current Santa Cruz, PLYRS New Year's and Heritage Cup play. No 30 December results were verified for the men's Uruguayan Open at publication.
 
 ### Editorial coverage — 29 December 2026, edition No. 34
 

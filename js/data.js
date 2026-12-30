@@ -7,11 +7,11 @@
 window.POLO_DATA = {
 
   meta: {
-    updated: "29 December 2026",
-    edition: "No. 34",
+    updated: "30 December 2026",
+    edition: "No. 35",
     stats: [
       { n: "3",   l: "2026 Crown legs won by La Natividad La Dolfina" },
-      { n: "213", l: "Results in the 2026 ledger — not all finals" },
+      { n: "215", l: "Results in the 2026 ledger — not all finals" },
       { n: "40",  l: "Goals — highest-rated team on earth" },
       { n: "Feb 2027", l: "FIP World Cup — Uruguay, confirmed" },
       { n: "7",   l: "Regions tracked" }
@@ -79,6 +79,25 @@ window.POLO_DATA = {
   /* ---------------- THE WIRE ---------------- */
   stories: [
     {
+      region: "arg", regionLabel: "Argentina", kind: "Fixtures", kindClass: "",
+      date: "30 Dec 2026 report",
+      title: "Argentina's autumn calendar runs from Federal League finals to San Luis",
+      body:
+        "PoloHUB highlights the AAP's 2027 autumn programme, first published on 16 December. It opens with the Federal Polo League finals from 25 February to 6 March, and puts the Copa República Argentina final round from 31 March to 10 April. The 8–12-goal Argentine Interior Championship final round runs 9–15 May at Estancia Grande, San Luis. The AAP says the programme is subject to change.",
+      sources: [
+        { name: "AAP — official autumn programme", url: "https://www.aapolo.com/noticias/detalle/8820" },
+        { name: "PoloHUB — 30 December calendar rundown", url: "https://polohub.net/en/news/mes-a-mes-aap-confirmo-calendario-oficial-temporada-otono-2027" }
+      ]
+    },
+    {
+      region: "arg", regionLabel: "Argentina", kind: "Media", kindClass: "",
+      date: "29 Dec 2026 report",
+      title: "La Dolfina film follows its polo ponies from stud to field",
+      body:
+        "La Dolfina's short documentary with Adolfo Cambiaso follows the club's horses from breeding and foaling through their first work under saddle and polo training. PoloHUB's 29 December report links to the film and breaks down each stage.",
+      sources: [{ name: "PoloHUB — documentary and viewing link", url: "https://polohub.net/en/news/estreno-caballos-que-hacen-historia-la-dolfina-cria-abre-las-puertas" }]
+    },
+    {
       region: "usa", regionLabel: "USA · Palm Beach", kind: "Results / fixtures", kindClass: "result",
       date: "28 Dec 2026 report",
       title: "Fennec Polo win the PLYRS Christmas Cup and return for New Year",
@@ -103,11 +122,12 @@ window.POLO_DATA = {
     },
     {
       region: "arg", regionLabel: "Uruguay · Punta del Este", kind: "Fixtures", kindClass: "",
-      date: "25–26 Dec 2026 lineup reports",
+      date: "25–30 Dec 2026 reports",
       title: "Five teams named for Uruguay’s Women’s Open; eight for the Santa Cruz Cup",
       body:
-        "Defending champions Savoir Polo Team return with Milly Hine and Hazel Jackson; Acre Polo fields Candelaria Fernández Araujo. The Women’s Open is scheduled for 28 December–4 January. José Ignacio’s Santa Cruz Cup is listed for 26 December–4 January, with eight teams at 10–12 goals. Neither competition’s opening results were verified as of 29 December.",
+        "Prensa Polo reports that the Women’s Open is underway at Punta Polo and El Milagro, with the final scheduled for 4 January at Punta Polo. Savoir, Punta Polo, Acre Polo and Capilla del Señor La Herencia are rated 20 goals; Basani is rated 16. Defending champions Savoir return with Milly Hine and Hazel Jackson. José Ignacio’s Santa Cruz Cup is listed for 26 December–4 January, with eight teams at 10–12 goals. No scores were verified for either event as of 30 December.",
       sources: [
+        { name: "Prensa Polo — Women’s Open venues and rosters", url: "https://prensapolo.com/2026/12/30/ii-abierto-femenino-uruguayo/" },
         { name: "PoloHUB — Women’s Open entries", url: "https://polohub.net/es/noticias/ii-abierto-uruguayo-de-polo-femenino-cinco-equipos-veinte" },
         { name: "PoloHUB — Santa Cruz Cup entries", url: "https://polohub.net/es/noticias/llega-una-nueva-edicion-de-la-copa-santa-cruz-y-estos-son-los-equipos" },
         { name: "El Observador — summer tournament dates", url: "https://www.elobservador.com.uy/polideportivo/asi-sera-la-agenda-del-polo-el-verano-2027-mira-las-fechas-confirmadas-y-los-torneos-nacionales-e-internacionales-que-habra-uruguay-n6068011" }
@@ -155,11 +175,12 @@ window.POLO_DATA = {
     },
     {
       region: "asia", regionLabel: "India · Imphal", kind: "Results", kindClass: "result",
-      date: "18–27 Dec 2026",
-      title: "Imphal DGAR: AR and Ibudhou Pakhangba reach the women’s final",
+      date: "18–29 Dec 2026",
+      title: "Imphal DGAR: X-Polo Club and MPSC-B reach the men’s semifinals",
       body:
-        "The women’s league ended on 27 December with Assam Rifles unbeaten in four games after a 7-3 win over Uripok Youth PC; Th Tanna scored a hat-trick. Ibudhou Pakhangba PC took the second final berth by beating MPSC 7-1, with six goals from Lucy Laishram. Earlier, AR beat Ibudhou Pakhangba 5-1, MPSC 11-2 and Thangmeiband Youth PC 20-1. In the men’s championship, MPSC-A, Luwangpokpa Den Alliance-B and X-Polo Club are verified quarterfinalists. The women’s final date and the men’s quarterfinal results were not verified as of 28 December.",
+        "X-Polo Club beat MPSC-A 8-6 on 29 December behind five goals from Th Jacob. MPSC-B beat Luwangpokpa Den Alliance-B 13-2 and will meet X-Polo Club in the semifinals. In the women’s championship, Assam Rifles finished league play unbeaten after a 7-3 win over Uripok Youth PC; Ibudhou Pakhangba PC earned the other final berth by beating MPSC 7-1, with six goals from Lucy Laishram. The women’s final date and result remain unverified.",
       sources: [
+        { name: "E-Pao (from The Sangai Express) — 29 December men’s quarterfinals", url: "https://e-pao.net/GP.asp?src=Sport2..301226.dec26" },
         { name: "E-Pao (from The Sangai Express) — 27 December league finale", url: "https://e-pao.net/ge.asp?heading=Sport3&src=281226" },
         { name: "The Sangai Express — 18 December matches", url: "https://www.thesangaiexpress.com/Encyc/2026/12/19/by-our-staff-reporter-imphal-dec-18-ar-polo-team-launched-their-campaign-in-the-3rd-dgar-womens-polo-champions.html" },
         { name: "The Sangai Express — 20 December matches", url: "https://www.thesangaiexpress.com/Encyc/2026/12/20/by-our-staff-reporter-imphal-dec-20-viking-salam-struck-a-dramatic-golden-goal-in-the-fifth-chukker-to-hand-mp.html" },
@@ -204,10 +225,10 @@ window.POLO_DATA = {
     },
     {
       region: "asia", regionLabel: "India · Jodhpur", kind: "Results / fixtures", kindClass: "result",
-      date: "29 Dec 2026 status check",
+      date: "30 Dec 2026 status check",
       title: "Jodhpur’s Rajputana & Central India Cup window closes; result unverified",
       body:
-        "Bhutani beat Jodhpur 8-4.5 in the 24 December semifinal, also billed as the Hermes Cup exhibition. V Polo beat Jaipur 9.5-5 the day before in the Army Commander’s Cup exhibition. The Rajputana window ended 26 December without a verified second semifinal or final result. Jodhpur’s programme lists the Golden Jubilee Cup for 27–31 December and the International Ladies Polo Cup and Abu Seir Cup for 29 December. The Indian Navy Admiral’s Polo Cup was listed for 28 December; its outcome is unverified.",
+        "Bhutani beat Jodhpur 8-4.5 in the 24 December semifinal, also billed as the Hermes Cup exhibition. V Polo beat Jaipur 9.5-5 the day before in the Army Commander’s Cup exhibition. The Rajputana window ended 26 December without a verified second semifinal or final result. The Golden Jubilee Cup is scheduled for 27–31 December. The programme’s dates have passed for the Indian Navy Admiral’s Polo Cup (28 December) and the International Ladies Polo Cup and Abu Seir Cup (29 December); their outcomes remain unverified.",
       sources: [
         { name: "Patrika — opening result", url: "https://www.patrika.com/jodhpur-news/jodhpur-bhutani-infra-achievers-defeat-navy-academy-prt-21265474" },
         { name: "ETV Bharat — Tuesday results and Wednesday fixture", url: "https://www.etvbharat.com/hi/state/jodhpur-polo-2026-victory-for-jaipur-against-jodhpur-carisil-polo-beats-navy-central-academy-rjs26122206735" },
@@ -597,11 +618,12 @@ window.POLO_DATA = {
     },
     {
       region: "europe", regionLabel: "Switzerland", kind: "Team announcement", kindClass: "",
-      date: "11 Dec 2026",
+      date: "11–30 Dec 2026 reports",
       title: "St. Moritz names six teams for the 22–24 January Snow Polo World Cup",
       body:
-        "Polo Times' 11 December report names Azerbaijan Land of Fire, Flexjet, Investec, MACKAGE, Perrier-Jouët and St. Moritz Top of the World for the 42nd Snow Polo World Cup on 22–24 January 2027. Pelón Stirling is listed with Flexjet, Beltrán Laulhé with MACKAGE, Sapo Caset with St. Moritz and Max Charlton and Jack Hyde with Investec. Team handicaps range from 14 to 16 goals. The organizer's site corroborates the dates; the lineups are attributed to Polo Times, and are announcements rather than results. Practice matches are advertised for 21 January, before the tournament proper.",
+        "Six teams are listed for the 42nd Snow Polo World Cup on 22–24 January 2027: Azerbaijan Land of Fire, Flexjet, Investec, MACKAGE, Perrier-Jouët and St. Moritz Top of the World. Prensa Polo’s 30 December preview lists Alfredo Bigatti with Azerbaijan, David ‘Pelón’ Stirling with Flexjet, Beltrán Laulhé with MACKAGE and Sapo Caset with St. Moritz. Practice is advertised for 21 January and the finals for Sunday 24 January.",
       sources: [
+        { name: "Prensa Polo — full lineups and finals date", url: "https://prensapolo.com/2026/12/30/st-moritz-snow-polo-world-cup/" },
         { name: "Polo Times — six teams and rosters, 11 December", url: "https://www.polotimes.co.uk/index.php?pg=35&story=3712" },
         { name: "Snow Polo St. Moritz — official 2027 dates", url: "https://www.snowpolo-stmoritz.com/" }
       ]
@@ -730,10 +752,10 @@ window.POLO_DATA = {
     },
     {
       region: "usa", regionLabel: "United States", kind: "Looking ahead", kindClass: "",
-      date: "Schedule checked 29 Dec 2026",
+      date: "Schedules checked 30 Dec 2026",
       title: "Port Mayaca lists its 16-goal Heritage Cup for 3 January",
       body:
-        "Port Mayaca hosts the 12–16-goal Heritage Cup. The USPA/NPC schedule lists 3 December–3 January, with the final at NPC’s U.S. Polo Assn. Field One; December match results have not been verified. This is separate from the 27 December NPC opener. For the FIP Women’s World Championship in Wellington, FIP lists 23 April–3 May and the USPA/NPC schedule lists 24 April–2 May. The listings do not explain whether the broader dates include non-match days.",
+        "Port Mayaca hosts the 12–16-goal Heritage Cup. The USPA/NPC schedule lists 3 December–3 January, with the final at NPC’s U.S. Polo Assn. Field One; December match results have not been verified. This is separate from the 27 December NPC opener. FIP now lists 24 April–2 May for the Women’s World Championship in Wellington, matching the USPA/NPC schedule, and names Argentina, Australia, Brazil, Germany, Italy and the United States.",
       sources: [
         { name: "Port Mayaca Polo Club — 2027 winter schedule", url: "https://www.pmpolo.com/2027-polo.html" },
         { name: "Polo in Wellington — Heritage Cup host and final venue", url: "https://poloinwellington.com/calendar/" },
@@ -925,10 +947,10 @@ window.POLO_DATA = {
     },
     {
       region: "europe", regionLabel: "FIP", kind: "Confirmed", kindClass: "hot",
-      date: "Schedules checked 29 Dec 2026",
-      title: "FIP lists 4–14 February and seven teams for the Uruguay World Championship",
+      date: "Schedules checked 30 Dec 2026",
+      title: "FIP now lists eight teams for the Uruguay World Championship",
       body:
-        "FIP’s tournament listing gives 4–14 February 2027 and names Argentina, Brazil, Pakistan, Spain, Switzerland, Uruguay and the United States. The dates agree with Radio Viva’s launch report; Pololine’s 4 December report gives 4–12 February and includes Australia as an eighth team. FIP’s listing does not identify an eighth entrant or give a match-by-match venue schedule. No complete draw or definitive final-day fixture is asserted.",
+        "FIP’s current listing includes Australia alongside Argentina, Brazil, Pakistan, Spain, Switzerland, Uruguay and the United States. It gives 4–14 February 2027, in line with Radio Viva’s launch report. Pololine’s 4 December report gave 4–12 February. A complete draw and the final-day fixture remain unverified.",
       sources: [
         { name: "FIP — upcoming championships and team list", url: "https://www.fippolo.com/coming-tournaments" },
         { name: "Uruguay Presidency — national-interest declaration", url: "https://www.gub.uy/presidencia/institucional/normativa/resolucion-sn026-se-declara-interes-nacional-xiii-campeonato-mundial-polo" },
@@ -1462,6 +1484,10 @@ window.POLO_DATA = {
 
   /* ---------------- RESULTS LEDGER ---------------- */
   results: [
+    { date: "29 Dec 2026", event: "3rd DGAR Men's Polo Championship (quarterfinal)", region: "India · Imphal", winner: "X-Polo Club", score: "8–6", runnerUp: "MPSC-A",
+      sources: [{ name: "E-Pao (from The Sangai Express) — men’s quarterfinal report", url: "https://e-pao.net/GP.asp?src=Sport2..301226.dec26" }] },
+    { date: "29 Dec 2026", event: "3rd DGAR Men's Polo Championship (quarterfinal)", region: "India · Imphal", winner: "MPSC-B", score: "13–2", runnerUp: "Luwangpokpa Den Alliance-B",
+      sources: [{ name: "E-Pao (from The Sangai Express) — men’s quarterfinal report", url: "https://e-pao.net/GP.asp?src=Sport2..301226.dec26" }] },
     { date: "29 Dec 2026", event: "Allama Iqbal Polo Cup (non-final; reported score)", region: "Pakistan · Lahore", winner: "Marinella’s CN", score: "5–3", runnerUp: "Diamond Paints/Sheikhoo Steel",
       sources: [{ name: "Peak Point — reported match scores", url: "https://www.peakpoint.pk/en/marinellas-cn-upset-diamond-paints-sheikhoo-steel-as-polo-cup-action-restarts/" }, { name: "UrduPoint — match report", url: "https://www.urdupoint.com/daily/livenews/2026-12-29/news-5063269.html" }] },
     { date: "29 Dec 2026", event: "Allama Iqbal Polo Cup (non-final)", region: "Pakistan · Lahore", winner: "Master Paints", score: "7–6", runnerUp: "Diamond Paints",
@@ -1918,21 +1944,22 @@ window.POLO_DATA = {
     { when: "27 Dec 2026 – 4 Jan 2027", title: "74th Uruguayan Open", detail: "Four-team round robin; further rounds 30 Dec and 2 Jan, finals 4 Jan at Punta Polo.", where: "Punta del Este, Uruguay" },
     { when: "27–31 Dec 2026",    title: "Maharaja of Jodhpur Golden Jubilee Cup", detail: "8-goal tournament listed by Jodhpur Polo on its official season programme.", where: "Jodhpur, India" },
     { when: "Late Dec 2026 – 3 Jan 2027", title: "PLYRS New Year’s Cup", detail: "Three teams at 4–6 goals. PLYRS lists 27 Dec as the start; PoloHUB gives 29 Dec.", where: "Palm Beach, Florida" },
-    { when: "28 Dec 2026 – 4 Jan 2027", title: "II Uruguayan Women’s Open", detail: "Five teams announced at 16–20 goals; opening results unverified.", where: "Punta del Este area, Uruguay" },
-    { when: "29 Dec 2026",       title: "Jodhpur International Ladies Polo Cup", detail: "One-day exhibition listed on the official season programme.", where: "Jodhpur, India" },
-    { when: "29 Dec 2026",       title: "Abu Seir Cup", detail: "One-day exhibition listed on the official season programme.", where: "Jodhpur, India" },
+    { when: "28 Dec 2026 – 4 Jan 2027", title: "II Uruguayan Women’s Open", detail: "Five teams at 16–20 goals; final scheduled at Punta Polo. Opening scores unverified.", where: "Punta del Este area, Uruguay" },
     { when: "1 Jan 2027",       title: "Accra President's Cup", detail: "Accra Polo Club's 2026-27 calendar advertises dawn play followed by a celebratory brunch.", where: "Accra Polo Club, Ghana" },
     { when: "3 Jan 2027",       title: "USPA Heritage Cup final", detail: "Port Mayaca hosts the tournament; the published schedule puts the final on U.S. Polo Assn. Field One at NPC.", where: "Wellington, Florida" },
     { when: "7–10 Jan 2027",    title: "Kitzbühel Polo Cup", detail: "Third edition of the medium-goal curtain-raiser, per Prensa Polo.", where: "Kitzbühel, Austria" },
     { when: "9 Jan 2027",       title: "Punta Polo high-handicap exhibition", detail: "Announced by PoloHUB, separate from the Uruguayan Open final.", where: "Punta Polo, Uruguay" },
     { when: "9–10 Jan 2027",    title: "Yarra Valley 75th Anniversary Tournament", detail: "Club anniversary tournament announced by VPA at Vallex Polo Field.", where: "Coldstream, Victoria, Australia" },
     { when: "14–17 Jan 2027",   title: "24th Bendura Bank Snow Polo World Cup", detail: "Eight teams and 12 matches announced; streamed by Prensa Polo.", where: "Kitzbühel, Austria" },
-    { when: "22–24 Jan 2027",    title: "42nd Snow Polo World Cup",       detail: "Six teams announced by Polo Times on 11 Dec: Azerbaijan Land of Fire, Flexjet, Investec, MACKAGE, Perrier-Jouët and St. Moritz Top of the World. Official site confirms dates; practice advertised for 21 Jan.", where: "St. Moritz, Switzerland" },
+    { when: "22–24 Jan 2027",    title: "42nd Snow Polo World Cup",       detail: "Six teams; practice advertised for 21 Jan and finals scheduled for Sunday 24 Jan.", where: "St. Moritz, Switzerland" },
     { when: "23 Jan – 6 Feb 2027", title: "Dubai Silver Cup",             detail: "20 goal. The Gold Cup follows 3–20 March 2027.",                                                    where: "Al Habtoor, UAE" },
     { when: "25 Jan – 14 Feb 2027", title: "U.S. Open Women’s Polo Championship", detail: "Ten teams named. Preliminaries at Port Mayaca; final on NPC’s U.S. Polo Assn. Field One.", where: "Okeechobee and Wellington, Florida" },
     { when: "27 Jan – 18 Apr 2027", title: "The 2027 Gauntlet of Polo",   detail: "Whitney 27 Jan–21 Feb, Gold Cup 24 Feb–21 Mar, U.S. Open 24 Mar–18 Apr; 12 teams.",                                      where: "Wellington, Florida" },
-    { when: "4–14 Feb 2027 (FIP listing)", title: "XIII FIP World Championship", detail: "FIP lists seven teams. Pololine’s 4 Dec report gives 4–12 Feb and includes Australia; the full draw remains unverified.", where: "Maldonado, Uruguay" },
-    { when: "23 Apr – 3 May 2027 (FIP listing)", title: "II FIP Women's World Championship", detail: "USPA/NPC lists 24 Apr–2 May, with the final on 2 May. FIP lists the broader window without a match schedule.", where: "National Polo Center, FL" }
+    { when: "4–14 Feb 2027 (FIP listing)", title: "XIII FIP World Championship", detail: "FIP now lists eight teams, including Australia. Pololine’s 4 Dec report gave 4–12 Feb; the full draw remains unverified.", where: "Maldonado, Uruguay" },
+    { when: "25 Feb – 6 Mar 2027", title: "Federal Polo League final round", detail: "Four divisions on the AAP’s autumn programme.", where: "Argentina" },
+    { when: "31 Mar – 10 Apr 2027", title: "Copa República Argentina final round", detail: "AAP deadline for qualifying circuits: 17 March.", where: "Argentina" },
+    { when: "24 Apr – 2 May 2027", title: "II FIP Women's World Championship", detail: "FIP and USPA/NPC now list the same tournament dates. Six national teams are listed by FIP.", where: "National Polo Center, FL" },
+    { when: "9–15 May 2027", title: "Argentine Interior Championship final round", detail: "8–12 goals; AAP lists Estancia Grande as the host.", where: "San Luis, Argentina" }
   ],
 
   /* ---------------- WHERE TO WATCH ---------------- */
