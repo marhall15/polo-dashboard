@@ -7,11 +7,11 @@
 window.POLO_DATA = {
 
   meta: {
-    updated: "30 December 2026",
-    edition: "No. 35",
+    updated: "31 December 2026",
+    edition: "No. 36",
     stats: [
       { n: "3",   l: "2026 Crown legs won by La Natividad La Dolfina" },
-      { n: "215", l: "Results in the 2026 ledger — not all finals" },
+      { n: "230", l: "Results in the 2026 ledger — not all finals" },
       { n: "40",  l: "Goals — highest-rated team on earth" },
       { n: "Feb 2027", l: "FIP World Cup — Uruguay, confirmed" },
       { n: "7",   l: "Regions tracked" }
@@ -135,10 +135,10 @@ window.POLO_DATA = {
     },
     {
       region: "arg", regionLabel: "Uruguay · Punta del Este", kind: "Results", kindClass: "result",
-      date: "27 Dec 2026",
+      date: "27 Dec results; checked 31 Dec 2026",
       title: "74th Uruguayan Open opens: holders RN Los Tapiales Indarte win by one",
       body:
-        "The four-team round robin for the Copa 85 Aniversario AUP began at El Milagro. Defending champions RN Los Tapiales Indarte beat Amadeus 13-12, and Cría Opatí beat JM Investments 13-9. Prensa Polo lists further rounds on 30 December and 2 January, with the finals at Punta Polo on 4 January 2027. PoloHUB also lists a separate high-handicap exhibition at Punta Polo on 9 January.",
+        "The four-team round robin for the Copa 85 Aniversario AUP began at El Milagro. Defending champions RN Los Tapiales Indarte beat Amadeus 13-12, and Cría Opatí beat JM Investments 13-9. These remain the last verified results here: the scheduled 30 December round has passed without verified scores. Prensa Polo lists the next round on 2 January and the finals at Punta Polo on 4 January 2027. PoloHUB also lists a separate high-handicap exhibition there on 9 January.",
       sources: [
         { name: "PoloHUB — 27 December results", url: "https://polohub.net/en/news/rn-los-tapiales-indarte-y-cria-opati-arrancaron-ganando-en-el-74" },
         { name: "Prensa Polo — format, schedule and teams", url: "https://prensapolo.com/2026/12/28/74-abierto-uruguayo-de-polo/" },
@@ -175,11 +175,12 @@ window.POLO_DATA = {
     },
     {
       region: "asia", regionLabel: "India · Imphal", kind: "Results", kindClass: "result",
-      date: "18–29 Dec 2026",
-      title: "Imphal DGAR: X-Polo Club and MPSC-B reach the men’s semifinals",
+      date: "31 Dec 2026 report; match dateline inconsistent",
+      title: "Imphal DGAR: Chingkheihunba PC-A and AR Polo Team-A complete the semifinal field",
       body:
-        "X-Polo Club beat MPSC-A 8-6 on 29 December behind five goals from Th Jacob. MPSC-B beat Luwangpokpa Den Alliance-B 13-2 and will meet X-Polo Club in the semifinals. In the women’s championship, Assam Rifles finished league play unbeaten after a 7-3 win over Uripok Youth PC; Ibudhou Pakhangba PC earned the other final berth by beating MPSC 7-1, with six goals from Lucy Laishram. The women’s final date and result remain unverified.",
+        "E-Pao’s 31 December archive, republishing The Sangai Express, reports Chingkheihunba PC-A beating Luwangpokpa PC-A 8-7 on L Kokeshwor’s extra-chukka golden goal, and AR Polo Team-A beating Paradise PC 13-3. They join X-Polo Club and MPSC-B in the men’s semifinals. The page’s dateline says 1 December, inconsistent with its archive date and tournament chronology; the ledger uses the report date, not an inferred match date. Assam Rifles and Ibudhou Pakhangba PC remain the last confirmed women’s finalists; their final date and result are unverified.",
       sources: [
+        { name: "E-Pao (from The Sangai Express) — remaining quarterfinals; inconsistent dateline", url: "https://e-pao.net/GP.asp?src=Sport2..311226.dec26" },
         { name: "E-Pao (from The Sangai Express) — 29 December men’s quarterfinals", url: "https://e-pao.net/GP.asp?src=Sport2..301226.dec26" },
         { name: "E-Pao (from The Sangai Express) — 27 December league finale", url: "https://e-pao.net/ge.asp?heading=Sport3&src=281226" },
         { name: "The Sangai Express — 18 December matches", url: "https://www.thesangaiexpress.com/Encyc/2026/12/19/by-our-staff-reporter-imphal-dec-18-ar-polo-team-launched-their-campaign-in-the-3rd-dgar-womens-polo-champions.html" },
@@ -198,11 +199,15 @@ window.POLO_DATA = {
     },
     {
       region: "asia", regionLabel: "Pakistan · Lahore", kind: "Results", kindClass: "result",
-      date: "22–29 Dec 2026",
-      title: "Allama Iqbal Cup resumes after rain; Master Paints edge Diamond Paints",
+      date: "30 Dec matches; reported 31 Dec 2026",
+      title: "Allama Iqbal Cup: two wins on the field, three fixtures settled on penalties",
       body:
-        "After a rain break at Jinnah Polo Fields, Master Paints beat Diamond Paints 7-6 on 29 December, with five goals from Raja Mikayial Sami. The other reported final scores were Marinella’s CN 5-3 over Diamond Paints/Sheikhoo Steel and Din/FG 10-3 over Army; the published scoring breakdowns for those two matches do not add up to the stated totals. Din/FG and FG/Din are separate entries. These were tournament matches, not a title decider.",
+        "Diamond Paints/Sheikhoo Steel beat Army 8-4 on 30 December, Raja Samiullah scoring all eight. FG/Din beat Marinella’s CN, but Dawn gives 11-5.5 and The Nation 11-5; scorer totals also differ, so neither score is treated as settled. Rain forced three other fixtures to penalty shootouts: Master Paints over Marinella’s CN, Din/FG over FG/Din, and Diamond Paints over Diamond Paints/Sheikhoo Steel, all 3-1 on penalties, not field scores. Earlier 29 December totals also conflict: The News gives 5.5-3 and 10.5-3 where The Nation and earlier reports give 5-3 and 10-3. The ledger preserves both versions. Din/FG and FG/Din are separate teams; none of these matches is reported as the title final.",
       sources: [
+        { name: "Dawn — 30 December play, half-goal score and shootouts", url: "https://epaper.dawn.com/DetailImage.php?StoryImage=31_12_2026_019_002" },
+        { name: "The Nation — 30 December play; conflicting FG/Din score", url: "https://www.nation.com.pk/31-Dec-2026/fg-din-diamond-paints-score-wins-allama-iqbal-polo-cup" },
+        { name: "The News — 29 December half-goal totals", url: "https://www.thenews.pk/print/1457286-three-matches-decided-as-allama-iqbal-polo-resumes" },
+        { name: "The Nation — conflicting 29 December totals", url: "https://www.nation.com.pk/30-Dec-2026/marinella-s-cn-stun-dp-allama-iqbal-polo-cup-resumes" },
         { name: "The Nation — opening-day results", url: "https://www.nation.com.pk/23-Dec-2026/mp-fg-din-dp-shine-alama-iqbal-polo-cup" },
         { name: "Pakistan Today — 24 December triple-header", url: "https://www.pakistantoday.com.pk/2026/12/25/master-paints-diamondsheikhoo-and-fgdin-strike-winning-blows-in-allama-iqbal-polo-cup" },
         { name: "Peak Point — 29 December match report", url: "https://www.peakpoint.pk/en/marinellas-cn-upset-diamond-paints-sheikhoo-steel-as-polo-cup-action-restarts/" },
@@ -224,12 +229,14 @@ window.POLO_DATA = {
       ]
     },
     {
-      region: "asia", regionLabel: "India · Jodhpur", kind: "Results / fixtures", kindClass: "result",
-      date: "30 Dec 2026 status check",
-      title: "Jodhpur’s Rajputana & Central India Cup window closes; result unverified",
+      region: "asia", regionLabel: "India · Jodhpur", kind: "Results", kindClass: "result",
+      date: "30 Dec final; reported 31 Dec 2026",
+      title: "Vimal Arion Achievers win Jodhpur’s Golden Jubilee Cup 7-5.5",
       body:
-        "Bhutani beat Jodhpur 8-4.5 in the 24 December semifinal, also billed as the Hermes Cup exhibition. V Polo beat Jaipur 9.5-5 the day before in the Army Commander’s Cup exhibition. The Rajputana window ended 26 December without a verified second semifinal or final result. The Golden Jubilee Cup is scheduled for 27–31 December. The programme’s dates have passed for the Indian Navy Admiral’s Polo Cup (28 December) and the International Ladies Polo Cup and Abu Seir Cup (29 December); their outcomes remain unverified.",
+        "Jodhpur Polo and Patrika confirm Vimal Arion Achievers’ 7-5.5 Golden Jubilee Cup final win over V Polo on 30 December. Patrika names Felipe Bargalló season MVP with 46 goals, not specifically final MVP. The club’s results page also closes the Rajputana & Central India Cup: Bhutani Infra Achievers beat Carysil Polo 8-5 in the 26 December final. Jodhpur beat Navy Central Academy 6-4 on 28 December; on 29 December Vimal Arion Achievers beat Carysil Polo 5-4.5 for the Abu Seir Cup and Mandore Knights beat Mehran Warriors 8-5 for the Ladies Cup. Newly verified earlier results are Karni Polo Academy 9-5 Balsamand Lake Palace in the 10 December Umaid final, Vimal Arion Achievers 11-5 Carysil/Chandna in the 17 December Jasol Memorial Cup, and Christmas Cavaliers 9-7 Santa’s Steeds in the 25 December Vaara Rajye Cup. The 24 December Hermes score remains disputed: the club gives Bhutani 8-3.5 Jodhpur, Patrika 8-4.5. The season is complete; the club’s Sardar Singh entry dated 2025 is not added as a 2026 result.",
       sources: [
+        { name: "Jodhpur Polo — official 2026 cup results; Hermes score differs", url: "https://www.jodhpurpolo.com/tournament" },
+        { name: "Patrika — Golden Jubilee final and season awards, 31 December", url: "https://www.patrika.com/jodhpur-news/jodhpur-vimal-aryan-achievers-win-golden-jubilee-21379478" },
         { name: "Patrika — opening result", url: "https://www.patrika.com/jodhpur-news/jodhpur-bhutani-infra-achievers-defeat-navy-academy-prt-21265474" },
         { name: "ETV Bharat — Tuesday results and Wednesday fixture", url: "https://www.etvbharat.com/hi/state/jodhpur-polo-2026-victory-for-jaipur-against-jodhpur-carisil-polo-beats-navy-central-academy-rjs26122206735" },
         { name: "First India News — Army Commander’s Cup", url: "https://firstindianews.com/breaking-news/jodhpur-27vem-jodhapura-polo-sijana-2026-ke-tahata-aja-khela-gaya-armi-kamandarsa-kapa-ka-pradarsana-maica-1798035115" },
@@ -481,10 +488,10 @@ window.POLO_DATA = {
     },
     {
       region: "arg", regionLabel: "Argentina", kind: "Breeding", kindClass: "",
-      date: "Checked 9 Dec 2026",
+      date: "Checked 31 Dec 2026",
       title: "La Dolfina auction: official announcement corrects the date to 12 November; outcome still unverified",
       body:
-        "La Dolfina's own 15 October announcement scheduled the 2026 annual breeding auction for 12 November, correcting the 11 November date carried in an earlier edition. This is advance notice, not an auction result: no independently verified sale outcome was established in this review. The elapsed event stays out of the upcoming calendar. Los Machitos' current site is under maintenance and supplies no outcome.",
+        "La Dolfina's own 15 October announcement scheduled the 2026 annual breeding auction for 12 November, correcting the 11 November date carried in an earlier edition. This is advance notice, not an auction result: no independently verified sale outcome was established in this review. The elapsed event stays out of the upcoming calendar. Los Machitos' site is now accessible with a 2026 horse selection and 2026–27 stallion information; it is no longer a maintenance page, but supplies no result for La Dolfina's auction.",
       sources: [
         { name: "La Dolfina — 2026 auction announcement", url: "https://ladolfina.com/blogs/news/12-de-noviembre-remate-anual-2026" },
         { name: "Los Machitos", url: "https://losmachitos.com/en/home" }
@@ -1484,18 +1491,40 @@ window.POLO_DATA = {
 
   /* ---------------- RESULTS LEDGER ---------------- */
   results: [
+    { date: "Reported 31 Dec 2026", event: "3rd DGAR Men's Polo Championship (quarterfinal; match dateline inconsistent)", region: "India · Imphal", winner: "Chingkheihunba PC-A", score: "8–7 (extra chukka)", runnerUp: "Luwangpokpa PC-A",
+      sources: [{ name: "E-Pao (from The Sangai Express) — 31 December archive", url: "https://e-pao.net/GP.asp?src=Sport2..311226.dec26" }] },
+    { date: "Reported 31 Dec 2026", event: "3rd DGAR Men's Polo Championship (quarterfinal; match dateline inconsistent)", region: "India · Imphal", winner: "AR Polo Team-A", score: "13–3", runnerUp: "Paradise PC",
+      sources: [{ name: "E-Pao (from The Sangai Express) — 31 December archive", url: "https://e-pao.net/GP.asp?src=Sport2..311226.dec26" }] },
+    { date: "30 Dec 2026", event: "Maharaja of Jodhpur Golden Jubilee Cup (final)", region: "India · Jodhpur", winner: "Vimal Arion Achievers", score: "7–5.5", runnerUp: "V Polo",
+      sources: [{ name: "Jodhpur Polo — official cup results", url: "https://www.jodhpurpolo.com/tournament" }, { name: "Patrika — final report", url: "https://www.patrika.com/jodhpur-news/jodhpur-vimal-aryan-achievers-win-golden-jubilee-21379478" }] },
+    { date: "30 Dec 2026", event: "Allama Iqbal Polo Cup (non-final; score disputed)", region: "Pakistan · Lahore", winner: "FG/Din", score: "11–5.5 (Dawn); 11–5 (Nation)", runnerUp: "Marinella’s CN",
+      sources: [{ name: "Dawn — half-goal total", url: "https://epaper.dawn.com/DetailImage.php?StoryImage=31_12_2026_019_002" }, { name: "The Nation — conflicting total", url: "https://www.nation.com.pk/31-Dec-2026/fg-din-diamond-paints-score-wins-allama-iqbal-polo-cup" }] },
+    { date: "30 Dec 2026", event: "Allama Iqbal Polo Cup (non-final)", region: "Pakistan · Lahore", winner: "Diamond Paints/Sheikhoo Steel", score: "8–4", runnerUp: "Army",
+      sources: [{ name: "Dawn — Wednesday matches", url: "https://epaper.dawn.com/DetailImage.php?StoryImage=31_12_2026_019_002" }, { name: "The Nation — Wednesday matches", url: "https://www.nation.com.pk/31-Dec-2026/fg-din-diamond-paints-score-wins-allama-iqbal-polo-cup" }] },
+    { date: "30 Dec 2026", event: "Allama Iqbal Polo Cup (rain-disrupted fixture; penalty shootout, not field score)", region: "Pakistan · Lahore", winner: "Master Paints", score: "3–1 penalties", runnerUp: "Marinella’s CN",
+      sources: [{ name: "Dawn — penalty shootouts", url: "https://epaper.dawn.com/DetailImage.php?StoryImage=31_12_2026_019_002" }, { name: "The Nation — penalty shootouts", url: "https://www.nation.com.pk/31-Dec-2026/fg-din-diamond-paints-score-wins-allama-iqbal-polo-cup" }] },
+    { date: "30 Dec 2026", event: "Allama Iqbal Polo Cup (rain-disrupted fixture; penalty shootout, not field score)", region: "Pakistan · Lahore", winner: "Din/FG", score: "3–1 penalties", runnerUp: "FG/Din",
+      sources: [{ name: "Dawn — penalty shootouts", url: "https://epaper.dawn.com/DetailImage.php?StoryImage=31_12_2026_019_002" }, { name: "The Nation — penalty shootouts", url: "https://www.nation.com.pk/31-Dec-2026/fg-din-diamond-paints-score-wins-allama-iqbal-polo-cup" }] },
+    { date: "30 Dec 2026", event: "Allama Iqbal Polo Cup (rain-disrupted fixture; penalty shootout, not field score)", region: "Pakistan · Lahore", winner: "Diamond Paints", score: "3–1 penalties", runnerUp: "Diamond Paints/Sheikhoo Steel",
+      sources: [{ name: "Dawn — penalty shootouts", url: "https://epaper.dawn.com/DetailImage.php?StoryImage=31_12_2026_019_002" }, { name: "The Nation — penalty shootouts", url: "https://www.nation.com.pk/31-Dec-2026/fg-din-diamond-paints-score-wins-allama-iqbal-polo-cup" }] },
     { date: "29 Dec 2026", event: "3rd DGAR Men's Polo Championship (quarterfinal)", region: "India · Imphal", winner: "X-Polo Club", score: "8–6", runnerUp: "MPSC-A",
       sources: [{ name: "E-Pao (from The Sangai Express) — men’s quarterfinal report", url: "https://e-pao.net/GP.asp?src=Sport2..301226.dec26" }] },
     { date: "29 Dec 2026", event: "3rd DGAR Men's Polo Championship (quarterfinal)", region: "India · Imphal", winner: "MPSC-B", score: "13–2", runnerUp: "Luwangpokpa Den Alliance-B",
       sources: [{ name: "E-Pao (from The Sangai Express) — men’s quarterfinal report", url: "https://e-pao.net/GP.asp?src=Sport2..301226.dec26" }] },
-    { date: "29 Dec 2026", event: "Allama Iqbal Polo Cup (non-final; reported score)", region: "Pakistan · Lahore", winner: "Marinella’s CN", score: "5–3", runnerUp: "Diamond Paints/Sheikhoo Steel",
-      sources: [{ name: "Peak Point — reported match scores", url: "https://www.peakpoint.pk/en/marinellas-cn-upset-diamond-paints-sheikhoo-steel-as-polo-cup-action-restarts/" }, { name: "UrduPoint — match report", url: "https://www.urdupoint.com/daily/livenews/2026-12-29/news-5063269.html" }] },
+    { date: "29 Dec 2026", event: "Abu Seir Cup (exhibition)", region: "India · Jodhpur", winner: "Vimal Arion Achievers", score: "5–4.5", runnerUp: "Carysil Polo",
+      sources: [{ name: "Jodhpur Polo — official cup results", url: "https://www.jodhpurpolo.com/tournament" }] },
+    { date: "29 Dec 2026", event: "Jodhpur International Ladies Polo Cup", region: "India · Jodhpur", winner: "Mandore Knights", score: "8–5", runnerUp: "Mehran Warriors",
+      sources: [{ name: "Jodhpur Polo — official cup results", url: "https://www.jodhpurpolo.com/tournament" }] },
+    { date: "29 Dec 2026", event: "Allama Iqbal Polo Cup (non-final; score disputed; The News names winners Marinela’s Kitchen)", region: "Pakistan · Lahore", winner: "Marinella’s CN", score: "5–3 (Nation); 5.5–3 (The News)", runnerUp: "Diamond Paints/Sheikhoo Steel",
+      sources: [{ name: "The Nation — whole-goal total", url: "https://www.nation.com.pk/30-Dec-2026/marinella-s-cn-stun-dp-allama-iqbal-polo-cup-resumes" }, { name: "The News — conflicting half-goal total and team name", url: "https://www.thenews.pk/print/1457286-three-matches-decided-as-allama-iqbal-polo-resumes" }, { name: "Peak Point — earlier reported total", url: "https://www.peakpoint.pk/en/marinellas-cn-upset-diamond-paints-sheikhoo-steel-as-polo-cup-action-restarts/" }, { name: "UrduPoint — earlier report", url: "https://www.urdupoint.com/daily/livenews/2026-12-29/news-5063269.html" }] },
     { date: "29 Dec 2026", event: "Allama Iqbal Polo Cup (non-final)", region: "Pakistan · Lahore", winner: "Master Paints", score: "7–6", runnerUp: "Diamond Paints",
       sources: [{ name: "Peak Point — match report", url: "https://www.peakpoint.pk/en/marinellas-cn-upset-diamond-paints-sheikhoo-steel-as-polo-cup-action-restarts/" }, { name: "UrduPoint — match report", url: "https://www.urdupoint.com/daily/livenews/2026-12-29/news-5063269.html" }] },
-    { date: "29 Dec 2026", event: "Allama Iqbal Polo Cup (non-final; reported score)", region: "Pakistan · Lahore", winner: "Din/FG", score: "10–3", runnerUp: "Army",
-      sources: [{ name: "Peak Point — reported match scores", url: "https://www.peakpoint.pk/en/marinellas-cn-upset-diamond-paints-sheikhoo-steel-as-polo-cup-action-restarts/" }, { name: "UrduPoint — match report", url: "https://www.urdupoint.com/daily/livenews/2026-12-29/news-5063269.html" }] },
+    { date: "29 Dec 2026", event: "Allama Iqbal Polo Cup (non-final; score disputed)", region: "Pakistan · Lahore", winner: "Din/FG", score: "10–3 (Nation); 10.5–3 (The News)", runnerUp: "Army",
+      sources: [{ name: "The Nation — whole-goal total", url: "https://www.nation.com.pk/30-Dec-2026/marinella-s-cn-stun-dp-allama-iqbal-polo-cup-resumes" }, { name: "The News — conflicting half-goal total", url: "https://www.thenews.pk/print/1457286-three-matches-decided-as-allama-iqbal-polo-resumes" }, { name: "Peak Point — earlier reported total", url: "https://www.peakpoint.pk/en/marinellas-cn-upset-diamond-paints-sheikhoo-steel-as-polo-cup-action-restarts/" }, { name: "UrduPoint — earlier report", url: "https://www.urdupoint.com/daily/livenews/2026-12-29/news-5063269.html" }] },
     { date: "Reported 28 Dec 2026", event: "PLYRS Christmas Cup (title; score and opponent unreported)", region: "USA · Palm Beach", winner: "Fennec Polo", score: "—", runnerUp: "—",
       sources: [{ name: "PoloHUB — names Christmas Cup champion", url: "https://polohub.net/en/news/plyrs-palm-beach-rings-in-2027-with-the-new-year-cup" }] },
+    { date: "28 Dec 2026", event: "Indian Navy Admiral's Polo Cup (exhibition)", region: "India · Jodhpur", winner: "Jodhpur", score: "6–4", runnerUp: "Navy Central Academy",
+      sources: [{ name: "Jodhpur Polo — official cup results", url: "https://www.jodhpurpolo.com/tournament" }] },
     { date: "27 Dec 2026", event: "74th Uruguayan Open (round robin)", region: "Uruguay · Punta del Este", winner: "RN Los Tapiales Indarte", score: "13–12", runnerUp: "Amadeus",
       sources: [{ name: "PoloHUB — 27 December results", url: "https://polohub.net/en/news/rn-los-tapiales-indarte-y-cria-opati-arrancaron-ganando-en-el-74" }] },
     { date: "27 Dec 2026", event: "74th Uruguayan Open (round robin)", region: "Uruguay · Punta del Este", winner: "Cría Opatí", score: "13–9", runnerUp: "JM Investments",
@@ -1506,6 +1535,10 @@ window.POLO_DATA = {
       sources: [{ name: "E-Pao (from The Sangai Express) — league finale", url: "https://e-pao.net/ge.asp?heading=Sport3&src=281226" }] },
     { date: "27 Dec 2026", event: "3rd DGAR Women's Polo Championship (league)", region: "India · Imphal", winner: "Ibudhou Pakhangba PC", score: "7–1", runnerUp: "MPSC Polo Team",
       sources: [{ name: "E-Pao (from The Sangai Express) — league finale", url: "https://e-pao.net/ge.asp?heading=Sport3&src=281226" }] },
+    { date: "26 Dec 2026", event: "Rajputana & Central India Cup (final)", region: "India · Jodhpur", winner: "Bhutani Infra Achievers", score: "8–5", runnerUp: "Carysil Polo",
+      sources: [{ name: "Jodhpur Polo — official cup results", url: "https://www.jodhpurpolo.com/tournament" }] },
+    { date: "25 Dec 2026", event: "Bhanwar Baijilal Vaara Rajye Polo Cup (exhibition)", region: "India · Jodhpur", winner: "Christmas Cavaliers", score: "9–7", runnerUp: "Santa’s Steeds",
+      sources: [{ name: "Jodhpur Polo — official cup results", url: "https://www.jodhpurpolo.com/tournament" }] },
     { date: "25 Dec 2026", event: "Cavalier Developers Polo Cup (main-final qualifier)", region: "Pakistan · Lahore", winner: "Aeon & Trisl", score: "3.5–3", runnerUp: "Pebble Breaker",
       sources: [{ name: "24NewsHD — Friday qualifiers", url: "https://www.24newshd.tv/25-Dec-2026/aeon-trisl-super-asia-shine-cavalier-polo-cup-semifinals" }] },
     { date: "25 Dec 2026", event: "Cavalier Developers Polo Cup (main-final qualifier)", region: "Pakistan · Lahore", winner: "Aeon & Trisl", score: "3.5–3", runnerUp: "AOS/Rijas/Guard Group",
@@ -1528,8 +1561,8 @@ window.POLO_DATA = {
       sources: [{ name: "Pakistan Today — Thursday qualifiers", url: "https://www.pakistantoday.com.pk/2026/12/25/lotto-carpets-singapore-sweep-into-subsidiary-final-of-cavalier-developers-polo-cup" }] },
     { date: "24 Dec 2026", event: "Cavalier Developers Polo Cup (subsidiary-final qualifier)", region: "Pakistan · Lahore", winner: "Lotto Carpets Singapore", score: "3–1.5", runnerUp: "The Nurpur Bandobast",
       sources: [{ name: "Pakistan Today — Thursday qualifiers", url: "https://www.pakistantoday.com.pk/2026/12/25/lotto-carpets-singapore-sweep-into-subsidiary-final-of-cavalier-developers-polo-cup" }] },
-    { date: "24 Dec 2026", event: "Rajputana & Central India Cup (semifinal / Hermes Cup exhibition)", region: "India · Jodhpur", winner: "Bhutani Infra Achievers", score: "8–4.5", runnerUp: "Jodhpur",
-      sources: [{ name: "Patrika — first semifinal", url: "https://www.patrika.com/jodhpur-news/jodhpur-bhutan-team-big-win-five-goals-prt-21305343" }] },
+    { date: "24 Dec 2026", event: "Rajputana & Central India Cup (semifinal / Hermes Cup exhibition; score disputed)", region: "India · Jodhpur", winner: "Bhutani Infra Achievers", score: "8–3.5 (club); 8–4.5 (Patrika)", runnerUp: "Jodhpur",
+      sources: [{ name: "Jodhpur Polo — conflicting Hermes total", url: "https://www.jodhpurpolo.com/tournament" }, { name: "Patrika — first semifinal", url: "https://www.patrika.com/jodhpur-news/jodhpur-bhutan-team-big-win-five-goals-prt-21305343" }] },
     { date: "24 Dec 2026", event: "3rd DGAR Men's Polo Championship (quarterfinal qualifier)", region: "India · Imphal", winner: "X-Polo Club", score: "9–3", runnerUp: "UPC-A",
       sources: [{ name: "The Sangai Express — match report", url: "https://www.thesangaiexpress.com/Encyc/2026/12/25/by-our-staff-reporter-imphal-dec-24-x-polo-club-outclassed-upc-a-9-3-today-to-advance-to-the-quarterfinals-of-.html" }] },
     { date: "24 Dec 2026", event: "3rd DGAR Women's Polo Championship (non-final)", region: "India · Imphal", winner: "AR Polo Team", score: "20–1", runnerUp: "Thangmeiband Youth PC",
@@ -1616,6 +1649,8 @@ window.POLO_DATA = {
       sources: [{ name: "First India News — semifinal results", url: "https://firstindianews.com/breaking-news/jodhpur-polo-sijana-2026-mem-maharaja-opha-jodhapura-kapa-ke-phainala-ki-timem-taya-1797609377" }] },
     { date: "Reported 18 Dec 2026", event: "AHPC Festive League (semifinal)", region: "UAE · Dubai", winner: "Khorshid", score: "7–4.5", runnerUp: "Bhansali",
       sources: [{ name: "Emarat Al Youm — semifinal result", url: "https://www.emaratalyoum.com/sports/local/T4NQKRNI4NCQZFHE43PSCEJ5JM/" }] },
+    { date: "17 Dec 2026", event: "Maj. Th. Sardar Singh Jasol Memorial Cup (exhibition)", region: "India · Jodhpur", winner: "Vimal Arion Achievers", score: "11–5", runnerUp: "Carysil/Chandna",
+      sources: [{ name: "Jodhpur Polo — official cup results", url: "https://www.jodhpurpolo.com/tournament" }] },
     { date: "16 Dec 2026", event: "Samsung 15th Lahore Open (league stage)", region: "Pakistan · Lahore", winner: "Diamond Paints/Sheikhoo Steel", score: "6–4", runnerUp: "Army",
       sources: [{ name: "Dawn — Wednesday league results", url: "https://www.dawn.com/news/2051767" }, { name: "Pakistan Today — league finish", url: "https://www.pakistantoday.com.pk/2026/12/17/four-teams-seal-semi-final-berths-as-lahore-open-polo-league-stage-concludes" }] },
     { date: "16 Dec 2026", event: "Samsung 15th Lahore Open (league stage)", region: "Pakistan · Lahore", winner: "Master Paints/Biocos", score: "6–3", runnerUp: "Breeo Polo",
@@ -1680,6 +1715,8 @@ window.POLO_DATA = {
       sources: [{ name: "Okay News / NAN — publication date; match date not specified", url: "https://www.okaynews.com/qayatawa-7e-group-abuja-polo-fct-ministers-cup/" }, { name: "The Guardian — same-day fixtures", url: "https://guardian.ng/sport/other/qayatawa-polo-team-win-on-fct-ministers-cup-debut/" }] },
     { date: "Reported 10 Dec 2026", event: "Abuja Carnival (FCT Minister's Cup, Match 36)", region: "Nigeria · Abuja", winner: "Linksman Oil and Gas", score: "5–4", runnerUp: "Haske and Williams",
       sources: [{ name: "Okay News / NAN — publication date; match date not specified", url: "https://www.okaynews.com/qayatawa-7e-group-abuja-polo-fct-ministers-cup/" }, { name: "The Guardian — same-day fixtures", url: "https://guardian.ng/sport/other/qayatawa-polo-team-win-on-fct-ministers-cup-debut/" }] },
+    { date: "10 Dec 2026", event: "Umaid Bhawan Palace Cup (final)", region: "India · Jodhpur", winner: "Karni Polo Academy", score: "9–5", runnerUp: "Balsamand Lake Palace",
+      sources: [{ name: "Jodhpur Polo — official cup results", url: "https://www.jodhpurpolo.com/tournament" }] },
     { date: "9 Dec 2026", event: "Samsung 15th Lahore Open (early round)", region: "Pakistan · Lahore", winner: "SQ/FG Din", score: "6–4", runnerUp: "Master Paints/Newage Cables",
       sources: [{ name: "The Nation — 10 December report of Wednesday's match; headline and body identify SQ/FG Din", url: "https://www.nation.com.pk/10-Dec-2026/hamza-s-five-goal-blitz-steers-sq-fg-din-win-samsung-15th-lahore-open-polo" }] },
     { date: "8 Dec 2026", event: "Samsung 15th Lahore Open (opening round)", region: "Pakistan · Lahore", winner: "Master Paints/Biocos", score: "8–7", runnerUp: "Diamond Paints/ASEAN",
@@ -1941,8 +1978,7 @@ window.POLO_DATA = {
   calendar: [
     { when: "26 Dec 2026 – 2 Jan 2027", title: "Jos Winter Polo Festival", detail: "Day-four replay dated 29 Dec; match scores unverified.", where: "Jos, Nigeria" },
     { when: "26 Dec 2026 – 4 Jan 2027", title: "Santa Cruz Cup", detail: "Eight teams announced at 10–12 goals; opening results unverified.", where: "José Ignacio, Uruguay" },
-    { when: "27 Dec 2026 – 4 Jan 2027", title: "74th Uruguayan Open", detail: "Four-team round robin; further rounds 30 Dec and 2 Jan, finals 4 Jan at Punta Polo.", where: "Punta del Este, Uruguay" },
-    { when: "27–31 Dec 2026",    title: "Maharaja of Jodhpur Golden Jubilee Cup", detail: "8-goal tournament listed by Jodhpur Polo on its official season programme.", where: "Jodhpur, India" },
+    { when: "27 Dec 2026 – 4 Jan 2027", title: "74th Uruguayan Open", detail: "Last scores verified 27 Dec; 30 Dec outcomes unverified. Next round scheduled 2 Jan, finals 4 Jan at Punta Polo.", where: "Punta del Este, Uruguay" },
     { when: "Late Dec 2026 – 3 Jan 2027", title: "PLYRS New Year’s Cup", detail: "Three teams at 4–6 goals. PLYRS lists 27 Dec as the start; PoloHUB gives 29 Dec.", where: "Palm Beach, Florida" },
     { when: "28 Dec 2026 – 4 Jan 2027", title: "II Uruguayan Women’s Open", detail: "Five teams at 16–20 goals; final scheduled at Punta Polo. Opening scores unverified.", where: "Punta del Este area, Uruguay" },
     { when: "1 Jan 2027",       title: "Accra President's Cup", detail: "Accra Polo Club's 2026-27 calendar advertises dawn play followed by a celebratory brunch.", where: "Accra Polo Club, Ghana" },
